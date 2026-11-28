@@ -69,26 +69,55 @@ export default function Stream() {
     }
   }
   const threadAction = useRef(false);
-  async function selectThread(card: ThreadCard) {
+  async function revealSelection(target: { threadId: string } | { id: number }) {
     const cm = view.current;
     if (!cm || threadAction.current) return;
     threadAction.current = true;
     try {
       const bounds = cm.scrollDOM.getBoundingClientRect();
-      const visible = Array.from(cm.contentDOM.querySelectorAll<HTMLElement>('.bubble-block.user')).filter(node => {
-        const rect = node.getBoundingClientRect();
-        return rect.bottom > bounds.top && rect.top < bounds.bottom;
+      const visible = Array.from(cm.contentDOM.querySelectorAll<HTMLElement>('threadId' in target ? '.bubble-block.user' : '.bubble-block.assistant')).filter(node => {
+        const rect = node.querySelector('.message-text')?.getBoundingClientRect();
+        return rect && ('threadId' in target ? rect.top >= bounds.top + 48 && rect.bottom <= bounds.bottom : rect.bottom > bounds.top && rect.top < bounds.bottom);
       }).map(node => Number(node.dataset.beat));
+      const line = cm.state.doc.lineAt(cm.state.selection.main.head);
+      const writingSlot = cm.state.selection.main.empty && !line.length
+        ? cm.state.field(identity).ids[line.number - 1] : null;
       await flush();
       const revision = revisions.current.local;
-      const { result, slot } = await call('showThread', { threadId: card.id, visible });
+      const { first, result, slot, existing, notice } = 'threadId' in target
+        ? await call('showThread', { ...target, visible, writingSlot })
+        : await call('showResponse', { ...target, visible });
       if (revision !== revisions.current.local) return;
-      revealMessage(cm, result, () => {
+      if (notice) { setNotice(notice); return; }
+      if (existing) {
+        const highlight = () => {
+          const frame = cm.contentDOM.querySelector(`.beat-block[data-beat="${result}"] .block-frame`);
+          frame?.animate([{ boxShadow: '0 0 0 2px #79b3cc' }, { boxShadow: '0 0 0 2px transparent' }], { duration: 900 });
+        };
+        if (visible.includes(result)) highlight(); else revealMessage(cm, result, highlight);
+        return;
+      }
+      const focusSlot = () => {
+        if (revision !== revisions.current.local) return;
         const next = cm.state.field(identity).ids.indexOf(slot);
         if (next < 0) return;
         cm.dispatch({ selection: { anchor: cm.state.doc.line(next + 1).to } });
         cm.focus();
-      });
+      };
+      revealMessage(cm, first, async () => {
+        if ('id' in target && revision === revisions.current.local) {
+          const ask = cm.contentDOM.querySelector(`.bubble-block.user[data-beat="${target.id}"] .message-text`)?.getBoundingClientRect();
+          const screen = cm.scrollDOM.getBoundingClientRect();
+          if (!ask || ask.top < screen.top || ask.bottom > screen.bottom) {
+            try {
+              const recap = await call('recapResponse', { id: target.id, result });
+              if (revision !== revisions.current.local) return;
+              if (recap != null) { revealMessage(cm, recap, focusSlot, true); return; }
+            } catch (e) { error(e); }
+          }
+        }
+        focusSlot();
+      }, first !== result);
     } catch (e) { error(e); }
     finally { threadAction.current = false; }
   }
@@ -130,7 +159,7 @@ export default function Stream() {
     // Explicit thread selection reveals its result and then focuses its slot.
     // A writer who left a pending invitation shouldn't be pulled back to it.
     if (threadAction.current) return;
-    const index = snapshot.beats.findLastIndex(b => b.bubble?.role === 'assistant' && ctx.byId.get(b.id)?.bubble?.role !== 'assistant');
+    const index = snapshot.beats.findLastIndex(b => b.bubble?.role === 'assistant' && b.bubble.source !== 'thread-recap' && ctx.byId.get(b.id)?.bubble?.role !== 'assistant');
     if (index < 0) return;
     const invite = waiting.current;
     if (invite && !invite.follow && snapshot.beats[index - 1]?.id === invite.source) return;
@@ -222,7 +251,7 @@ export default function Stream() {
     const beat = ctx.byId.get(id);
     const line = cm.state.doc.line(index + 1);
     cm.dispatch({ selection: { anchor: line.to }, effects: EditorView.scrollIntoView(line.from, { y: align, yMargin: 48 }) });
-    if (takeFocus && (!beat || beat.kind === 'text')) cm.focus();
+    if (takeFocus && (!beat || beat.kind === 'text' || index === cm.state.doc.lines - 1)) cm.focus();
     focus(id);
   }
   function leave(id: number) {
@@ -331,7 +360,7 @@ export default function Stream() {
     cancelAnimationFrame(returnFrame.current);
     returnFrame.current = 0;
   }
-  function revealMessage(cm: EditorView, id: number, finish = () => {}) {
+  function revealMessage(cm: EditorView, id: number, finish = () => {}, startAtRecap = false) {
     cancelReturn();
     returnFrame.current = requestAnimationFrame(() => {
       returnFrame.current = 0;
@@ -351,6 +380,7 @@ export default function Stream() {
           const block = cm.lineBlockAt(cm.state.doc.line(index + 1).from);
           top = cm.documentTop + block.top; bottom = cm.documentTop + block.bottom;
         }
+        if (startAtRecap) return scroller.scrollTop + top - bounds.top - 48;
         const next = index + 2 <= cm.state.doc.lines ? cm.state.doc.line(index + 2) : null;
         const room = next && !next.length
           ? Math.max(writingRoom, cm.documentTop + cm.lineBlockAt(next.from).top + cm.defaultLineHeight - bottom)
@@ -414,6 +444,7 @@ export default function Stream() {
   }
   useEffect(() => {
     if (initialized.current) return; initialized.current = true;
+    let responseTimer: ReturnType<typeof setInterval> | undefined;
     let disposed = false, unsubscribe: (() => void)|undefined;
     if (!window.streamAPI) { setNotice('Open stream in the desktop app to use your local files.'); return; }
     void (async () => {
@@ -424,12 +455,30 @@ export default function Stream() {
         dispatchRows({ type: 'sync', cards: value.cards ?? [] });
         const ctx: EditorContext = {
           beats: snapshot.beats, byId: new Map(snapshot.beats.map(b => [b.id, b])), initial: { ids: snapshot.beats.map(b => b.id), nextId: snapshot.nextId, retired: snapshot.retired },
+          responseStates: {}, showResponse: id => { void revealSelection({ id }); },
           onChange: changed, onSelection: focus, onScroll, entered, leave, link,
           openBlock: id => { void openBlock(id, true).catch(error); },
           open: id => { void window.streamAPI!.openAsset(id).then(message => { if (message) setNotice(message); }); },
 
         };
         context.current = ctx; view.current = makeEditor(host.current!, ctx); setReady(true);
+        let refreshing = false;
+        const refreshButtons = async () => {
+          const cm = view.current;
+          if (!cm || disposed || refreshing || document.hidden) return;
+          const ids = Array.from(cm.contentDOM.querySelectorAll<HTMLElement>('.bubble-block.user:not(.redacted)'))
+            .map(node => Number(node.dataset.beat));
+          refreshing = true;
+          try {
+            const states = ids.length ? await call('responseStates', { ids }) : {};
+            if (!disposed && JSON.stringify(ctx.responseStates) !== JSON.stringify(states)) {
+              ctx.responseStates = states; cm.dispatch({ effects: sync.of(), annotations: remote });
+            }
+          } catch (e) { if (!disposed) error(e); }
+          finally { refreshing = false; }
+        };
+        responseTimer = setInterval(() => void refreshButtons(), 900);
+        void refreshButtons();
         requestAnimationFrame(() => goTo(view.current!.state.field(identity).ids.at(-1)!, true, 'start'));
         unsubscribe = window.streamAPI!.onEvent(event => {
           if (event.snapshot) apply(event.snapshot);
@@ -456,7 +505,7 @@ export default function Stream() {
       } catch (e) { error(e); }
     })();
     const onSelectAll = (event: KeyboardEvent) => {
-      if ((event.metaKey || event.ctrlKey) && !event.altKey && !event.shiftKey && event.key.toLowerCase() === 'a' && streamSelectAll(view.current)) {
+      if (event.metaKey && !event.ctrlKey && !event.altKey && !event.shiftKey && event.key.toLowerCase() === 'a' && streamSelectAll(view.current)) {
         event.preventDefault(); event.stopPropagation();
       }
     };
@@ -477,7 +526,7 @@ export default function Stream() {
       cancelReturn();
       for (const type of interrupts) window.removeEventListener(type, interrupt, true);
       window.removeEventListener('keydown', onSelectAll, true);
-      disposed = true; cancelAnimationFrame(scrollFrame.current); scrollFrame.current = 0; unsubscribe?.(); view.current?.destroy(); window.removeEventListener('beforeunload', beforeUnload); window.removeEventListener('resize', onScroll); initialized.current = false; };
+      clearInterval(responseTimer); disposed = true; cancelAnimationFrame(scrollFrame.current); scrollFrame.current = 0; unsubscribe?.(); view.current?.destroy(); window.removeEventListener('beforeunload', beforeUnload); window.removeEventListener('resize', onScroll); initialized.current = false; };
   }, []);
 
   useEffect(() => {
@@ -517,17 +566,19 @@ export default function Stream() {
         {localRouting.map(entry => <RoutingRow key={`routing-${entry.source}`} />)}
         {visibleRows.map(({ card, exit }) => {
           if (card.state === 'routing') return <RoutingRow key={card.id} />;
-          const active = ['running', 'queued'].includes(card.state);
-          const state = active ? 'working' : card.unread ? 'unread' : card.state;
+          const paused = card.state === 'paused';
+          const active = paused || ['running', 'queued'].includes(card.state);
+          const state = paused ? 'paused' : active ? 'working' : card.unread ? 'unread' : card.state;
           const action = active ? 'stop' : 'archive';
           return <div className="thread-row" key={card.id} data-state={state} data-exit={exit} inert={!!exit}
             onAnimationEnd={event => {
               if (event.target === event.currentTarget && event.animationName === 'thread-exit') dispatchRows({ type: 'finish', id: card.id });
             }}>
             <button className="thread-title" title={card.title + ' · ' + card.action}
-              aria-label={card.title + ', ' + (card.unread ? 'unread result' : card.state.replaceAll('_', ' '))} onClick={() => void selectThread(card)}>
+              aria-label={card.title + ', ' + (paused ? 'paused, waiting to retry automatically' : card.unread ? 'unread result' : card.state.replaceAll('_', ' '))} onClick={() => void revealSelection({ threadId: card.id })}>
+              {card.iconSrc?.startsWith("https://pbs.twimg.com/profile_images/") && <img className="thread-icon" src={card.iconSrc} alt="" referrerPolicy="no-referrer" onError={e=>{e.currentTarget.hidden=true;}} />}
               <MarginLabel title={card.title} />
-              {(active || card.unread) && <span className={active ? "thread-indicator thread-spinner" : "thread-indicator"} aria-hidden="true" />}
+              {(active || card.unread) && <span className={paused ? "thread-indicator thread-pause" : active ? "thread-indicator thread-spinner" : "thread-indicator"} aria-hidden="true" />}
             </button>
             <button className="archive-thread" title={action} aria-label={action + ' ' + card.title}
               onClick={() => active ? void call('stop', { chatId: card.chatId }).catch(error) : void archiveThread(card)}>

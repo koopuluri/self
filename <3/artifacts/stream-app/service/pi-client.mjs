@@ -3,7 +3,7 @@ import path from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
 import { randomUUID } from 'node:crypto';
 import { atomicWrite, readJSON, stamp } from './store.mjs';
-import { expandHistoricalChats, attachMessage, pendingReplies, placeMessage, recentPages, routePage } from './bubbles.mjs';
+import { expandHistoricalChats, attachMessage, historicalChat, messageFields, pendingReplies, placeMessage, recentPages, routePage } from './bubbles.mjs';
 import { reportText } from './report-text.mjs';
 
 import { readWorkspaceDocument } from './documents.mjs';
@@ -71,7 +71,7 @@ export async function piClient(store, send) {
   async function openThreads() {
     const cards = await rawCards();
     const unresolved = new Set(pending);
-    const active = state => state === 'queued' || state === 'running';
+    const active = state => ['queued', 'running', 'paused'].includes(state);
     const keep = new Set();
     const ranked = await Promise.all(cards.map(async card => {
       const receipt = store.metadata.readResults?.[card.id];
@@ -122,44 +122,191 @@ export async function piClient(store, send) {
       send({ event: 'open-threads', cards });
     }
   }
-  async function showThread({ threadId, visible }) {
+  function threadPlacement(writingSlot) {
+    const candidate = store.beat(writingSlot) ?? store.beats.at(-1);
+    const slot = candidate?.text === '' && store.metadata.beats[candidate.id].kind === 'text' ? candidate : null;
+    return {
+      previous: slot ? store.beats[store.beats.indexOf(slot) - 1] : store.beats.at(-1),
+      slot: () => slot?.id ?? store.beats.at(-1).id,
+      insert(reference, details) {
+        if (!slot) return store.insertBlock(reference, 'bubble', details);
+        const id = store.add(reference, 'bubble', details);
+        const row = store.beats.pop();
+        store.beats.splice(store.beats.indexOf(slot), 0, row);
+        return id;
+      },
+    };
+  }
+  // A queued input can precede the answer to an older turn in the transcript.
+  // Use the answer's trace when available, not just its array position.
+  function lastResponse(c) {
+    const index = c.messages.findLastIndex(m => m.role === 'assistant' && !m.partial && (m.offeredText ?? m.text)?.trim());
+    const answer = c.messages[index];
+    const prior = c.messages.slice(0, index < 0 ? 0 : index);
+    const traced = answer?.traceId ? prior.findLastIndex(m => m.role === 'user' && m.traceId === answer.traceId) : -1;
+    return { index, ask: traced >= 0 ? traced : prior.findLastIndex(m => m.role === 'user') };
+  }
+  // Only the chats represented by mounted user bubbles are queried. Cache
+  // parsed transcripts by atomic-file version, never by unread/card state.
+  const responseCache = new Map();
+  const statIfPresent = file => fs.stat(file).catch(e => { if (e.code !== 'ENOENT') throw e; });
+  const fileVersion = file => `${file.ino}:${file.mtimeMs}:${file.size}`;
+  async function responseChat(id, keep) {
+    if (!id || !/^[\w-]+$/.test(id)) return null;
+    keep.add(id);
+    const base = path.join(store.pi, 'chats', id);
+    const file = await statIfPresent(base + '.json') ?? await statIfPresent(base + '.md');
+    if (!file) return null;
+    const version = fileVersion(file);
+    if (responseCache.get(id)?.version !== version) {
+      const c = await historicalChat(store, id);
+      if (!c || c.id !== id) return null;
+      const replies = new Map(), traces = new Map();
+      let lastUser = -1;
+      c.messages.forEach((m, index) => {
+        if (m.role === 'user') {
+          lastUser = index;
+          if (m.traceId) traces.set(m.traceId, index);
+        } else if (m.role === 'assistant' && !m.partial && (m.offeredText ?? m.text)?.trim()) {
+          const ask = m.traceId ? traces.get(m.traceId) : lastUser;
+          if (ask != null && ask >= 0) replies.set(ask, index);
+        }
+      });
+      responseCache.set(id, { version, c, replies, lastUser });
+    }
+    return responseCache.get(id);
+  }
+  async function responseFor(id, cards, keep) {
+    const source = store.metadata.beats[id];
+    if (source?.bubble?.role !== 'user' || source.redacted || source.deletedAt || 'redirect' in source) return;
+    if (source.bubble.failure) return { state: 'failed', notice: source.bubble.failure };
+    if (!source.chatId) return source.requestId && !source.appliedRequest ? { state: 'working' } : undefined;
+    const record = await responseChat(source.chatId, keep);
+    if (!record || record.c.messages[source.messageIndex]?.role !== 'user') return;
+    const { c, replies, lastUser } = record;
+    const index = replies.get(source.messageIndex);
+    const card = cards.find(t => t.chatId === c.id);
+    const status = c.status ?? card?.state;
+    const current = source.messageIndex === lastUser;
+    const failure = ['failed', 'interrupted', 'stopped', 'waiting_for_configuration'].includes(status);
+    if (index != null) {
+      const message = c.messages[index];
+      const state = (current && failure || message.source === 'system-status' && message.text?.startsWith('The model call stopped:')) ? 'failed'
+        : current && status === 'waiting_for_you' ? 'question' : 'answered';
+      return { state, c, index };
+    }
+    if (status === 'paused') {
+      // A later follow-up can already be queued while the older run is retrying.
+      const thread = c.threadId && /^[\w-]+$/.test(c.threadId) && await readJSON(path.join(store.pi, 'threads', c.threadId + '.json'), null);
+      const retry = thread?.retry?.traceId;
+      if (retry ? retry === c.messages[source.messageIndex].traceId : current)
+        return { state: 'paused', notice: 'Waiting for the connection. π will retry automatically.' };
+    }
+    if (current && failure) return { state: 'failed', notice: card?.action || `Work ${status.replaceAll('_', ' ')}.` };
+    if (['queued', 'running', 'paused'].includes(status)) return { state: 'working' };
+  }
+  async function responseStates({ ids }) {
+    const cards = await rawCards(), keep = new Set(), states = {};
+    for (const id of new Set(ids)) {
+      const hit = await responseFor(id, cards, keep);
+      if (hit) states[id] = hit.state;
+    }
+    for (const id of responseCache.keys()) if (!keep.has(id)) responseCache.delete(id);
+    return states;
+  }
+  function recapText(card, ask) {
+    const title = card?.title?.trim().toLowerCase() || 'thread';
+    const redacted = store.metadata.beats[ask?.sourceBeatId]?.redacted;
+    const reminder = !redacted && ((ask?.traceId && ask.traceId === card?.humanContextTraceId && card.human_context) || (ask?.text && `you wrote: “${ask.text}”`));
+    return `${title} recapped: ${reminder || (redacted ? 'saved request' : card?.summary || 'latest thread activity')}`;
+  }
+  function placeSelection(c, card, askIndex, replyIndex, writingSlot, visible, reuse) {
+    const placement = threadPlacement(writingSlot);
+    const previous = placement.previous;
+    const adjacent = store.metadata.beats[previous?.id];
+    const reference = '[chat with π](../../π/chats/' + c.id + '.md)';
+    const bubble = (text, source) => placement.insert(reference, { chatId: c.id, author: 'π', bubble: { role: 'assistant', source, text } });
+    if (reuse && adjacent?.chatId === c.id && adjacent.messageIndex === replyIndex && adjacent.bubble?.role === 'assistant' && !adjacent.redacted && previous.id !== placement.slot()) {
+      adjacent.replyChatId = c.id;
+      const recap = store.beats[store.beats.indexOf(previous) - 1];
+      const prior = store.metadata.beats[recap?.id];
+      const first = prior?.chatId === c.id && prior.bubble?.source === 'thread-recap' ? recap.id : previous.id;
+      return { first, result: previous.id, slot: placement.slot() };
+    }
+    const ask = c.messages[askIndex];
+    let first;
+    if (!(adjacent?.chatId === c.id && adjacent.bubble?.role === 'user' && adjacent.messageIndex === askIndex && !adjacent.redacted && visible.includes(previous.id))) {
+      first = bubble(recapText(card, ask), 'thread-recap');
+    }
+    const result = replyIndex >= 0 ? displayMessage(c, replyIndex, fields => placement.insert(reference, fields))
+      : bubble([card.state.replaceAll('_', ' '), card.action].filter(Boolean).join(' · '), 'system-status');
+    store.metadata.beats[result].replyChatId = c.id;
+    return { first: first ?? result, result, slot: placement.slot() };
+  }
+  async function showResponse({ id, visible = [] }) {
+    const hit = await responseFor(id, await rawCards(), new Set());
+    if (hit?.notice) return { notice: hit.notice };
+    if (!hit?.c) throw new Error('No finished response is available for this message.');
+    const { c, index } = hit;
+    return store.transact(() => {
+      const existing = store.beats.filter(({ id }) => {
+        const b = store.metadata.beats[id];
+        return b.chatId === c.id && b.messageIndex === index && b.bubble?.role === 'assistant' && !b.redacted && !b.deletedAt;
+      });
+      const match = existing.find(b => visible.includes(b.id)) ?? existing.at(-1);
+      if (match) return { first: match.id, result: match.id, existing: true };
+      const placement = threadPlacement(null);
+      const result = displayMessage(c, index, fields => placement.insert(`[chat with π](../../π/chats/${c.id}.md)`, fields));
+      store.metadata.beats[result].replyChatId = c.id;
+      return { first: result, result, slot: placement.slot() };
+    });
+  }
+  // Only the renderer knows whether the original ask still fits after the scroll.
+  async function recapResponse({ id, result }) {
+    const cards = await rawCards();
+    const hit = await responseFor(id, cards, new Set());
+    if (!hit?.c) return null;
+    const { c, index } = hit;
+    return store.transact(() => {
+      const source = store.resolve(id).beat, reply = store.resolve(result).beat;
+      if (source?.id !== id || source.redacted || source.chatId !== c.id || reply?.id !== result ||
+          reply.redacted || reply.chatId !== c.id || reply.messageIndex !== index) return null;
+      const pos = store.beats.findIndex(b => b.id === result), previous = store.beats[pos - 1];
+      if (!previous) return null;
+      const prior = store.metadata.beats[previous.id];
+      if (prior.chatId === c.id && prior.bubble?.source === 'thread-recap' && !prior.redacted) return previous.id;
+      const text = recapText(cards.find(t => t.chatId === c.id), c.messages[source.messageIndex]);
+      return store.insertBlockAfter(previous.id, store.beat(result).text, 'bubble', {
+        chatId: c.id, author: 'π', bubble: { role: 'assistant', source: 'thread-recap', text },
+      });
+    });
+  }
+  async function showThread({ threadId, visible, writingSlot }) {
     const card = (await rawCards()).find(t => t.id === threadId);
     if (!card) throw new Error('This thread is no longer open.');
     if (card.source !== undefined) {
       return store.transact(() => {
-        const failed = store.metadata.beats[card.source].bubble;
-        const add = (text, source = 'system-status') => store.insertBlock('[π request](https://koopuluri.com/stream/' + card.source + ')', 'bubble', {
-          author: 'π', bubble: { role: 'assistant', source, text } });
-        const reminder = !visible.includes(card.source) && add(`thread recapped: you wrote: “${failed.text}”`, 'thread-recap');
-        const result = add(failed.failure);
-        return { first: reminder || result, result, slot: store.beats.at(-1).id };
+        const placement = threadPlacement(writingSlot);
+        const failed = store.metadata.beats[card.source];
+        const reference = '[π request](https://koopuluri.com/stream/' + card.source + ')';
+        const label = failed.redacted ? 'saved request' : 'saved request: ' + card.title;
+        const text = label + '\n\n' + failed.bubble.failure;
+        const tail = store.beats.at(-1), previous = store.beats.at(-2);
+        const bubble = previous && store.metadata.beats[previous.id].bubble;
+        const atTail = tail?.id === placement.slot() && tail?.text === '' && previous?.text === reference &&
+          bubble?.source === 'system-status' && bubble.text === text;
+        const result = atTail ? previous.id : placement.insert(reference, {
+          author: 'π', bubble: { role: 'assistant', source: 'system-status', text } });
+        return { first: result, result, slot: placement.slot() };
       });
     }
     const c = await chat(card.chatId);
     if (!c) throw new Error('The conversation is unavailable.');
     const lastUser = c.messages.findLastIndex(m => m.role === 'user');
-    const latest = c.messages.findLastIndex(m => m.role === 'assistant' && !m.partial);
-    const active = ['running', 'queued'].includes(card.state);
-    return store.transact(() => {
-      const reference = '[chat with π](../../π/chats/' + c.id + '.md)';
-      const bubble = (text, source = 'system-status') => store.insertBlock(reference, 'bubble', { chatId: c.id, author: 'π',
-        bubble: { role: 'assistant', source, text } });
-      const inView = visible.some(id => {
-        const beat = store.metadata.beats[id];
-        return beat?.chatId === c.id && beat.bubble?.role === 'user' && beat.messageIndex === lastUser;
-      });
-      let first;
-      if (!inView) {
-        const ask = c.messages[lastUser];
-        const reminder = (ask?.traceId && ask.traceId === card.humanContextTraceId && card.human_context) || (ask?.text && `you wrote: “${ask.text}”`);
-        if (reminder) first = bubble(`${card.title.toLowerCase()} recapped: ${reminder}`, 'thread-recap');
-      }
-      const result = !active && latest > lastUser
-        ? placeMessage(store, c, latest, null)
-        : bubble([card.state.replaceAll('_', ' '), card.action].filter(Boolean).join(' · '));
-      store.metadata.beats[result].replyChatId = c.id;
-      return { first: first ?? result, result, slot: store.beats.at(-1).id };
-    });
+    const latest = lastResponse(c);
+    const active = ['running', 'queued', 'paused'].includes(card.state);
+    const index = !active && latest.ask === lastUser ? latest.index : -1;
+    return store.transact(() => placeSelection(c, card, lastUser, index, writingSlot, visible ?? [], false));
   }
   async function prompt(args) {
     const { sourceBeatId:source, sourceText, text } = args;
@@ -200,7 +347,7 @@ export async function piClient(store, send) {
     const id = args.bubble ? 'beat-'+source : randomUUID();
     const context = store.snapshot();
     // The submission snapshot also permits execution after closing the editor.
-    context.beats = context.beats.map(({id,text,kind,url,bubble}) => ({id,text,kind,url,bubble}));
+    context.beats = context.beats.map(({id,text,kind,url,bubble,chatId,messageIndex,asset,redacted}) => ({id,text,kind,url,bubble,chatId,messageIndex,asset,redacted}));
     const position = context.beats.findIndex(b => b.id === source);
     const previous = position > 0 && store.metadata.beats[context.beats[position - 1].id];
     if (previous?.replyChatId && text.trim()) args = { ...args, chatId: previous.replyChatId };
@@ -276,7 +423,7 @@ export async function piClient(store, send) {
           }
           m.appliedRequest = id;
         });
-        if (source != null && c && ['queued', 'running'].includes(c.status) && c.displaySourceId !== source) handoffs.set(c.id, source);
+        if (source != null && c && ['queued', 'running', 'paused'].includes(c.status) && c.displaySourceId !== source) handoffs.set(c.id, source);
         if (opened != null) send({event:'open-block',id:opened,source});
         if (source == null || result.effects?.some(e=>e.kind==='chat')) await expandHistoricalChats(store);
         await fs.rename(path.join(box,'out',file),path.join(box,'applied',file));
@@ -290,22 +437,29 @@ export async function piClient(store, send) {
       }
     } finally { syncing=false; }
   }
+  function displayMessage(c, index, insert) {
+    const fields = messageFields(c, index), message = c.messages[index], meta = store.metadata;
+    const prior = message.report && meta.statusHistory?.find(h => h.chatId === c.id && h.messageIndex === index);
+    const report = message.report && !prior && reportText(message.report, meta.reportedClosures ?? {});
+    if (prior || report) fields.bubble.text = (prior || report).text;
+    const beatId = insert(fields);
+    if (report) {
+      (meta.statusHistory ??= []).push({ beatId, chatId: c.id, messageIndex: index, text: report.text,
+        open: message.report.open.map(({ id, title }) => ({ id, title })), closed: report.closed });
+      for (const item of report.closed) (meta.reportedClosures ??= {})[item.closureId] = beatId;
+    }
+    const read = message.read;
+    if (read && !(meta.readResults?.[read.threadId]?.chatId === read.chatId && meta.readResults[read.threadId].index >= read.index))
+      (meta.readResults ??= {})[read.threadId] = read;
+    return beatId;
+  }
   async function deliver({chatId,after,slot,messageIndex}) {
     const c = await chat(chatId);
     if (!c || c.sourceBeatId!==after || c.displaySourceId!==after || c.messages.length-1!==messageIndex) return;
-    const message=c.messages[messageIndex];
     await store.transact(() => {
       const index=store.beats.findIndex(b=>b.id===after), next=store.beats[index+1];
       if (index<0 || store.metadata.beats[after].chatId!==c.id || next?.id!==slot || next.text || !pendingReplies(store,c).includes(messageIndex)) return;
-      const meta=store.metadata;
-      let closed;
-      if (message.report) ({text:message.text,closed}=reportText(message.report,meta.reportedClosures??{}));
-      const beatId=placeMessage(store,c,messageIndex,after);
-      if (closed) {
-        (meta.statusHistory??=[]).push({beatId,chatId:c.id,messageIndex,text:message.text,open:message.report.open.map(({id,title})=>({id,title})),closed});
-        for (const item of closed) (meta.reportedClosures??={})[item.closureId]=beatId;
-      }
-      if (message.read) (meta.readResults??={})[message.read.threadId]=message.read;
+      displayMessage(c, messageIndex, fields => store.insertBlockAfter(after, '[chat with π](../../π/chats/'+c.id+'.md)', 'bubble', fields));
     });
   }
   async function control(method,args={}) {
@@ -320,5 +474,5 @@ export async function piClient(store, send) {
     }
     throw new Error('π has not answered yet. The request is saved.');
   }
-  return { openThreads, archiveThread, showThread, syncMargin, prompt, state, sync, deliver, chat, control };
+  return { openThreads, archiveThread, showThread, responseStates, showResponse, recapResponse, syncMargin, prompt, state, sync, deliver, chat, control };
 }

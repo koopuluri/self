@@ -51,7 +51,12 @@ function configureGuest(guest) {
   guest.on('will-navigate', (event, url) => { try { validURL(url); } catch { event.preventDefault(); } });
   guest.on('will-redirect', (event, url) => { try { validURL(url); } catch { event.preventDefault(); } });
   guest.setWindowOpenHandler(({ url }) => {
-    try { void guest.loadURL(validURL(url)).catch(error => notify({event:'notice', message:error.message})); } catch {}
+    try {
+      void guest.loadURL(validURL(url)).catch(error => {
+        // A newer navigation or a closed viewer can cancel this load.
+        if (error.errno !== -3 && error.code !== 'ERR_ABORTED') notify({ event: 'notice', message: error.message });
+      });
+    } catch {}
     return { action: 'deny' };
   });
   guest.on('did-fail-load', (_, code, message) => { if (code !== -3) window.webContents.send('stream:event', { event: 'notice', message: `Page couldn’t load: ${message}` }); });
@@ -66,6 +71,19 @@ app.whenReady().then(async () => {
   const canonicalRoot = await fs.realpath(root);
   protocol.handle('stream', async request => {
     const url = new URL(request.url);
+    if (url.host === 'reply-media') {
+      const media = require('../service/reply-media.cjs').replyMedia('assets/'+url.pathname.slice(1));
+      if (!media) return new Response('Not found', {status:404});
+      const file = path.join(canonicalRoot,'<3/stream/assets',media.name);
+      try {
+        if (await fs.realpath(file) !== file || !(await fs.stat(file)).isFile()) throw Error();
+        const dir = path.join(canonicalRoot,'π/.runtime/previews');
+        const {previewFile} = await import('../service/asset-preview.mjs');
+        const preview = await previewFile(file,dir).catch(() => file);
+        if (await fs.realpath(preview) !== preview) throw Error();
+        return await net.fetch(pathToFileURL(preview).href,{headers:request.headers});
+      } catch { return new Response('Not found', {status:404}); }
+    }
     if (url.host === 'asset') {
       const id = Number(url.pathname.slice(1)), asset = snapshot?.beats.find(b => b.id === id)?.asset;
       if (!asset) return new Response('Not found', { status: 404 });
@@ -118,7 +136,7 @@ app.whenReady().then(async () => {
     if (rendererReady && !closingConfirmed) { event.preventDefault(); notify({ event: 'before-close' }); }
   });
   window.on('blur', () => void call('focus', { id: null }).catch(() => {}));
-  ipcMain.handle('stream:call', (event, method, args) => { trusted(event); const allowed = ['load','snapshot','readBlockDocument','saveBlockDocument','document','resolve','edit','append','complete','remove','focus','preview','ui','chat','prompt','replyState','deliver','models','configure','threads','stop', 'reveal','continueThread','archiveThread','showThread']; if (!allowed.includes(method)) throw new Error('Unknown operation'); if (method === 'load') rendererReady = true; return call(method, args); });
+  ipcMain.handle('stream:call', (event, method, args) => { trusted(event); const allowed = ['load','snapshot','readBlockDocument','saveBlockDocument','document','resolve','edit','append','complete','remove','focus','preview','ui','chat','prompt','replyState','deliver','models','configure','threads','stop', 'reveal','continueThread','archiveThread','showThread','responseStates','showResponse','recapResponse']; if (!allowed.includes(method)) throw new Error('Unknown operation'); if (method === 'load') rendererReady = true; return call(method, args); });
   ipcMain.on('stream:close-ready', event => { trusted(event); closingConfirmed = true; window.close(); });
   ipcMain.handle('stream:assets', (event, paths) => { trusted(event); return call('assets', { paths }); });
   ipcMain.handle('stream:pick', async event => { trusted(event); const result = await dialog.showOpenDialog(window, { properties: ['openFile', 'multiSelections'] }); return result.canceled ? null : call('assets', { paths: result.filePaths }); });

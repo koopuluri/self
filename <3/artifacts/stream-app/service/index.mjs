@@ -1,7 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { execFile } from 'node:child_process';
-import { promisify } from 'node:util';
+import { previewFile } from './asset-preview.mjs';
 import { StreamStore, atomicWrite, readJSON } from './store.mjs';
 
 import { expandHistoricalChats } from './bubbles.mjs';
@@ -9,7 +8,7 @@ import { documentActions } from './documents.mjs';
 import { piClient } from './pi-client.mjs';
 
 
-const exec = promisify(execFile);
+
 export async function createService(root, send) {
   const store = await new StreamStore(root).init();
   const uiFile = path.join(store.pi, '.runtime/ui.json');
@@ -22,14 +21,8 @@ export async function createService(root, send) {
     const original = path.resolve(root, asset.path);
     const ext = path.extname(asset.path).toLowerCase();
     if (!['.heic', '.heif', '.mov'].includes(ext)) return;
-    const dir = path.join(store.pi, '.runtime/previews'); await fs.mkdir(dir, { recursive: true });
-    const target = path.join(dir, path.basename(asset.path) + (ext === '.mov' ? '.mp4' : '.jpg'));
     try {
-      try { await fs.access(target); }
-      catch {
-        if (ext === '.mov') await exec(process.env.PI_FFMPEG_BINARY || '/opt/homebrew/bin/ffmpeg', ['-nostdin', '-y', '-i', original, '-map', '0:v:0', '-map', '0:a?', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-c:a', 'aac', '-movflags', '+faststart', target], { timeout: 180000, maxBuffer: 1024 * 1024 });
-        else await exec('/usr/bin/sips', ['-s', 'format', 'jpeg', original, '--out', target], { timeout: 30000 });
-      }
+      const target = await previewFile(original, path.join(store.pi,'.runtime/previews'));
       await store.transact(() => { if (store.metadata.beats[id]?.asset) store.metadata.beats[id].asset.preview = store.relativePath(target); });
     } catch { send({ event: 'notice', message: `Preview unavailable for ${asset.name}; the original file is retained.` }); }
   }
@@ -51,6 +44,9 @@ export async function createService(root, send) {
     ...Object.fromEntries(['stop','models','configure','threads','continueThread','reveal'].map(method=>[method,args=>client.control(method,args)])),
     archiveThread: client.archiveThread,
     showThread: client.showThread,
+    responseStates: client.responseStates,
+    showResponse: client.showResponse,
+    recapResponse: client.recapResponse,
     async chat({chatId}) { return client.chat(chatId); },
     async replyState({source}) { return client.state(source); },
     async prompt(args) { return client.prompt(args); },
@@ -61,7 +57,7 @@ export async function createService(root, send) {
     try {
       if (!handlers[method]) throw new Error('Unknown operation');
       const value = await handlers[method](args);
-      send({ requestId, value, snapshot: ['load', 'snapshot', 'readBlockDocument','saveBlockDocument', 'replyState', 'resolve', 'chat', 'models', 'focus', 'ui', 'threads', 'stop'].includes(method) || (method === 'reveal' && value === null) ? undefined : store.snapshot() });
+      send({ requestId, value, snapshot: ['load', 'responseStates', 'snapshot', 'readBlockDocument','saveBlockDocument', 'replyState', 'resolve', 'chat', 'models', 'focus', 'ui', 'threads', 'stop'].includes(method) || (method === 'reveal' && value === null) ? undefined : store.snapshot() });
     } catch (error) { send({ requestId, error: error.message }); }
   }
   // External editors are supported; malformed/conflicting input is never overwritten.

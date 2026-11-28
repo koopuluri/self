@@ -1,7 +1,8 @@
 ---
-title: "The Personal Stack"
-date: "November 2026"
+date: "2026-11-03"
 ---
+
+## The Personal Stack
 
 How do we thrive in the age of superintelligence?
 

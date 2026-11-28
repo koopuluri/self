@@ -63,6 +63,30 @@ export const trackIdentity = EditorState.transactionExtender.of(tr => {
 export const undoIdentity = invertedEffects.of(tr =>
   tr.effects.some(e => e.is(setIdentity)) ? [setIdentity.of(tr.startState.field(identity))] : []);
 
+// An empty beat is a passage to retire, not a join/redirect to its neighbor.
+export function deleteEmptyBeat(view: EditorView, isBlock: (id: number) => boolean) {
+  const { state } = view, { doc } = state, sel = state.selection.main;
+  const line = doc.lineAt(sel.head), old = state.field(identity), i = line.number - 1;
+  if (!sel.empty || line.length || isBlock(old.ids[i])) return false;
+  if (doc.lines === 1) return true; // Keep the empty editor usable without churning IDs.
+  const from = i ? line.from - 1 : 0;
+  view.dispatch({ changes: { from, to: i ? line.to : 1 }, selection: { anchor: from },
+    effects: setIdentity.of({ ...old, ids: old.ids.filter((_, n) => n !== i), retired: { ...old.retired, [old.ids[i]]: null } }),
+    annotations: isolateHistory.of('full'), userEvent: 'delete.beats', scrollIntoView: true });
+  return true;
+}
+
+// Resume writing after a protected block without editing its Markdown or reusing a retired ID.
+export function enterAfterBlock(view: EditorView, isBlock: (id: number) => boolean) {
+  const { state } = view, sel = state.selection.main, line = state.doc.lineAt(sel.head), old = state.field(identity);
+  if (!sel.empty || !isBlock(old.ids[line.number - 1])) return false;
+  const ids = old.ids.slice(); ids.splice(line.number, 0, old.nextId);
+  view.dispatch({ changes: { from: line.to, insert: '\n' }, selection: { anchor: line.to + 1 },
+    effects: setIdentity.of({ ...old, ids, nextId: old.nextId + 1 }),
+    annotations: isolateHistory.of('full'), userEvent: 'input.enter', scrollIntoView: true });
+  return true;
+}
+
 export function deletePassages(view: EditorView, isBlock: (id: number) => boolean = () => false) {
   const state = view.state, doc = state.doc, selection = state.selection.main;
   if (selection.empty) return false;

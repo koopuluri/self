@@ -13,7 +13,7 @@ Read `tools/video-process/README.md` for the installed player, recipe, and CLI. 
 - Creative edits happen through prompts. Playback controls are fine; do not add sliders or a separate editing UI.
 - Apply the video defaults below unless the user overrides them. Check that framing retains the subjects.
 - Display video artifacts in the process doc. Its Obsidian artifact card opens a native macOS preview window. Do not embed video previews in chat. Keep operational replies short and let the document carry the work.
-- New editorial notes and one-line iteration summaries are authored by π. Use `> π:` for notes and `> [!note]- π: ...` for the collapsible summary. Preserve historical message bodies and speaker attribution.
+- Keep new editorial notes in chat. Preserve historical message bodies and speaker attribution.
 
 ## Defaults for all videos
 

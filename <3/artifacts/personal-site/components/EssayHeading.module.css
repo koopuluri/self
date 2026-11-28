@@ -5,7 +5,7 @@
   margin: 0 0 3rem;
   text-align: center;
 }
-.title {
+.title, .readme > h1:first-child {
   margin: 0;
   color: var(--ink-strong);
   font-family: Georgia, "Times New Roman", serif;
@@ -21,8 +21,14 @@
 }
 
 @media (max-width: 768px) {
-  .title {
+  .title, .readme > h1:first-child {
     font-size: 1.75rem;
     line-height: 2.25rem;
   }
+}
+
+/* The README already supplies the title. Keep it in place and count the body gap once. */
+.readme > h1:first-child {
+  text-align: center;
+  margin-bottom: calc(3rem - var(--space-related));
 }

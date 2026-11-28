@@ -42,15 +42,3 @@ export function getAllPostsMeta(): PostMeta[] {
     .sort((a, b) => (a.date < b.date ? 1 : -1));
 }
 
-export function formatDate(value: string): string {
-  if (!value) return "";
-  if (/^[A-Za-z]+ \d{4}$/.test(value)) return value;
-
-  const date = new Date(value.length <= 10 ? `${value}T00:00:00` : value);
-  if (Number.isNaN(date.getTime())) return value;
-  return date.toLocaleDateString("en-US", {
-    year: "numeric",
-    month: "long",
-    day: "numeric",
-  });
-}

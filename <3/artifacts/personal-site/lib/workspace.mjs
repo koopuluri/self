@@ -8,9 +8,11 @@ const textExtensions = new Set(['.md', '.mdx', '.txt', '.json', '.js', '.mjs', '
 const mediaExtensions = new Set(['.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg', '.heic', '.mp4', '.mov', '.webm', '.m4v', '.mp3', '.wav', '.m4a', '.aac', '.flac', '.ogg', '.pdf', '.blend', '.ttf', '.woff2']);
 export const encodePath = value => '/' + value.split('/').filter(Boolean).map(encodeURIComponent).join('/');
 export const isEssay = source => /^<3\/artifacts\/[^/]+\.md$/.test(source) && !source.endsWith('/README.md');
+export const isArtifactDirectory = directory => /^<3\/artifacts\/[^/]+$/.test(directory);
+export const directoryPath = directory => encodePath(isArtifactDirectory(directory) ? path.posix.basename(directory) : directory);
 export function canonicalPath(source) {
   if (source === 'README.md') return '/';
-  if (source.endsWith('/README.md')) return encodePath(source.slice(0, -10));
+  if (source.endsWith('/README.md')) return directoryPath(source.slice(0, -10));
   if (isEssay(source)) return encodePath(path.posix.basename(source, '.md'));
   return encodePath(source.replace(/\.md$/, ''));
 }
@@ -64,8 +66,9 @@ export function readDocument(source, root = workspaceRoot) {
   if (!source.endsWith('.md')) return { source, title: path.basename(source), markdown: '', code: raw, date: undefined };
   // Browsing records have rich YAML metadata; it is displayed, never executed.
   const { data, content } = matter(raw);
-  const title = typeof data.title === 'string' && data.title.trim() ? data.title : content.match(/^#\s+(.+)$/m)?.[1] ?? path.basename(source, '.md');
-  return { source, title, markdown: content, code: undefined, date: typeof data.date === 'string' ? data.date : undefined };
+  const opening = content.trim().split('\n')[0]?.replace(/^#{1,6}\s+/, '').slice(0, 100);
+  const title = isEssay(source) && opening ? opening : typeof data.title === 'string' && data.title.trim() ? data.title : content.match(/^#\s+(.+)$/m)?.[1] ?? path.basename(source, '.md');
+  return { source, title, video: typeof data.video === 'string' ? data.video : undefined, markdown: content, code: undefined, date: typeof data.date === 'string' ? data.date : undefined };
 }
 
 export function essaySources(root = workspaceRoot) {
@@ -105,7 +108,7 @@ export function resolveLink(source, href, root = workspaceRoot) {
   for (const candidate of [target, relocatedPath(target), relocatedPath(historical)]) {
     if (files.has(candidate)) return canonicalPath(candidate) + suffix;
     if (files.has(candidate + '.md')) return canonicalPath(candidate + '.md') + suffix;
-    if (directories.has(candidate)) return encodePath(candidate) + suffix;
+    if (directories.has(candidate)) return directoryPath(candidate) + suffix;
   }
   return href;
 }
@@ -137,7 +140,8 @@ export function prepareMarkdown(source, markdown, root = workspaceRoot) {
   });
 }
 
-export function pageEntries(root = workspaceRoot) {
+/** @param {string} [root] @param {string[]} [reservedSlugs] */
+export function pageEntries(root = workspaceRoot, reservedSlugs = []) {
   const { files, directories } = inventory(root);
   const routes = new Map();
   for (const directory of directories) if (directory) routes.set(encodePath(directory), { source: files.has(directory + '/README.md') ? directory + '/README.md' : directory, directory: true });
@@ -147,6 +151,13 @@ export function pageEntries(root = workspaceRoot) {
     if (source === '<3/stream.md' && directories.has('<3/stream')) continue;
     if (routes.has(url)) throw new Error(`Workspace route collision: ${source}`);
     routes.set(url, { ...entry, directory: false });
+  }
+  // Keep full workspace addresses usable, but give each artifact one canonical root slug.
+  for (const source of [...directories].filter(isArtifactDirectory).concat([...files.keys()].filter(isEssay))) {
+    const directory = directories.has(source);
+    const url = directory ? directoryPath(source) : canonicalPath(source);
+    if (routes.has(url) || reservedSlugs.includes(decodeURIComponent(url.slice(1)))) throw new Error(`Artifact route collision: ${url} (${source})`);
+    routes.set(url, directory ? routes.get(encodePath(source)) : { source, directory: false });
   }
   return routes;
 }

@@ -13,6 +13,8 @@ The public reflection of [self](../../../README.md), built from its original fil
 - The former selection is preserved in `content/historical-essay-selection.json`; it no longer controls availability.
 - Historical MDX essays, video routes, X archive evidence and redirects remain available.
 
+> π: A top-level artifact directory also opens at `/NAME`. Its README is the page; without one, the page lists its immediate children. A small footer links to the directory on GitHub. Existing workspace addresses still work.
+
 ## local development
 
 Run from this directory:
@@ -33,3 +35,5 @@ Read [DESIGN_GUIDELINES.md](DESIGN_GUIDELINES.md) and [instructions.md](instruct
 ## publication
 
 See [Publishing self](../../../AGENTS.md#publishing-self). The R2 gateway and site deployment are separate from a GitHub push. Publication fingerprints cover workspace content, including all READMEs and media manifest changes. Preserve the existing Vercel project and domains.
+
+The homepage previews top-level Markdown artifacts and artifact directories whose README names a `video` in shared assets. `date` is recorded once when a post is created, not taken from filesystem timestamps. Posts have no title field: headings are ordinary Markdown and the feed shows just the opening. Partial dates stay partial; ties sort by source path, and undated works follow dated ones. Each feed link displays the complete first nonblank source line, without a date or separate action. Unavailable video is labeled rather than rendered as a broken player.

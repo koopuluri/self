@@ -23,26 +23,20 @@ test('Markdown preserves whitespace and identities after deletion', async t => {
   assert.equal(serialize([{ id: 0, text: 'two spaces  ' }]), 'two spaces   <!-- beat:0 -->\n');
   assert.equal(parse('two spaces   <!-- beat:0 -->\n')[0].text, 'two spaces  ');
 });
-test('a stream ending in a bubble regains one writable line on open and after edits', async t => {
+test('an explicitly deleted writing beat stays retired after save, reopen, and refresh', async t => {
   const store = await fixture(t);
-  const reply = await store.transact(() => store.insertBlock('[chat]', 'bubble', {
-    bubble: { role: 'assistant', text: 'reply' },
-  }));
-  const bubbleOnly = serialize([store.beat(reply)]);
-  await fs.writeFile(store.file, bubbleOnly);
+  const image = await store.transact(() => store.insertBlock('![image](assets/example.png)', 'asset', {}));
+  const slot = store.beats.at(-1).id, nextId = store.metadata.nextId;
+  const original = structuredClone(store.resolve(image).beat);
+  await store.saveDocument({ baseHash: store.hash, baseNextId: nextId, rows: [store.beat(image)], nextId, retired: { [slot]: null } });
   const reopened = await new StreamStore(store.root).init();
-  const checkTail = current => {
-    assert.deepEqual(current.snapshot().beats.map(b => [b.kind, b.text]), [['bubble', '[chat]'], ['text', '']]);
-    return current.beats.at(-1).id;
-  };
-  const slot = checkTail(reopened);
-  await reopened.remove(slot);
-  assert.ok(checkTail(reopened) > slot);
-  await fs.writeFile(store.file, bubbleOnly);
+  // A valid external formatting change should not silently recreate the slot either.
+  await fs.appendFile(reopened.file, '\n');
   assert.equal(await reopened.checkExternal(), true);
-  const finalSlot = checkTail(reopened);
-  assert.equal(await reopened.checkExternal(), false);
-  assert.equal(checkTail(await new StreamStore(store.root).init()), finalSlot);
+  assert.deepEqual(reopened.snapshot().beats, [original]);
+  assert.equal(reopened.resolve(slot).status, 'deleted');
+  assert.equal(reopened.metadata.nextId, nextId);
+  assert.equal(await reopened.complete(image), nextId);
 });
 
 test('external edits are read; a stale app edit never overwrites them', async t => {

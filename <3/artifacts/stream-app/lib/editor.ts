@@ -2,7 +2,7 @@ import { Compartment, EditorState, StateEffect, StateField, Transaction } from '
 import { Decoration, DecorationSet, EditorView, WidgetType, ViewPlugin, keymap } from '@codemirror/view';
 import { defaultKeymap, history, historyKeymap } from '@codemirror/commands';
 import { search, searchKeymap } from '@codemirror/search';
-import { deletePassages, identity, movePassage, setIdentity, trackIdentity, undoIdentity, type Identity } from './identity';
+import { deleteEmptyBeat, deletePassages, enterAfterBlock, identity, movePassage, setIdentity, trackIdentity, undoIdentity, type Identity } from './identity';
 import { guardStreamSelection } from './beat-selection';
 import { beatClock } from './beat-clock';
 import { openImage } from './media-viewer';
@@ -14,6 +14,7 @@ export const sync = StateEffect.define<void>();
 export const remote = [Transaction.userEvent.of('stream.remote'), Transaction.addToHistory.of(false)];
 export type EditorContext = {
   beats: Beat[]; byId: Map<number, Beat>; initial: Identity;
+  responseStates: Record<number, string>; showResponse(id: number): void;
   onChange(view: EditorView): void; onSelection(id: number): void; onScroll(): void;
   entered(id: number, text: string): void; leave(id: number): void;
   openBlock(id: number): void; open(id: number): void; link(href: string): void;
@@ -36,8 +37,15 @@ class Block extends WidgetType {
     outer.dataset.beat = String(b.id);
     const { time } = beatClock(b);
     if (time) outer.dataset.startTime = time;
-    const box = el('div', 'block-frame'); outer.append(box);
-    if (b.kind === 'asset' && b.asset) {
+    const pdf = b.kind === 'asset' && b.asset && /\.pdf$/i.test(b.asset.path) ? b.asset : undefined;
+    const preview = pdf ? el('button', 'block-frame pdf-preview') : undefined;
+    const box = preview ?? el('div', 'block-frame'); outer.append(box);
+    if (pdf && preview) {
+      preview.type = 'button';
+      preview.setAttribute('aria-label', 'Open original: ' + pdf.name);
+      preview.append(el('span', 'asset-name', pdf.name));
+      preview.onclick = () => this.ctx.open(b.id);
+    } else if (b.kind === 'asset' && b.asset) {
       const file = b.asset.preview || b.asset.path;
       const src = `stream://asset/${b.id}?v=${encodeURIComponent(b.asset.preview || 'original')}`;
       if (/\.(png|jpe?g|gif|webp|heic|heif)$/i.test(file)) {
@@ -66,7 +74,29 @@ class Block extends WidgetType {
       if (recap) {
         body.append(el('strong', '', recap[1]), messageBody(message.text.slice(recap[1].length), false));
       } else body.append(messageBody(message.text, !user && message.source !== 'system-status'));
+      for (const image of body.querySelectorAll('img')) {
+        const button = el('button', 'expand-image'); button.type = 'button';
+        button.setAttribute('aria-label', 'Expand ' + image.alt); image.replaceWith(button); button.append(image);
+        image.onload = image.onerror = () => view.requestMeasure(); button.onclick = () => openImage(image, button);
+      }
+      for (const player of body.querySelectorAll('video,audio')) player.addEventListener('loadedmetadata', () => view.requestMeasure());
       box.append(body);
+      if (user && !b.redacted) {
+        const state = message.failure ? 'failed' : this.ctx.responseStates[b.id] ?? (b.requestId && !b.chatId ? 'working' : undefined);
+        if (state) {
+          outer.dataset.response = state;
+          if (state === 'working') outer.setAttribute('aria-label', 'Your message, waiting for π');
+          else {
+            // A real keyboard target without wrapping selectable text or nested links in a button.
+            const button = el('button', 'bubble-action'); button.type = 'button';
+            button.setAttribute('aria-label', ({ answered: 'Open reply', question: 'Open question', failed: 'Show error', paused: 'Show pause details' }[state] ?? 'Open') + ': ' + message.text);
+            button.onclick = () => this.ctx.showResponse(b.id); box.append(button);
+            box.addEventListener('click', event => {
+              if (!(event.target as Element).closest('a,button,video,audio') && !window.getSelection()?.toString()) button.click();
+            });
+          }
+        }
+      }
       if (message.reaction) {
         const reaction = el('span', 'reaction');
         reaction.setAttribute('role', 'img');
@@ -115,7 +145,7 @@ export function makeEditor(parent: HTMLElement, ctx: EditorContext) {
       if (beat.kind === 'text') continue;
       const line = state.doc.line(i + 1);
       if (!line.length) continue;
-      const version = JSON.stringify([beat.kind, beat.createdAt, beat.bubble, beat.chatId, beat.asset, beat.url, beat.filepath, beat.redacted]);
+      const version = JSON.stringify([beat.kind, beat.createdAt, beat.bubble, beat.chatId, beat.asset, beat.url, beat.filepath, beat.redacted, ctx.responseStates[beat.id], beat.requestId]);
       ranges.push(Decoration.replace({ widget: new Block(beat, version, ctx), block: true, inclusive: true }).range(line.from, line.to));
     }
     return Decoration.set(ranges, true);
@@ -187,13 +217,16 @@ export function makeEditor(parent: HTMLElement, ctx: EditorContext) {
           const state = view.state, sel = state.selection.main, line = state.doc.lineAt(sel.from);
           const id = state.field(identity).ids[line.number - 1];
           if (view.composing) return false;
+          if (enterAfterBlock(view, isBlock)) return true;
           const prompt = line.text.startsWith('/');
           if (prompt) view.dispatch({ changes: { from: line.to, insert: '\n' }, selection: { anchor: line.to + 1 }, scrollIntoView: true, userEvent: 'input.enter' });
           else view.dispatch({ ...state.replaceSelection('\n'), scrollIntoView: true, userEvent: 'input.enter' });
           if (prompt || (sel.empty && sel.from === line.to)) ctx.entered(id, line.text);
           return true;
         } },
-        { key: 'Backspace', run: view => deletePassages(view, isBlock) }, { key: 'Delete', run: view => deletePassages(view, isBlock) },
+        { key: 'Backspace', run: view => deleteEmptyBeat(view, isBlock) || deletePassages(view, isBlock) },
+        { key: 'Ctrl-k', run: view => deleteEmptyBeat(view, isBlock) },
+        { key: 'Delete', run: view => deletePassages(view, isBlock) },
         { key: 'Mod-Shift-c', run(view) {
           const state = view.state, id = state.field(identity).ids[state.doc.lineAt(state.selection.main.head).number - 1];
           void window.streamAPI?.copyBeatLink(id);

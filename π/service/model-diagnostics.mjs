@@ -1,3 +1,4 @@
+import { redactCredentials } from './credential-safety.mjs';
 import { AsyncLocalStorage } from 'node:async_hooks';
 import { planDiagnosticCode } from './chatgpt.mjs';
 
@@ -24,6 +25,7 @@ function failedEvent(event) {
 }
 export class ModelCallDiagnostics {
   constructor() {
+    this.verbose = process.env.PI_LOG_MODEL_PAYLOADS === '1';
     this.secrets = new Set();
     this.attempts = [];
     this.events = [];
@@ -33,7 +35,7 @@ export class ModelCallDiagnostics {
   redact(text) {
     let value = text;
     for (const secret of this.secrets) if (secret) value = value.replaceAll(secret, '[redacted]');
-    return value.replace(/(\bBearer\s+)[\w.+/~=-]+/gi, '$1[redacted]')
+    return redactCredentials(value).replace(/(\bBearer\s+)[\w.+/~=-]+/gi, '$1[redacted]')
       .replace(/("(?:api[_-]?key|access_token|refresh_token|id_token|client_secret)"\s*:\s*")[^"]*(")/gi, '$1[redacted]$2');
   }
   json(value) {
@@ -54,7 +56,7 @@ export class ModelCallDiagnostics {
     });
   }
   observe(event) {
-    if (failedEvent(event)) this.events.push(event);
+    if (this.verbose && failedEvent(event)) this.events.push(event);
   }
 }
 
@@ -98,7 +100,7 @@ export function observeModelFetch(fetchImpl) {
     const headers = new Headers(input instanceof Request ? input.headers : undefined);
     for (const [key, value] of new Headers(init?.headers)) headers.set(key, value);
     for (const [key, value] of headers) if (credentialField.test(key)) trace.secrets.add(value.replace(/^Bearer\s+/i, ''));
-    const body = init?.body ?? (input instanceof Request ? await input.clone().text() : undefined);
+    const body = trace.verbose && (init?.body ?? (input instanceof Request ? await input.clone().text() : undefined));
     if (typeof body === 'string' || body instanceof Uint8Array) {
       (trace.requests ??= []).push(typeof body === 'string' ? body : Buffer.from(body).toString('utf8'));
     }
@@ -125,8 +127,8 @@ export function observeModelFetch(fetchImpl) {
       try { trace.summary.code = planDiagnosticCode(JSON.parse(attempt.body).error); } catch { /* Non-JSON bodies are also preserved. */ }
       trace.attempts.push(attempt);
     }
-    if (response.ok && response.body && response.headers.get('content-type')?.includes('text/event-stream')) return captureStreamErrors(response, trace);
-    if (response.ok && response.body) (trace.responses ??= []).push([await response.clone().text()]);
+    if (trace.verbose && response.ok && response.body && response.headers.get('content-type')?.includes('text/event-stream')) return captureStreamErrors(response, trace);
+    if (trace.verbose && response.ok && response.body) (trace.responses ??= []).push([await response.clone().text()]);
     return response;
   };
 }

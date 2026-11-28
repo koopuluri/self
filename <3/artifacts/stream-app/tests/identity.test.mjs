@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { EditorState } from '@codemirror/state';
 import { history, undo, redo } from '@codemirror/commands';
-import { deletePassages, identity, movePassage, trackIdentity, undoIdentity } from '../lib/identity.ts';
+import { deleteEmptyBeat, deletePassages, enterAfterBlock, identity, movePassage, trackIdentity, undoIdentity } from '../lib/identity.ts';
 
 test('editing acts on passages, including undo, fresh allocation and moves', () => {
   let state = EditorState.create({
@@ -100,6 +100,34 @@ test('Select All cannot grow beyond the current beat or delete its neighbors', a
       deletePassages(view);
       assert.equal(state.doc.toString(), 'before\nafter');
       assert.deepEqual(state.field(identity).ids, [10, 12]);
+    }
+  }
+});
+
+
+test('deleting an empty beat retires only its ID and lands at the preceding boundary', () => {
+  for (const [lines, i] of [[["[image]", ""], 1], [["[image]", "", "later"], 1], [["", "[image]"], 0], [["prose", "", ""], 1]]) {
+    const ids = lines.map((_, n) => 20 - n), isBlock = id => lines[ids.indexOf(id)] === '[image]';
+    let state = EditorState.create({ doc: lines.join('\n'), extensions: [identity.init(() => ({ ids, nextId: 21, retired: {} })), trackIdentity, undoIdentity, history()] });
+    const view = { get state() { return state; }, dispatch(spec) { state = spec.state || state.update(spec).state; } };
+    const start = state.doc.line(i + 1).from;
+    view.dispatch({ selection: { anchor: start } });
+    assert.equal(deleteEmptyBeat(view, isBlock), true);
+    const remaining = ids.filter((_, n) => n !== i);
+    assert.deepEqual(state.field(identity), { ids: remaining, nextId: 21, retired: { [ids[i]]: null } });
+    assert.equal(state.doc.toString(), lines.filter((_, n) => n !== i).join('\n'));
+    assert.equal(state.selection.main.head, Math.max(0, start - 1));
+    undo(view);
+    assert.deepEqual(state.field(identity).ids, ids);
+    assert.equal(state.doc.toString(), lines.join('\n'));
+    redo(view);
+    assert.deepEqual(state.field(identity).ids, remaining);
+    if (i && isBlock(ids[i-1])) {
+      assert.equal(deleteEmptyBeat(view, isBlock), false);
+      assert.equal(enterAfterBlock(view, isBlock), true);
+      assert.equal(state.doc.toString(), lines.join('\n'));
+      assert.equal(state.field(identity).ids[i], 21);
+      assert.equal(state.field(identity).retired[ids[i]], null);
     }
   }
 });

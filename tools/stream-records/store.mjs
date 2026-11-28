@@ -17,6 +17,15 @@ export async function atomicWrite(file, content) {
   try { await handle.writeFile(content); await handle.sync(); } finally { await handle.close(); }
   await fs.rename(temp, file);
 }
+// Preserve the original once, independently of where its Markdown is displayed.
+export async function preserveAsset(root, file, displayName = path.basename(file)) {
+    const stat = await fs.stat(file); if (!stat.isFile()) throw new Error('Only files can be dropped into the stream.');
+    const hash = createHash('sha256'); for await (const chunk of createReadStream(file)) hash.update(chunk);
+    const name = displayName, filename = `${hash.digest('hex').slice(0, 12)}-${name.replace(/[^\p{L}\p{N}._-]/gu, '_')}`;
+    const target = path.join(root, '<3/stream/assets', filename); await fs.mkdir(path.dirname(target), { recursive: true });
+    if (path.resolve(file) !== path.resolve(target)) { try { await fs.copyFile(file, target, 1); } catch (e) { if (e.code !== 'EEXIST') throw e; } }
+    return {name, target, bytes:stat.size, ref:"assets/" + encodeURIComponent(filename)};
+}
 export function serialize(beats) {
   return beats.map(b => `${b.text}${b.text ? ' ' : ''}<!-- beat:${b.id} -->`).join('\n\n') + '\n';
 }
@@ -123,8 +132,8 @@ export class StreamStore extends EventEmitter {
 
     }
     this.reconcile(); this.hash = digest(source);
-    const repairedTail = this.ensureWritableEnd();
-    if (repairedTail || predecessor !== current || serialize(this.beats) !== source && (legacy || !source.trim())) await this.persist();
+    const seeded = this.ensureNonempty();
+    if (seeded || predecessor !== current || serialize(this.beats) !== source && (legacy || !source.trim())) await this.persist();
     else await this.persistMetadata();
     return this;
   }
@@ -154,9 +163,8 @@ export class StreamStore extends EventEmitter {
     return id;
   }
   beat(id) { return this.beats.find(b => b.id === id); }
-  ensureWritableEnd() {
-    const last = this.beats.at(-1);
-    if (last && this.metadata.beats[last.id].kind === 'text') return false;
+  ensureNonempty() {
+    if (this.beats.length) return false;
     this.add('', 'text');
     return true;
   }
@@ -200,7 +208,7 @@ export class StreamStore extends EventEmitter {
       if (Object.hasOwn(this.metadata.beats[id] || {}, 'redirect')) throw new Error(`Retired beat ID ${id} cannot be reused.`);
     }
     this.beats = rows; this.reconcile();
-    if (this.ensureWritableEnd()) await this.persist();
+    if (this.ensureNonempty()) await this.persist();
     else { this.hash = digest(source); await this.persistMetadata(); }
     return true;
   }
@@ -228,8 +236,15 @@ export class StreamStore extends EventEmitter {
   transact(fn) {
     const work = this.queue.then(async () => {
       await this.reloadExternal();
+      const oldTail = this.beats.at(-1), oldKind = this.metadata.beats[oldTail?.id]?.kind;
+      const firstFresh = this.metadata.nextId;
       const result = await fn();
-      this.ensureWritableEnd();
+      const tail = this.beats.at(-1);
+      // Give a newly appended block or a submitted tail draft a writing slot.
+      // Merely exposing an existing block by deletion must not recreate the slot.
+      if (tail && this.metadata.beats[tail.id].kind !== 'text' &&
+          (tail.id >= firstFresh || (tail.id === oldTail?.id && oldKind === 'text'))) this.add('', 'text');
+      else this.ensureNonempty();
       await this.persist();
       this.emit('changed', this.snapshot()); return result;
     });
@@ -411,14 +426,10 @@ export class StreamStore extends EventEmitter {
     return id;
   }
   async importAsset(file) {
-    const stat = await fs.stat(file); if (!stat.isFile()) throw new Error('Only files can be dropped into the stream.');
-    const hash = createHash('sha256'); for await (const chunk of createReadStream(file)) hash.update(chunk);
-    const name = path.basename(file), filename = `${hash.digest('hex').slice(0, 12)}-${name.replace(/[^\p{L}\p{N}._-]/gu, '_')}`;
-    const target = path.join(this.root, '<3/stream/assets', filename); await fs.mkdir(path.dirname(target), { recursive: true });
-    if (path.resolve(file) !== path.resolve(target)) { try { await fs.copyFile(file, target, 1); } catch (e) { if (e.code !== 'EEXIST') throw e; } }
+    const {target, name, bytes} = await preserveAsset(this.root, file);
     return this.transact(() => {
       const ref = encodeURI(path.relative(this.directory, target)).replaceAll('(', '%28').replaceAll(')', '%29');
-      return this.insertBlock(`![${name.replaceAll(']', '')}](${ref})`, 'asset', { asset: { name, path: this.relativePath(target), bytes: stat.size } });
+      return this.insertBlock(`![${name.replaceAll(']', '')}](${ref})`, 'asset', { asset: { name, path: this.relativePath(target), bytes } });
     });
   }
   async browser(url, after) {

@@ -91,6 +91,9 @@ test('system browser callback verifies state, PKCE and signed identity, persists
 });
 
 test('plan turns use Responses with local tools, retain a resumable thread, and stop at a plan error', async t => {
+  const oldVerbose = process.env.PI_LOG_MODEL_PAYLOADS;
+  process.env.PI_LOG_MODEL_PAYLOADS = '1';
+  t.after(() => { if (oldVerbose === undefined) delete process.env.PI_LOG_MODEL_PAYLOADS; else process.env.PI_LOG_MODEL_PAYLOADS = oldVerbose; });
   // Count only provider calls made by the task under test.
   t.mock.method(Coordinator.prototype, 'organize', async () => {});
   const store = await new StreamStore(await temp(t)).init();
@@ -125,7 +128,7 @@ test('plan turns use Responses with local tools, retain a resumable thread, and 
     assert.ok(!body.input.some(item => item.role === 'system'));
     assert.ok(body.tools?.some(tool => tool.type === 'namespace') || body.input.some(item => item.type === 'additional_tools'));
     if (requests.length === 3) return Response.json({ error: { code: 'subscription_sharing_usage_limit_exceeded', message: 'subscription_sharing_usage_limit_exceeded ' + secret } }, { status: 429 });
-    if (requests.length === 4) {
+    if (requests.length >= 4) {
       const failed = { type: 'response.failed', response: { status: 'failed', model: 'gpt-5.4-mini', error: { code: 'server_error', message: secret } } };
       return new Response('data: ' + JSON.stringify(failed) + '\n\n', { headers: { 'content-type': 'text/event-stream', 'x-request-id': 'req_fixture' } });
     }
@@ -139,7 +142,7 @@ test('plan turns use Responses with local tools, retain a resumable thread, and 
     return new Response(events.map(e => 'data: ' + JSON.stringify(e) + '\n\n').join(''), { headers: { 'content-type': 'text/event-stream' } });
   }));
   async function idle(instance) {
-    for (let i=0; i<300 && (instance.running.size || instance.runQueue.length); i++) await new Promise(resolve => setTimeout(resolve, 10));
+    for (let i=0; i<300 && (instance.jobs.size || instance.running.size || instance.runQueue.length); i++) await new Promise(resolve => setTimeout(resolve, 10));
   }
   await agent.localControl('reasoning high');
   await agent.prompt({ chatId: id, text: 'Read my fixture.' }); await idle(agent);
@@ -168,10 +171,12 @@ test('plan turns use Responses with local tools, retain a resumable thread, and 
   assert.equal(rejected.error, rejected.failureDetails.sdkMessage);
   assert.ok(!JSON.stringify([finished, thread, md, logs]).includes(secret));
   assert.ok(!JSON.stringify([requests[0], requests[2], thread, logs]).includes(png));
+  resumed.retryDelays = [1, 1, 1]; resumed.networkReady = async () => true;
   await resumed.prompt({ chatId: id, text: 'Continue the saved turn.' }); await idle(resumed);
   const failure = (await resumed.chat(id)).messages.at(-1);
   assert.equal(failure.source, 'system-status');
   assert.match(failure.text, /server error/);
+  assert.equal(requests.length, 7);
   const last = JSON.parse((await fs.readFile(path.join(store.pi, 'logs/model-calls.jsonl'), 'utf8')).trim().split('\n').at(-1));
   assert.deepEqual(last.diagnostic, { httpStatus: 200, requestId: 'req_fixture', event: 'response.failed', code: 'server_error' });
   assert.equal(last.failureDetails.providerEvents[0].response.error.message, '[redacted]');

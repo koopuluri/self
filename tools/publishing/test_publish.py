@@ -1,5 +1,6 @@
 import importlib.util
 import json
+import os
 import subprocess
 import tempfile
 import unittest
@@ -46,6 +47,24 @@ class PublicationTests(unittest.TestCase):
         self.assertIn('<3/stream/taste/capture/screenshot.png', files)
         self.assertNotIn('<3/stream/taste/capture/artifact.md', files)
         self.assertNotIn('<3/stream/taste/.draft-example/screenshot.png', files)
+
+    def test_snapshot_cleanup_keeps_source_files_and_removes_temporary_index(self):
+        previous = os.getcwd()
+        try:
+            os.chdir(self.root)
+            files = {f: f.read_bytes() for f in self.root.rglob('*') if f.is_file() and '.git' not in f.parts}
+            p.snapshot(self.root)
+            self.assertEqual({f: f.read_bytes() for f in files}, files)
+            self.assertFalse(list((self.root / '.ghost').glob('index-*')))
+        finally:
+            os.chdir(previous)
+
+    def test_publication_blocks_x_token_in_saved_chat_without_printing_it(self):
+        token = 'A' * 21 + 'example12%3D' + 'abc012345' * 5
+        (self.root / 'chat.md').write_text('browser output ' + token)
+        with self.assertRaisesRegex(RuntimeError, 'chat.md') as failure:
+            self.prepare()
+        self.assertNotIn(token, str(failure.exception))
 
     def test_approval_is_bound_to_exact_source(self):
         plan = self.prepare()

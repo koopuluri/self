@@ -79,7 +79,7 @@ test('router selects an open thread across writing beats; organizer holds the re
   assert.ok(events.some(e => e.function === 'update-thread' && e.affectedThreadIds.includes(chat.threadId)));
   const calls = (await fs.readFile(path.join(store.pi, 'logs/model-calls.jsonl'), 'utf8')).trim().split('\n').map(JSON.parse);
   assert.deepEqual(calls.map(c => c.function), ['process-message','run-thread','update-thread','process-message','run-thread','update-thread']);
-  assert.ok(calls.every(c => c.traceId && c.request && c.response));
+  assert.ok(calls.every(c => c.traceId && !('request' in c) && !('response' in c) && !('requestBodies' in c)));
 });
 
 test('a follow-up to a just-read result keeps its thread open with the earlier answer', async t => {
@@ -89,8 +89,8 @@ test('a follow-up to a just-read result keeps its thread open with the earlier a
     if (context.systemPrompt.includes('name: process-message')) {
       const data = JSON.parse(context.messages[0].content);
       if (!target) return route(data, 'new');
-      assert.equal(data.lastStatus.open[0].id, target);
-      return route(data, data.message === '1' ? 'result' : 'follow-up', target);
+      assert.equal(data.lastStatus.open[0].id, data.threads[0].id);
+      return route(data, data.message === '1' ? 'result' : 'follow-up', data.lastStatus.open[0].id);
     }
     if (context.systemPrompt.includes('name: update-thread')) return organize(JSON.parse(context.messages[0].content));
     if (!target) return answer('1. keep the original words');
@@ -109,6 +109,63 @@ test('a follow-up to a just-read result keeps its thread open with the earlier a
   assert.equal((await agent.thread(target)).lifecycle, 'open');
   assert.ok(continuation.some(m => m.role === 'assistant' && m.content.some(b => b.text === '1. keep the original words')));
   assert.equal(continuation.at(-1).content, 'revise that list using my words');
+});
+
+test('a malformed resume target is retried before any work is dispatched', async t => {
+  const { agent, store } = await fixture(t);
+  let attempts = 0, executions = 0;
+  useMock(agent, context => {
+    if (context.systemPrompt.includes('name: process-message')) {
+      const data = JSON.parse(context.messages[0].content);
+      if (!data.threads.length) return route(data, 'new');
+      assert.equal(data.threads[0].id, 't1');
+      if (data.message === 'stop that task') { attempts++; return route(data, 'abort', 'missing'); }
+      return route(data, 'resume', ++attempts === 1 ? 'f652ea-9a53-4569-8b76-ecf2044262a0' : data.threads[0].id);
+    }
+    if (context.systemPrompt.includes('name: update-thread')) return organize(JSON.parse(context.messages[0].content));
+    executions++;
+    return answer('done');
+  });
+  const first = await send(agent, store, 'choose a training task');
+  await idle(agent);
+  const resumed = await send(agent, store, 'which data can we use?');
+  await idle(agent);
+  assert.equal(resumed.id, first.id);
+  assert.equal(attempts, 2);
+  assert.equal(executions, 2);
+  await assert.rejects(send(agent, store, 'stop that task'), /two attempts.*eligible target thread/);
+  assert.equal(attempts, 4);
+  assert.equal((await agent.thread(first.threadId)).status, 'idle');
+});
+
+test('a retry below a recalled routing error uses the failed request and its original context', async t => {
+  const { agent, store } = await fixture(t);
+  await store.append('training examples');
+  const original = await store.append('/choose a training example');
+  const failure = 'Routing stopped. Your message is saved in the stream. π returned an invalid routing decision.';
+  await store.transact(() => {
+    Object.assign(store.metadata.beats[original], {kind:'bubble', bubble:{role:'user', text:'choose a training example', failure}});
+  });
+  await store.append('unrelated posting question');
+  await store.transact(() => store.insertBlock('[π request](https://koopuluri.com/stream/' + original + ')', 'bubble', {
+    author:'π', bubble:{role:'assistant', source:'system-status', text:failure} }));
+  let attempts = 0;
+  useMock(agent, context => {
+    if (context.systemPrompt.includes('name: process-message')) {
+      const data = JSON.parse(context.messages[0].content);
+      assert.equal(data.message, 'choose a training example');
+      assert.equal(data.beats.at(-1).text, 'training examples');
+      return ++attempts === 1 ? answer('bad JSON') : answer({action:'new'});
+    }
+    if (context.systemPrompt.includes('name: update-thread')) return organize(JSON.parse(context.messages[0].content));
+    assert.equal(context.messages.at(-1).content, 'choose a training example');
+    return answer('training result');
+  });
+  const chat = await send(agent, store, 'try again plz');
+  await idle(agent);
+  assert.equal(attempts, 2);
+  assert.equal(chat.messages.find(m => m.role === 'user').text, 'try again plz');
+  assert.equal(chat.messages.at(-1).text, 'training result');
 });
 
 test('each call reads fresh workspace guidance before its own system instructions', async t => {
@@ -520,4 +577,28 @@ test('archive and close all protect running and queued jobs and archive only idl
     await idle(agent);
   }
   assert.ok(jobs.every(j => j.thread.lifecycle === 'open'));
+});
+
+test('credentials in tool output stay out of model requests, saved threads and call logs', async t => {
+  const {agent, store} = await fixture(t);
+  const bearer = 'A'.repeat(20) + 'sample12%3D' + 'abcdef123'.repeat(5);
+  const secret = 'Example123456789'.repeat(3);
+  agent.execute = async () => ({page: 'Client Secret\n  - paragraph [ref=e17]: '+secret+'\n'+bearer});
+  let calls = 0;
+  useMock(agent, context => {
+    const serialized = JSON.stringify(context);
+    assert.ok(!serialized.includes(secret) && !serialized.includes(bearer));
+    if (context.systemPrompt.includes('name: process-message')) return route(JSON.parse(context.messages[0].content), 'new');
+    if (context.systemPrompt.includes('name: update-thread')) return organize(JSON.parse(context.messages[0].content));
+    if (++calls === 1) return modelReply([{type:'toolCall', id:'fixture-read', name:'browser_use', arguments:{action:'read'}}], 'toolUse');
+    assert.match(serialized, /\[redacted\]/);
+    return answer('done');
+  });
+  const chat = await send(agent, store, 'check the fixture');
+  await idle(agent);
+  assert.equal(calls, 2);
+  for (const file of [path.join('threads', chat.threadId+'.json'),path.join('logs','model-calls.jsonl')]) {
+    const contents = await fs.readFile(path.join(store.pi,file),'utf8');
+    assert.ok(!contents.includes(secret) && !contents.includes(bearer));
+  }
 });

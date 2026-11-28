@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { readJSON } from './store.mjs';
 
-function messageFields(chat, index) {
+export function messageFields(chat, index) {
   const message = chat.messages[index];
   return { kind: 'bubble', chatId: chat.id, messageIndex: index, author: message.role === 'user' ? 'user' : 'π',
     bubble: { role: message.role, text: message.offeredText ?? message.text, source: message.source, reaction: message.reaction },

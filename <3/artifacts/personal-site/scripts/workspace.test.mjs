@@ -53,3 +53,49 @@ test('historical attachment paths resolve without rewriting transcripts', t => {
   assert.equal(prepareMarkdown('<3/stream/chats/old.md', '![[assets/photo.png]]', root), '![assets/photo.png](/api/files/%3C3/stream/assets/photo.png)');
   assert.equal(readDocument('<3/stream/chats/old.md', root).markdown, '![original](../../assets/photo.png)');
 });
+
+test('artifact directories get short URLs without moving the README or its links', t => {
+  const { root, write } = fixture(t);
+  const dir = '<3/artifacts/my app';
+  write(`${dir}/README.md`, '# my app\n\n[notes](docs/)');
+  write(`${dir}/docs/README.md`, '# notes');
+  write('<3/artifacts/no-readme/part.md', 'part');
+  const routes = pageEntries(root);
+  assert.deepEqual(routes.get('/my%20app'), { source: `${dir}/README.md`, directory: true });
+  assert.deepEqual(routes.get('/%3C3/artifacts/my%20app'), routes.get('/my%20app'));
+  assert.equal(canonicalPath(`${dir}/README.md`), '/my%20app');
+  for (const href of ['artifacts/my app/', 'artifacts/my%20app/README.md']) {
+    assert.equal(resolveLink('<3/README.md', href + '#use', root), '/my%20app#use');
+  }
+  assert.equal(resolveLink(`${dir}/README.md`, 'docs/', root), '/%3C3/artifacts/my%20app/docs');
+  assert(!routes.has('/docs'));
+  assert.deepEqual(routes.get('/no-readme'), { source: '<3/artifacts/no-readme', directory: true });
+});
+
+test('artifact directories cannot shadow an existing slug', t => {
+  const { root, write } = fixture(t);
+  write('<3/artifacts/example/README.md', '# example');
+  assert.throws(() => pageEntries(root, ['example']), /Artifact route collision: \/example/);
+  write('<3/artifacts/example.md', 'example');
+  assert.throws(() => pageEntries(root), /Artifact route collision: \/example/);
+});
+
+test('posts use the authored opening, not a slug or generated headline', async t => {
+  const { postOpening } = await import('../lib/post-opening.mjs');
+  const { root, write } = fixture(t);
+  const source = '<3/artifacts/id.md';
+  write(source, '---\ndate: "2026-11-25"\n---\n\nopening line\n\nrest');
+  assert.equal(readDocument(source, root).title, 'opening line');
+  assert.equal(postOpening(readDocument(source, root).markdown), 'opening line');
+  assert.equal(postOpening('\n## Principles\r\n## Design'), '## Principles');
+  const long = 'A whole paragraph. '.repeat(18).trim();
+  assert.equal(postOpening(long + '\ncontinued'), long);
+});
+
+test('post dates render with a comma and preserve historical precision', async () => {
+  const { formatPostDate } = await import('../lib/post-date.mjs');
+  assert.equal(formatPostDate('2026-11-25'), 'November 25, 2026');
+  assert.equal(formatPostDate('2026-11-03'), 'November 3, 2026');
+  assert.equal(formatPostDate('2026-08'), 'August 2026');
+  assert.throws(() => formatPostDate('2026-02-30'));
+});

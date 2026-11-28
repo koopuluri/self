@@ -1,8 +1,2 @@
-.stream {
-  display: flex;
-  flex-direction: column;
-  gap: 0;
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
+.entries { display: grid; gap: var(--space-detail); justify-items: start; }
+.entries a { max-width: 100%; overflow-wrap: anywhere; }

@@ -10,6 +10,14 @@ import { observeModelFetch } from './model-diagnostics.mjs';
 // Indexed context belongs to this service. The real document is writable
 // only by the client. Navigation decisions travel back as requested effects.
 class Context extends StreamStore {
+  contextFile(id) { return path.join(this.pi, '.runtime/retry-context', id + '.json'); }
+  saveContext(id) { return atomicWrite(this.contextFile(id), JSON.stringify({ id: this.requestId, context: this.snapshot() })); }
+  clearContext(id) { return fs.rm(this.contextFile(id), { force: true }); }
+  async restoreContext(id) {
+    const saved = await readJSON(this.contextFile(id), null);
+    if (!saved) return null;
+    const context = new Context(this.root); context.use(saved, this.receipts); return context;
+  }
   use(request, receipts) {
     this.requestId = request.id;
     const { beats, nextId, retired } = request.context;
@@ -85,6 +93,7 @@ export async function startWorker(root, plan, shouldRetire = async () => false, 
             threads: () => agent.threads(),
             archiveThreads: () => agent.archiveThreads(request.args.ids, request.args.click),
             statusSnapshot: () => composeStatus(agent),
+            xListenerStatus: () => plan('x-listener-status'),
             continueThread: () => agent.continueThread(request.args),
             reveal: () => agent.reveal(),
           };

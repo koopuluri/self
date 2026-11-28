@@ -1,0 +1,2 @@
+.player { display: block; width: 100%; background: var(--viz-bg); padding: var(--space-detail); }
+.note { color: var(--accent); }

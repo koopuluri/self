@@ -6,7 +6,8 @@
   "dependencies": {
     "@earendil-works/pi-ai": "^1.5.2",
     "@earendil-works/pi-coding-agent": "1.5.2",
-    "openid-client": "6.9.1"
+    "openid-client": "6.9.1",
+    "playwright-core": "1.65.1"
   },
   "devDependencies": {
     "electron": "^42.0.0"

@@ -11,6 +11,7 @@ import json
 import os
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -120,10 +121,10 @@ def snapshot(root, git_only=False):
     """Use an independent index; preparation never alters the user's staging area."""
     state = root / '.ghost'
     state.mkdir(exist_ok=True)
-    fd, name = tempfile.mkstemp(prefix='index-', dir=state)
+    fd, index_path = tempfile.mkstemp(prefix='index-', dir=state)
     os.close(fd)
-    os.unlink(name)
-    env = dict(os.environ, GIT_INDEX_FILE=name)
+    os.unlink(index_path)
+    env = dict(os.environ, GIT_INDEX_FILE=index_path)
     try:
         base = head(root) if git_only else None
         git('read-tree', base or '--empty', cwd=root, env=env)
@@ -133,6 +134,10 @@ def snapshot(root, git_only=False):
         candidates = {s.decode() for s in tracked.split(b'\0') if s}
         files = []
         for name in candidates:
+            if (name.startswith(('.ghost/', 'π/.runtime/')) or
+                    name.startswith(('π/threads/', 'π/logs/')) and name not in ('π/threads/README.md', 'π/logs/README.md') or
+                    name.startswith('π/chats/') and name.endswith('.json')):
+                raise RuntimeError('Private runtime record in publication candidates; check Git exclusions.')
             file = root / name
             if file.is_symlink():
                 # Git stores the relative link itself. Require its real file to
@@ -145,12 +150,23 @@ def snapshot(root, git_only=False):
                 files.append(inside(root, name))
         scan(files)
         git('add', '-A', '--', *paths, cwd=root, env=env)
+        scanner = ROOT / '.ghost/bin/gitleaks'
+        executable = str(scanner) if scanner.is_file() else shutil.which('gitleaks')
+        if not executable:
+            raise RuntimeError('Install Gitleaks before preparing a publication.')
+        rules = Path(__file__).with_name('gitleaks.toml')
+        locations = rules.with_name('findings.tmpl')
+        checked = run(executable, 'git', '--pre-commit', '--staged', '--redact=100', '--no-banner',
+                      '--config', str(rules), '--report-format', 'template', '--report-template', str(locations),
+                      '--report-path', '-', '.', cwd=root, env=env, check=False)
+        if checked.returncode:
+            raise RuntimeError('Gitleaks stopped publication review. ' + checked.stdout.decode(errors='replace').strip())
         tree = git('write-tree', cwd=root, env=env)
         entries = run('git', 'ls-tree', '-r', '-z', tree, cwd=root).stdout
         return tree, entries
     finally:
-        Path(name).unlink(missing_ok=True)
-        Path(name + '.lock').unlink(missing_ok=True)
+        Path(index_path).unlink(missing_ok=True)
+        Path(index_path + '.lock').unlink(missing_ok=True)
 
 
 def fingerprint(entries, patterns):

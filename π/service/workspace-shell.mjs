@@ -65,7 +65,10 @@ export async function workspaceCommand(store, { command, cwd = '.', check }, sig
   else if (rel === '~' || rel.startsWith('~/')) working = path.resolve(os.homedir(), rel.slice(2));
 
   const node = await nodeRuntime();
-  const env = { ...process.env, NEXT_TELEMETRY_DISABLED: '1' };
+  // Shell tools share the workspace, not the host's provider credentials.
+  const env = Object.fromEntries(['HOME','PATH','TMPDIR','USER','LOGNAME','SHELL','LANG','LC_ALL','TERM','SSH_AUTH_SOCK']
+    .filter(key => process.env[key]).map(key => [key, process.env[key]]));
+  env.NEXT_TELEMETRY_DISABLED = '1';
   const bins = [path.dirname(node), ...((env.PATH || '').split(':').filter(Boolean)), '/opt/homebrew/bin', '/usr/local/bin', '/usr/bin', '/bin', '/usr/sbin', '/sbin'];
   let shim;
   try {

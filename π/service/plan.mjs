@@ -14,19 +14,19 @@ const scope = 'openid profile email offline_access resource.invoke ' + planScope
 const initialId = 'dynamic_agent_client';
 
 // A single-use loopback listener. Ignore unrelated requests without consuming the attempt.
-export async function browserCallback(state, signal, authorize) {
+export async function browserCallback(state, signal, authorize, { port = 0, pathname = '/auth/callback' } = {}) {
   const server = createServer();
   const onListening = once(server, 'listening', { signal });
-  server.listen(0, '127.0.0.1');
+  server.listen(port, '127.0.0.1');
   try {
     await onListening;
     const origin = 'http://127.0.0.1:' + server.address().port;
-    const redirect = origin + '/auth/callback';
+    const redirect = origin + pathname;
     const completed = new Promise(resolve => server.on('request', (req, res) => {
       let url;
       try { url = new URL(req.url, origin); } catch { res.writeHead(400).end(); return; }
       if (req.method !== 'GET' || req.headers.host !== new URL(origin).host || url.origin !== origin ||
-          url.pathname !== '/auth/callback' || url.searchParams.get('state') !== state ||
+          url.pathname !== pathname || url.searchParams.get('state') !== state ||
           !(url.searchParams.has('error') || url.searchParams.has('code'))) {
         res.writeHead(400).end('Invalid sign-in callback.'); return;
       }

@@ -1,7 +1,9 @@
 ---
-title: Principles
-date: November 2026
+date: "2026-11-05"
 ---
+
+## Principles
+
 ## Design
 
 1. **Natural**. It must feel obvious. A person experiencing it should feel that they would have come up with the same thing if they tried. Simple. Not special. Easy.

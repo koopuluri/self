@@ -61,3 +61,5 @@ python3 tools/publishing/review.py purge-plan '<3/stream/notes/example.md'
 These commands write local reports without external actions. Purge planning includes known former paths, source references, Git history and archived objects. It never interprets a file deletion as permission to destroy historical records or remote objects. The manifest retains older entries for restoration; an explicit purge must account for them. The review is advisory and cannot detect every private fact or inspect all media content. Review outgoing history as well as the current diff.
 
 Public media will use [the capped gateway](../media-gateway/README.md). A publicly readable Worker does not require exposing the bucket. No Cloudflare resources are provisioned by local preparation.
+
+This checkout uses a pre-push hook for all outgoing commits. On a new clone, install Gitleaks 8 and run `git config --local core.hooksPath tools/publishing/hooks`. The hook also accepts an installation at `.ghost/bin/gitleaks`. Findings show paths, line numbers and rule names. The hook blocks private π runtime records even if force-added.

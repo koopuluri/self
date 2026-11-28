@@ -1,9 +1,13 @@
+import { replyMedia } from '../service/reply-media.cjs';
 import { Marked } from 'marked';
 import DOMPurify from 'dompurify';
 
 const markdown = new Marked({ renderer: {
   html({ text }) { return text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;'); },
-  image({ text }) { return text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;'); },
+  image({ text, href }) {
+    const media = replyMedia(href);
+    if (media) return `<span data-pi-media="${media.key}">${text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')}</span>`;
+    return text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;'); },
 } });
 
 export const linkPattern = /https?:\/\/[^\s<>"`]+|\bbeat\s+#?(\d+)\b/gi;
@@ -44,9 +48,19 @@ export function messageBody(text: string, formatted: boolean) {
   if (formatted) {
     body.append(DOMPurify.sanitize(markdown.parse(text, { async: false }), {
       RETURN_DOM_FRAGMENT: true,
-      ALLOWED_TAGS: ['p', 'br', 'strong', 'em', 'del', 'a', 'ul', 'ol', 'li', 'pre', 'code', 'blockquote', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'hr', 'table', 'thead', 'tbody', 'th', 'tr', 'td'],
+      ALLOWED_TAGS: ['p', 'br', 'strong', 'em', 'del', 'a', 'ul', 'ol', 'li', 'pre', 'code', 'blockquote', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'hr', 'span', 'table', 'thead', 'tbody', 'th', 'tr', 'td'],
       ALLOWED_ATTR: ['href', 'start'], ALLOWED_URI_REGEXP: /^https?:\/\//i,
     }));
+    for (const marker of body.querySelectorAll<HTMLElement>( 'span[data-pi-media]')) {
+      const media = replyMedia('assets/' + marker.dataset.piMedia); if (!media) continue;
+      const label = marker.textContent || media.name;
+      const node = document.createElement(media.kind === 'image' ? 'img' : media.kind === 'video' ? 'video' : 'audio');
+      if (node instanceof HTMLImageElement) node.alt = label;
+      else { node.controls = true; node.preload = 'metadata'; node.setAttribute('aria-label',label); }
+      node.src = 'stream://reply-media/' + media.key;
+      node.addEventListener('error', () => (node.closest('button.expand-image') || node).replaceWith('Preview unavailable: ' + label));
+      marker.replaceWith(node);
+    }
   } else body.append(text);
   linkify(body);
   return body;

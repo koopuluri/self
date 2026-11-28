@@ -1,0 +1,14 @@
+[extend]
+useDefault = true
+
+[[rules]]
+id = "x-app-bearer"
+description = "X app bearer token"
+regex = '''A{7}[A-Za-z0-9]{6,96}(?:%3[dD]|=)[A-Za-z0-9%_+/=.-]{25,}'''
+
+[[rules]]
+id = "oauth-console-secret"
+description = "OAuth secret displayed by a credential console"
+regex = '''(?i)(?:client[ _-]?secret|consumer[ _-]?secret)(?:[\s"':=]|\\n|\\"){1,16}(?:- (?:paragraph|generic) \[ref=[a-z0-9]+\]: )?([A-Za-z0-9_=-]{30,100})'''
+secretGroup = 1
+entropy = 3.5

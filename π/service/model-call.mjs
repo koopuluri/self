@@ -1,3 +1,4 @@
+import { transientFailure } from './retry.mjs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { randomUUID } from 'node:crypto';
@@ -12,6 +13,9 @@ export async function modelCall(agent, config, model, context, signal, link, onD
   const callId = link.callId ?? randomUUID(), startedAt = stamp(), start = Date.now(); let result, failure = null, firstTokenAt = null, returnedModel = null, planUsage = false;
   const trace = new ModelCallDiagnostics(), diagnostic = trace.summary;
   let userError;
+  const callError = () => Object.assign(new Error(userError || 'Model request failed.'), {
+    retryable: !signal.aborted && transientFailure(failure, diagnostic),
+  });
   for (const key of ['OPENAI_API_KEY', 'ANTHROPIC_API_KEY', 'GEMINI_API_KEY', 'GOOGLE_API_KEY', 'OPENROUTER_API_KEY']) {
     if (process.env[key]) trace.secrets.add(process.env[key]);
   }
@@ -23,7 +27,7 @@ export async function modelCall(agent, config, model, context, signal, link, onD
     for (const message of context.messages ?? []) if (Array.isArray(message.content)) {
       for (const block of message.content) if (block.type === 'image' && block.data) trace.secrets.add(block.data);
     }
-    const options = { maxTokens: 8192, reasoning: config.reasoning === 'default' ? undefined : config.reasoning, signal: AbortSignal.any([signal, AbortSignal.timeout(180000)]) };
+    const options = { maxRetries: 0, maxTokens: 8192, reasoning: config.reasoning === 'default' ? undefined : config.reasoning, signal: AbortSignal.any([signal, AbortSignal.timeout(180000)]) };
     if (plan) {
       const token = await agent.plan('grant');
       if (typeof token !== 'string' || !token.trim()) throw new Error('Your ChatGPT connection needs authorization.');
@@ -44,7 +48,7 @@ export async function modelCall(agent, config, model, context, signal, link, onD
     options.onProviderStreamEvent = event => {
       if (!event || typeof event !== 'object') return;
       trace.observe(event);
-      providerEvents.push(event);
+      if (trace.verbose) providerEvents.push(event);
       if (event.response?.model) returnedModel = event.response.model;
       if (event.response?.usage) planUsage = true;
       if (event.type === 'error' || event.response?.error) diagnostic.code = planDiagnosticCode(event.response?.error ?? event);
@@ -70,7 +74,7 @@ export async function modelCall(agent, config, model, context, signal, link, onD
     trace.exception = describeException(error);
     failure = error?.message ?? String(error);
     userError = plan ? planCallError(failure, diagnostic) : trace.redact(failure);
-    throw new Error(userError);
+    throw callError();
   } finally {
     const usage = result && (!plan || planUsage) && (result.stopReason !== 'error' || result.usage?.totalTokens > 0) ? result.usage : null;
     const entry = {
@@ -79,16 +83,16 @@ export async function modelCall(agent, config, model, context, signal, link, onD
       startedAt, firstTokenAt, endedAt: stamp(), durationMs: Date.now() - start, status: result?.stopReason ?? 'error',
       usage: plan && usage ? Object.fromEntries(Object.entries(usage).filter(([key]) => key !== 'cost')) : usage,
       costUSD: plan ? null : usage?.cost?.total ?? null, costBasis: plan ? 'chatgpt-plan' : usage ? usage.cost?.totalFromProvider ? 'provider-reported' : 'catalog-estimate' : 'unavailable',
-      ratesPerMillion: plan ? null : model?.cost, error: failure,
+      ratesPerMillion: plan ? null : model?.cost, error: trace.verbose ? failure : failure && 'provider request failed',
     };
     if (failure !== null || trace.attempts.length || trace.events.length || trace.frames.length) {
       entry.diagnostic = diagnostic;
-      entry.failureDetails = { httpAttempts: trace.attempts, providerEvents: trace.events, streamErrorFrames: trace.frames, streamException: trace.streamException, exception: trace.exception, sdkMessage: result?.errorMessage };
+      if (trace.verbose) entry.failureDetails = { httpAttempts: trace.attempts, providerEvents: trace.events, streamErrorFrames: trace.frames, streamException: trace.streamException, exception: trace.exception, sdkMessage: result?.errorMessage };
     }
-    entry.request = request ?? context;
+    if (trace.verbose) entry.request = request ?? context;
     if (trace.requests?.length) entry.requestBodies = trace.requests;
     if (trace.responses?.length) entry.responseBodies = trace.responses.map(chunks => chunks.join(''));
-    entry.response = result ?? null;
+    if (trace.verbose) entry.response = result ?? null;
     if (providerEvents.length) entry.providerEvents = providerEvents;
     const line = trace.json(entry) + '\n';
     const write = agent.logWrites.then(() => fs.appendFile(path.join(agent.store.pi, 'logs/model-calls.jsonl'), line, { mode: 0o600 }));
@@ -96,6 +100,6 @@ export async function modelCall(agent, config, model, context, signal, link, onD
     await write;
   }
   signal.throwIfAborted();
-  if (!result || ['error', 'aborted'].includes(result.stopReason)) throw new Error(userError || 'Model request failed.');
+  if (!result || ['error', 'aborted'].includes(result.stopReason)) throw callError();
   return result;
 }

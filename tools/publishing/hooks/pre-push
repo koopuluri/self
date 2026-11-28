@@ -1,0 +1,16 @@
+#!/bin/sh
+set -eu
+root=$(git rev-parse --show-toplevel)
+scanner="$root/.ghost/bin/gitleaks"
+if ! test -x "$scanner"; then scanner=$(command -v gitleaks) || { echo "Install Gitleaks to check outgoing history." >&2; exit 1; }; fi
+while read -r local_ref tip remote_ref base; do
+    case "$tip" in *[!0]*) ;; *) continue ;; esac
+    # A new remote ref has no base. Check its complete ancestry.
+    range=$tip
+    if git cat-file -e "$base^{commit}" 2>/dev/null; then range="$base..$tip"; fi
+    git rev-parse --verify --quiet "$tip^{commit}" >/dev/null || { echo "Review non-commit ref before publishing." >&2; exit 1; }
+    # A forced git add can otherwise bypass .gitignore.
+    protected=$(git -c core.quotePath=false log --root -m --format= --name-only --diff-filter=AMCRT "$range" -- 'π/.runtime/**' 'π/threads/**' 'π/logs/**' 'π/chats/*.json' '.ghost/**' ':(exclude)π/threads/README.md' ':(exclude)π/logs/README.md')
+    if test -n "$protected"; then echo "Push blocked: outgoing history includes private runtime records." >&2; exit 1; fi
+    "$scanner" git --no-banner --redact=100 --config "$root/tools/publishing/gitleaks.toml" --report-format template --report-template "$root/tools/publishing/findings.tmpl" --report-path - --log-opts="--root -m $range" "$root"
+done

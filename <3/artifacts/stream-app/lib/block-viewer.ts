@@ -1,6 +1,7 @@
 import { EditorState } from '@codemirror/state';
 import { EditorView, keymap } from '@codemirror/view';
 import { defaultKeymap, history, historyKeymap } from '@codemirror/commands';
+import { browserTrail } from './browser-trail';
 import type { Beat } from './types';
 
 function button(label: string, text: string, action: () => void) {
@@ -59,15 +60,14 @@ export async function openFileOrBrowser(beat: Beat, restore: () => void,
     const forward = button('Forward', '›', () => guest.goForward());
     back.disabled = forward.disabled = true;
     viewer.bar.insertBefore(back, viewer.title); viewer.bar.insertBefore(forward, viewer.title);
-    let first = true, trail = Promise.resolve();
+    const changedPage = browserTrail();
+    let trail = Promise.resolve();
     function navigated(event: Event) {
       const { url, isMainFrame } = event as Event & { url: string; isMainFrame?: boolean };
       if (isMainFrame === false || !/^https?:\/\//i.test(url)) return;
       viewer.title.textContent = url;
       back.disabled = !guest.canGoBack(); forward.disabled = !guest.canGoForward();
-      const initial = first && new URL(beat.url!).href === url;
-      first = false;
-      if (!initial) trail = trail.then(() => navigate(url)).catch(viewer.error);
+      if (changedPage(url, isMainFrame)) trail = trail.then(() => navigate(url)).catch(viewer.error);
     }
     for (const type of ['did-navigate','did-navigate-in-page']) guest.addEventListener(type, navigated);
     viewer.flush = () => trail;

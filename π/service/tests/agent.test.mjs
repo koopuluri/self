@@ -127,6 +127,9 @@ test('a submitted beat keeps its words and ID, streams before completion, and re
 });
 
 test('provider failures retain exact SDK text and original exception causes per concurrent call', async t => {
+  const oldVerbose = process.env.PI_LOG_MODEL_PAYLOADS;
+  process.env.PI_LOG_MODEL_PAYLOADS = '1';
+  t.after(() => { if (oldVerbose === undefined) delete process.env.PI_LOG_MODEL_PAYLOADS; else process.env.PI_LOG_MODEL_PAYLOADS = oldVerbose; });
   const { store, agent } = await fixture(t);
   agent.available = () => true;
   const message = 'Provider says: original detail.\n  Keep indentation and punctuation!';
@@ -276,4 +279,39 @@ test('reasoning can change alone or with an account model and survives restart',
   assert.match(await reopened.localControl('current model'), /gpt-6.2-astra · high/);
   await reopened.execute('set_reasoning', {reasoning:'default'}, {});
   assert.equal((await reopened.config()).reasoning, 'default');
+});
+
+for (const mode of ['recover', 'stop', 'steer', 'restart']) test('paused turn: ' + mode, async t => {
+  const { agent, store } = await fixture(t);
+  agent.available = () => true;
+  agent.retryDelays = [mode === 'recover' ? 10 : 60000]; agent.networkReady = async () => true;
+  let n = 0, reads = 0;
+  const execute = agent.execute.bind(agent);
+  agent.execute = (...args) => { reads++; return execute(...args); };
+  const catalog = { getModel: () => ({}), streamSimple(_model, { messages }) {
+    const i = ++n;
+    const reply = i === 1 ? { stopReason: 'toolUse', content: [{ type: 'toolCall', id: 'once', name: 'list_files', arguments: { path: 'π' } }] }
+      : i === 2 ? { stopReason: 'aborted', errorMessage: 'stream ended', content: [] }
+      : { stopReason: 'stop', content: [{ type: 'text', text: mode === 'steer' ? messages.at(-1).content : 'done' }] };
+    return { async *[Symbol.asyncIterator]() {}, async result() { return { role: 'assistant', ...reply }; } };
+  } };
+  agent.catalog = catalog;
+  const id = await agent.prompt({ text: 'read once' });
+  const until = async f => { for (let i = 0; i < 400 && !f(); i++) await new Promise(r => setTimeout(r, 5)); assert.ok(f()); };
+  if (mode !== 'recover') await until(() => agent.jobs.get(id)?.retryTimer && !agent.running.size);
+  let current = agent;
+  if (mode === 'stop') await agent.stop(id);
+  if (mode === 'steer') await agent.prompt({ chatId: id, text: 'new direction' });
+  if (mode === 'restart') {
+    clearTimeout(agent.jobs.get(id).retryTimer);
+    const thread = agent.jobs.get(id).thread; thread.retry.at = Date.now(); await agent.saveThread(thread);
+    current = new Coordinator(store); current.catalog = catalog; current.networkReady = async () => true;
+    current.organize = async () => {}; await current.initialized;
+  }
+  await until(() => !current.jobs.size && !current.running.size);
+  const chat = await current.chat(id);
+  assert.equal(reads, 1); assert.equal(n, mode === 'stop' ? 2 : 3);
+  assert.equal(chat.status, mode === 'stop' ? 'stopped' : 'idle');
+  assert.equal(chat.messages.filter(m => m.role === 'user').length, mode === 'steer' ? 2 : 1);
+  if (mode !== 'stop') assert.equal(chat.messages.at(-1).text, mode === 'steer' ? 'new direction' : 'done');
 });

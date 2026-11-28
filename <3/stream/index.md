@@ -3554,4 +3554,1260 @@ ok that works. good. <!-- beat:1911 -->
 
 /commit and push all open stuff <!-- beat:1914 -->
 
-alright. where am i? oh right i wanted to go sit for a bit. lots of ideas coming to mind, but i can feel the excitement and an excited mind is not the right mind to explore. gotta let it settle s o <!-- beat:1916 -->
+alright. where am i? oh right i wanted to go sit for a bit. lots of ideas coming to mind, but i can feel the excitement and an excited mind is not the right mind to explore. gotta let it settle so that it can see clearly and explore in a detached way. <!-- beat:1916 -->
+
+[chat with π](../../π/chats/9a758f27-3bdc-4af9-8ef6-f91398c07624.md) <!-- beat:1917 -->
+
+/how many words does this stream contain? <!-- beat:1918 -->
+
+/how many words does this stream contain? <!-- beat:1919 -->
+
+oh boy taking quite a while eh. it's lit just getting a word count. <!-- beat:1920 -->
+
+[chat with π](../../π/chats/b63f816b-a74b-4628-a85e-2c8c5f1655c9.md) <!-- beat:1921 -->
+
+ok interesting. not sure what hidden beat metadata means - oh i guess the timestamps and beat ids and whatnot. kk. aight, this count doesn't matter but was just curious. <!-- beat:1922 -->
+
+alright <!-- beat:1923 -->
+
+ease into it. got a nice americano here at sightglass in the mission. there was a really tense stiff dude typing away aggressively on his keyboard till just now when he got up and left. reminded me of my days when would execute in a really intense rigid tense aggressive way. i felt that was just the way to do things. didnt have any other gear really. looking back that was a silly way to work. forget not being enjoyable, it wasnt even long term productive. <!-- beat:1924 -->
+
+tense working helps you climb well defined hills, but is terrible to choose the right hill to climb. and as ai gets better at the climbing itself, it will serve us well to operate from a sense of calm, balance, sufficient ease. <!-- beat:1925 -->
+
+ok. i woke up with all sorts of ideas for the stream. but that is overexcitement. i dont want to build features that are cool - i want to use this workflow to actually create and explore meaningfully - and iterate on the streaming app itself only to solve an actual problem i have. actual use must determine what is built, not what looks good / is exciting in my head. and these can diverge significantly. they almost certainly diverge significantly. <!-- beat:1926 -->
+
+i was just thinking about how perfectly optimizing for a metric is retarded. like you cannot actually optimize a metric well if you only try to directly, linearly, optimize its number. this is really important to understand. say you are building a company, and you only do things that directly, or clearly, impacts revenue or valuation or whatever, you will get stuck on local maximas. the best actions - the ones that actually optimize the long term value of the metric - will actually not seem like they would positively impact the metric in the short term. or even if you know they will positively impact, it's illegible to the way in which you measure impact today. you need to always leave room for the illegible actions that will actually have the greatest impact. <!-- beat:1927 -->
+
+and the same thing applies to maximizing the value i create. optimizing for it in a narrowly obsessive way completely misses the point. in fact i would say the higher level of abstraction the metric is, the more illegible the best actions will look with respect to it. like this is an important law to internalize. increasing a specific product feature use is a low abstraction metric. increasing company revenue is higher. increasing company valuation even higher. increasing value you create across entire life even higher, increasing value a group (network, nation, etc.) even even higher. <!-- beat:1928 -->
+
+a simple example: if you want to increase the value a nation creates, i think one of the most valuable actions you can take is to fund great public parks and playgrounds for kids to play at! and you simply cannot linearly connect playgrounds and the value a nation can create. but i think they are deeply correlated. playgrounds train kids about how the world work, how to play with and work with others, and so many important lessons about life, themselves, and ofc about creating value. my greatest lessons in life came from the basketball court. a culture that doesnt allow for, or support, such play will fail. but if you approached maximizing the value a nation creates in some narrow linear way you would really just fuck things up. youd create value in the short term - maybe even for decades perhaps - but youd suffer sooner or later. sometimes i look at countries like china and india and their emphasis over the past few decades on rote learning - bec it was useful pre ai - and wonder how they will fare as such skills are no longer useful. not saying america is that much better lol, and tbh i dont know much abt china other than thru my chinese friends and reading, but i can make a reasonable comparison bw american education and indian - bec ive had both. elementary and middle school in the bay area and 4 years of high school in india and then back to the states. indian education narrowly obsessively optimizes for a narrow archetype of value creation and nearly completely misses teaching what matters - which you only really get in india outside school. most of my learning in india came from sports. school there was a jail the likes of which i havent experienced anywhere else since. and it turns children with so much potential into some of the most narrowly obsessed zombies. a tragedy. american public education isnt great, but at least in san ramon ca, there was at least some space to explore and not be purely measured against other students on some dumb standardized exam results. which is dumb. <!-- beat:1929 -->
+
+there are some who believe that competing for and winning math olympiads or whatever is the epitome of intelligence. you can see them in sf culture. theyre shitting bricks now as ai solves some of the greatest math problems ever known, falsely thinking that ai eating math means ai eating everything. its silly. itll be clear in a few years how the math olympiad winners / or that sort of archetype of person is no longer that valuable to the world, and the kind of person who is much more in tune with the human condition - who intuitively understands people, feelings, and the many facets of people and nature beyond logic and symbols - will create great value. <!-- beat:1930 -->
+
+in a way there is a sharp shift going on right now in which kinds of people will be successful. and there is a tragedy in this too... (most of) the previous crop of winners will not see this shift bec of their egos and biases (naturally they want to continue believing that their archetype is still the most valuable one even when it's not) - and yet they have the capital to back others. so naturally their investments will reflect their biases, and we will increasingly have a world in which the ones with the greatest potential are increasingly ignored and not backed by the ones holding the capital to allocate. <!-- beat:1931 -->
+
+for example: the linearly focused tech engineer mindset will quickly become useless as ai just does what they did better than they ever could. and yet they hold a lot of power and capital bec their skills were actually super valuable pre ai. so they continue to back these narrowly technical minds when in reality the ones with the greatest potential look very very different than this archetype. <!-- beat:1932 -->
+
+this is why i want personal stocks. i want to back the ones the current market is completely ignoring, who i know will actually go onto creating the most value. the age of the tech bro is now gone. it is the age of the... idk, poet? lol this new archetype cant even be labeled. they wont confine themselves to something like poetry or whatever. they will do anything and everything without fragmenting reality into manmade domains and constructs. <!-- beat:1933 -->
+
+there is a lot of work ahead. so much outdated bias and ignorance in the market rn. there is a lot of work to do to correct this. must keep working. <!-- beat:1934 -->
+
+how do i want to express myself? this prev stream of beats is something i do want to publish. but where? in what form? but firstly, why? the way is clear - every expression is a search request to find people id vibe with. this is a beautiful framing from this author i respect - henrik karlsson? (im sure ive butchered their name) - and they view blogposts this way. so the why is clear. where and how is what remains... <!-- beat:1935 -->
+
+ok lets walk! <!-- beat:1936 -->
+
+just got to sgdivis. why do i still have this super light persistent headache / sinus inflammation of sorts? drink water. more walking thru nature. i mean there are clear natural solutions to this. maybe dont eat much tday? so many things you can do to work with it. ok going pull out the laptop after i get my cap. somewhat busy aft today, i think many folks are on their thanksgiving break here. nice vibes. feels good. <!-- beat:1937 -->
+
+ok. got the coffee. now gently ease into the self. the sensations of this moment. feel whats actually going on in reality right here right now. the air. the sounds. the feeling of the wood table on my elbow. the way the phone feels in my hands. absorbed in the here and now. this is where all possibilities exist, not in some imagination land. <!-- beat:1938 -->
+
+banger coffee. great cup. something much better abt drinking coffee frm ceramic cup than paper. so satisfying. wow. one of the better cups ive had in a while. <!-- beat:1939 -->
+
+on the walk i realized there is really no point thinking about what to express and how to express it. that is the sort of linear approach that actually doesnt work. i want to allow things to flow through me and into the world. on this note, well let me switch to laptop maybe. actually nah, i like this exp for now. will keep going on phone. <!-- beat:1940 -->
+
+ok. allowing things to flow through me. well, i need to build the ability to actually ship it! so lets actually set up that flow to ship things into world. <!-- beat:1941 -->
+
+shipping things into the world - given the way the world is set up today - means publishing stuff on platforms, and to people directly (group chats or direct). this is basically what this means. and right now there is no way for me to publish straight from this stream, so thats what we need to implement now. <!-- beat:1942 -->
+
+we can keep the starting point really simple: just to my x profile. x/koopuluri. and not really worry about anything else. well, i think instagram is important for a certain kind of expression and kind of people i want to connect with. and oh there is also decentralized platforms like mastadon and bluesky. i def want to set those up as well. i havent tried out those platforms because well i thought they were ugly and didnt have a simple way to use and also wasnt really vibing with the crowds on those platforms which felt too narrowly technically oriented and whatnot. like the culture of the decentralized platforms felt off for whatever reason. but ive come to realize that there are gems everywhere. like terrence tao i think posts exclusively on mastadon iirc? ofc i only consumed him on x bec someone or the other would post his posts there. but yea, the point is that there are gems everywhere. and since pi can just post on my behalf and surface dms and comments and whatnot for my posts from across all of these platforms, it now makes sense to publish everywhere! nothing to lose and everything to gain bec there is no longer additional mental friction to do so. <!-- beat:1943 -->
+
+so its clear to me that i want to post straight from the stream. but i dont want to post... well this is a question - do i want to post the same things in the same way across them? ofc not. i think each platform lends itself to certain kinds of posts. but that being said, i think x and bluesky would just be the same. whereas youtube would be vids and insta a diff kind of vid. we dont need all of these right now. lets just start with x, bluesky and yt - and perhaps mastadon but i have no clue how that works like do i have to join servers amd whatnot? thats boring. ignore that. just x bsky and yt for now and we can expand later. <!-- beat:1944 -->
+
+what role does my website play in expression? do i even need one rn? i have the github repo that contains everything on my site anyway. and that repo is public. and then the social profiles. right? why even have a site for now? idk. i feel like i def want it bec i want the control over the presentation. im super opinionated on the feel of the presentation. why not have control over that? besides it also gives us a consistently presented source of truth for everything i express. a personal site is important. ok. <!-- beat:1945 -->
+
+ok another thing or rule that i think makes sense is: every single thing i post publicly needs to be an "artifact" in our dir. then we have a clear: artifacts is what was produced given the stream. that diff() is a really valuable data set bec it shows how thinking maps to shipping. i think. like what thinking mattered? not really thinking that does not seem linearly connected to an output artifact can still have been necessary to produce it. be careful when drawing stupid narrow conclusions from something that is not linear. <!-- beat:1946 -->
+
+also nujabes is one of my fav artists of all time. a tragedy that he passed so young. sometimes i yearn for the music he would have made if he had lived longer. whichever world he ended up in is blessed to have him. discovered him as a kid from samurai champloo. <!-- beat:1947 -->
+
+ok. so the rule is nice. say i publish a single sentence from the stream to x and bsky, then that sentence needs to be in artifacts/ with its own id such that it shows up at koopuluri.com/<id>. most smaller artifacts like this would just have such a generated id. more polished ones would have a crafted id that reflects the url slug. oh but artifacts can be dirs too - in case they are like products or whatever right? we need to think abt this - like what is the... alright let me move this to laptop bec i want to start chatting with pi abt these things. <!-- beat:1948 -->
+
+/how are artifacts set up? do they contain like the stream app repo as well? how should we think about this. propose a good architecture <!-- beat:1949 -->
+
+alright, so i'm going to set up shipping ideas to the world rn. every single thing i ship needs to have a doc in artifacts/ that reflects that thing. artifacts becomes everything we ship, and everything else is just everything else. <!-- beat:1950 -->
+
+[chat with π](../../π/chats/f300bb3d-21ec-472b-8a32-529a9f734d90.md) <!-- beat:1951 -->
+
+/let's not jump ahead to publishing, we need to first understand this organization. if the artifact is a dir rather than a doc, how would it render on the site? like koopuluri.com/stream-app - how would that look on the site? the doc is clear - whatever is in the doc is rendered as is on the site (and we basically already have that set up iirc) <!-- beat:1952 -->
+
+[chat with π](../../π/chats/f300bb3d-21ec-472b-8a32-529a9f734d90.md) <!-- beat:1954 -->
+
+/beautiful. i buy this. and i think in the website we can just do something subtle for directory artifacts - we can just add a line that says "this artifact is a directory, view directory <here>" - which links to the github url for that artifact dir. what say? <!-- beat:1953 -->
+
+ok. this is shaping up reasonably ok. it all makes sense. what are the other questions i have about this? nothing at the moment. i guess we just have to figure out how we are going to actually publish? like maybe π opens up the browser and does it? we have the x dev api stuff we can just use... and maybe something similar for bsky? and yt? ok yea so 3 platforms. and i don't even have a bsky acct yet so set that up and then do all of this... <!-- beat:1955 -->
+
+/what's the right approach here? <!-- beat:1956 -->
+
+ok and i think π doesn't yet have ability to open its own browser and do things. i think for now it just needs to, say, open up chrome or safari and control it. <!-- beat:1957 -->
+
+/let's set things up so that you can control my safari through computer use. how do we do this? guide me <!-- beat:1958 -->
+
+[chat with π](../../π/chats/f300bb3d-21ec-472b-8a32-529a9f734d90.md) <!-- beat:1960 -->
+
+![Screenshot 2026-11-25 at 2.40.26 PM.png](assets/0127255bc1fe-Screenshot_2026-11-25_at_2.40.26_PM.png) <!-- beat:1961 -->
+
+/^ can we name this not electron? this should be called the stream app. idk why you're asking permission for electron to access it all. <!-- beat:1959 -->
+
+/implement the dir artifact thing you just proposed to webiste <!-- beat:1963 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:1965 -->
+
+[chat with π](../../π/chats/d7f38d81-779d-4927-a960-a8abd33d3a3e.md) <!-- beat:1966 -->
+
+[chat with π](../../π/chats/d7f38d81-779d-4927-a960-a8abd33d3a3e.md) <!-- beat:1967 -->
+
+/stream should not be commanding safari - the π service should. let's do this the right way. set up π to have access to computer use <!-- beat:1964 -->
+
+/ok cmd+a is vv diff from cntrl+a. i use the latter to go to newline but you've overridden that in a prev task to also just select the current beat. only select the current beat without selecting entire doc for cmd+a, but leave cntrl+a to do whta it natively does. <!-- beat:1968 -->
+
+ok right now the personal site is being edited by π. but how do i preview it? i guess this is the first time i'm working on a codebase from the stream. what is the right experience for this? hmm... let's think about that. this also raises another important point, let's say π spun up the site's local dev server on lhost3000 or whatever. that is now an active service that π is managing. where can i see that? i guess i'd just ask π. yea that feels right. there is absolutely no need for another interface to view that stuff. remember, minimize surfaces. keep things as simple as possible. <!-- beat:1969 -->
+
+ok but how to preview it? so let's say the site is being edited, i want to inspect it so i launch the browser block? yea that makes sense. and it would just take the entire window and whatnot so i can see it there. but what about seeing and testing in mobile? i guess for now i'll just trust π. lol. <!-- beat:1971 -->
+
+[chat with π](../../π/chats/d7f38d81-779d-4927-a960-a8abd33d3a3e.md) <!-- beat:1972 -->
+
+/are you saying you already gave it permission or this is something i need to do? your words say "i opened Accessibility in System Settings." - by this do you mean you already did all of this? your wording is so vague and confusing <!-- beat:1973 -->
+
+[chat with π](../../π/chats/f300bb3d-21ec-472b-8a32-529a9f734d90.md) <!-- beat:1975 -->
+
+[chat with π](../../π/chats/f300bb3d-21ec-472b-8a32-529a9f734d90.md) <!-- beat:1976 -->
+
+/woah what do you mean you made this change in stream-app? this request was for my personal site, NOT the stream-app loool <!-- beat:1974 -->
+
+[chat with π](../../π/chats/0e86e30f-9307-4752-9a7d-71e2e3ea26be.md) <!-- beat:1978 -->
+
+[chat with π](../../π/chats/0e86e30f-9307-4752-9a7d-71e2e3ea26be.md) <!-- beat:1979 -->
+
+/archive thread <!-- beat:1977 -->
+
+[chat with π](../../π/chats/0e86e30f-9307-4752-9a7d-71e2e3ea26be.md) <!-- beat:1981 -->
+
+[chat with π](../../π/chats/d7f38d81-779d-4927-a960-a8abd33d3a3e.md) <!-- beat:1982 -->
+
+[chat with π](../../π/chats/d7f38d81-779d-4927-a960-a8abd33d3a3e.md) <!-- beat:1983 -->
+
+[chat with π](../../π/chats/f300bb3d-21ec-472b-8a32-529a9f734d90.md) <!-- beat:1984 -->
+
+/can you run my personal site dev server so that i can see this in the stream <!-- beat:1980 -->
+
+/i've given accessibility permissions as asked, plz confirm you have them <!-- beat:1985 -->
+
+[chat with π](../../π/chats/f300bb3d-21ec-472b-8a32-529a9f734d90.md) <!-- beat:1987 -->
+
+/open http://127.0.0.1:3100/stream-app <!-- beat:1986 -->
+
+[http://127.0.0.1:3100/stream-app](http://127.0.0.1:3100/stream-app) <!-- beat:1989 -->
+
+[127.0.0.1](http://127.0.0.1:3100/stream-app) <!-- beat:1990 -->
+
+[github.com](https://github.com/koopuluri/self/tree/main/%3C3/artifacts/stream-app) <!-- beat:1991 -->
+
+[github.com](https://github.com/koopuluri/self/tree/main/%3C3/artifacts/stream-app) <!-- beat:1992 -->
+
+[127.0.0.1](http://127.0.0.1:3100/stream-app) <!-- beat:1993 -->
+
+[127.0.0.1](http://127.0.0.1:3100/stream-app) <!-- beat:1994 -->
+
+[127.0.0.1](http://127.0.0.1:3100/stream-app) <!-- beat:1995 -->
+
+[127.0.0.1](http://127.0.0.1:3100/stream-app) <!-- beat:1996 -->
+
+[127.0.0.1](http://127.0.0.1:3100/stream-app) <!-- beat:1997 -->
+
+[127.0.0.1](http://127.0.0.1:3100/stream-app) <!-- beat:1998 -->
+
+/every time i open a url, it shows up twice in the stream - let's fix this <!-- beat:1988 -->
+
+![Screenshot 2026-11-25 at 2.55.07 PM.png](assets/d45f148f4fa1-Screenshot_2026-11-25_at_2.55.07_PM.png) <!-- beat:2000 -->
+
+/^ also what is this <!-- beat:1999 -->
+
+[chat with π](../../π/chats/d7f38d81-779d-4927-a960-a8abd33d3a3e.md) <!-- beat:2002 -->
+
+[chat with π](../../π/chats/d7f38d81-779d-4927-a960-a8abd33d3a3e.md) <!-- beat:2003 -->
+
+/in the chat message bubble that you can send to me here in the stream, are you able to include an image? if not, let's update the chat bubble comp or wahtever so that you can do this. like if i ask you to show me a screenshot, you should be able to take it and present it to me here in this steram within your bubble - so that i know it came from you! let's set this up and then take a screenshot of the stream app icon on the desktop and send it to me here in the stream whenever you have it so that we can test that functionality out as well as your ability to take screenshots <!-- beat:2001 -->
+
+ok where am i? few things going on right now, also the browser block view thing in the stream is garbage. lol. that was an atrocious experience for some reason. need to understand why. <!-- beat:2004 -->
+
+also, when π takes a screenshot and adds to stream, it should basically work the way it works for me - it adds that screenshot to assets/ and then within its chat bubble just references that source url in markdown syntax and then the image shows up within the bubble? and when i click on that image it should open it up the same way that other media images open up. that is the expected behavior. and it should be able to send multiple images / videos and wahtnot and it should all just show up within its message bubble. that is what i want to see. <!-- beat:2005 -->
+
+/^ is this how things work? if not make this happen plz. thnx. <!-- beat:2006 -->
+
+[chat with π](../../π/chats/8aa5a77e-1691-48d0-b2a1-cd100bae175e.md) <!-- beat:2008 -->
+
+[chat with π](../../π/chats/8aa5a77e-1691-48d0-b2a1-cd100bae175e.md) <!-- beat:2009 -->
+
+/archive <!-- beat:2007 -->
+
+[chat with π](../../π/chats/8aa5a77e-1691-48d0-b2a1-cd100bae175e.md) <!-- beat:2011 -->
+
+[chat with π](../../π/chats/f300bb3d-21ec-472b-8a32-529a9f734d90.md) <!-- beat:2012 -->
+
+[chat with π](../../π/chats/f300bb3d-21ec-472b-8a32-529a9f734d90.md) <!-- beat:2013 -->
+
+/how does my website publishing work? i know it's on vercel. i don't have vercel set up on this laptop so we can wait until we get to older one to publish to actual koopuluri.com, but i'd like to remember the way publishing works <!-- beat:2010 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2015 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2016 -->
+
+ok my internet here is atrocious - tethering sucks ass. imma go to reveille and work from there. i hope they have wifi today and aren't counting this as a weekend? let's see... onward! this also lets us test how threads are resumed. bec there is an ongoing one now and i'm about to close my laptop. great! <!-- beat:2014 -->
+
+ok so what happened when the thread was paused? let's find out. one good thing is that its title is red in the thread pane. <!-- beat:2018 -->
+
+[chat with π](../../π/chats/d7f38d81-779d-4927-a960-a8abd33d3a3e.md) <!-- beat:2019 -->
+
+[chat with π](../../π/chats/d7f38d81-779d-4927-a960-a8abd33d3a3e.md) <!-- beat:2021 -->
+
+/continue <!-- beat:2020 -->
+
+ok nice. that's not a bad experience. fine for now at least. in the future maybe it auto restarts or whatever, actually why not just build it now? <!-- beat:2022 -->
+
+/^ wyt? propose a good way to do this before making any changes <!-- beat:2023 -->
+
+i have to get used to just invoking π. in the prev beat i was writing - i had the desire but i hesitated to get π to work on it. that stems from an outdated pre ai conditioning when it was actually difficult to execute. in that world, i had to let go of many desires i had for the sake of focus because they actually came at the cost of executing something. that is no longer the case (or rather far less of a case now), which means as i stream a desire i should just get π to start thinking about it right away. i mean eventually i won't even need to invoke π - it'll always be listening for desires and know which ones to pick up and which ones to let go of – but it'll take some time before we get there... <!-- beat:2024 -->
+
+[chat with π](../../π/chats/6c1948f5-365a-491a-8cc7-5418eb8cdeb0.md) <!-- beat:2026 -->
+
+/great. and when it is paused, make it yellow / orange color perhaps so that i know that they are all waiting to be tried again? or whatever color / whateveer you think is good. i have faith in you. go ahead and implement <!-- beat:2025 -->
+
+[chat with π](../../π/chats/d7f38d81-779d-4927-a960-a8abd33d3a3e.md) <!-- beat:2028 -->
+
+[chat with π](../../π/chats/d7f38d81-779d-4927-a960-a8abd33d3a3e.md) <!-- beat:2029 -->
+
+/this is good. but if the screenshot is smaller than the width of the bubble - or rather generally let's center the images <!-- beat:2027 -->
+
+[chat with π](../../π/chats/f300bb3d-21ec-472b-8a32-529a9f734d90.md) <!-- beat:2031 -->
+
+[chat with π](../../π/chats/f300bb3d-21ec-472b-8a32-529a9f734d90.md) <!-- beat:2032 -->
+
+/too many words. what is needed to set this up on this laptop? <!-- beat:2030 -->
+
+[chat with π](../../π/chats/f300bb3d-21ec-472b-8a32-529a9f734d90.md) <!-- beat:2034 -->
+
+ok i guess i'll do this when i get home to the other laptop. will leave thread open for now and move on. <!-- beat:2033 -->
+
+[chat with π](../../π/chats/d7f38d81-779d-4927-a960-a8abd33d3a3e.md) <!-- beat:2036 -->
+
+[chat with π](../../π/chats/d7f38d81-779d-4927-a960-a8abd33d3a3e.md) <!-- beat:2037 -->
+
+/archive thread <!-- beat:2035 -->
+
+[chat with π](../../π/chats/d7f38d81-779d-4927-a960-a8abd33d3a3e.md) <!-- beat:2039 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2040 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2041 -->
+
+ok you have computer access, and on safari i have my x and yt signed in. shouldn't this be enough for us to get started with the publishing stuff? actually no, the api is better bec we want to listen to updates. ok let me actually think about what i want here. what i want here is: look we publish everything from the stream, that is clear. once we publish an artifact, i want us to be listening for signals that matter, that require us to act on them. what are those signals? <!-- beat:2042 -->
+
+firstly i do not give a flying fuck about likes. in fact, we shouldn't even expose my attention to likes. if not likes, what matters? comments matter. but not on yt, only on x. yt comments are garbage. on x, i want to actually reply to commends bec they are often (at least in my exp so far)... ok "often" is not the right word, "sometimes" they are well thought out and good feedback. so i want to expose myself to replies to anything i post - if they are good replies. i don't want to think about the no information gain replies - which are actually the norm. like if you ship something there's all this "congrats!" or whatnot bs. i don't care about those replies as well. besides replies is there anything else? well let's think about likes for a second. oh and then there are views. views are absolutely garbage metric to ever optimize for. what gets views is often very different from what is useful / truthful / valuable. like there is prob a negative correlation even. so let's put aside views for sure. likes are better than views since they require explicit intention to express the like. but what do i do with likes? like if i get notified that 100 people liked a post or whatever, what am i supposed to do with that? using that as a metric to optimize for is dumb because creating value has little to do with getting likes. i only care about the former. so really there is no metric here that i actually want to see. all that matters is whether this expression is getting me connected with people worth connecting with. that's about it. <!-- beat:2043 -->
+
+ok let's think about that. there is some nuance here that is worth grasping. let's explore... replies from the right people, dms from the right people, follows from the right people - bec. then the dm channel is open – these things actually matter. not just right people, but also right intent. like if there is someone unknown who replies to a post about a product i'm working on with an interesting question or a desire to use the product - that is great! i want to pay attention to that signal. i want to know about that. and that's all that matters because it is such relationships that lead to creating value. if they end up paying for a product i make or we work together to build something or whatever - that's when value is created. likes don't mean shit. honestly. seriously. <!-- beat:2044 -->
+
+ok... good. and what about youtube? well yt stats entirely are utterly useless. that is the sad truth of it. then why even post there? bec. why not? it may get the idea to the right people who are not on x, who then go to my x link from yt to dm me and get connected. potential upside, and zero downside. so yea. ok i'm thinking we get started with x and yt. and do things through the api bec that's cleaner. i have an x dev acct with an api key i think. not sure how that works for yt. <!-- beat:2045 -->
+
+/let's set this up according to these thoughts. summarize what we are doing, and present the next steps to actually implement these connections so that we can publish straight from stream <!-- beat:2046 -->
+
+[chat with π](../../π/chats/6c1948f5-365a-491a-8cc7-5418eb8cdeb0.md) <!-- beat:2048 -->
+
+[chat with π](../../π/chats/6c1948f5-365a-491a-8cc7-5418eb8cdeb0.md) <!-- beat:2049 -->
+
+/archive <!-- beat:2047 -->
+
+[chat with π](../../π/chats/6c1948f5-365a-491a-8cc7-5418eb8cdeb0.md) <!-- beat:2051 -->
+
+[chat with π](../../π/chats/f300bb3d-21ec-472b-8a32-529a9f734d90.md) <!-- beat:2052 -->
+
+[chat with π](../../π/chats/f300bb3d-21ec-472b-8a32-529a9f734d90.md) <!-- beat:2053 -->
+
+oh yea i'm keeping this thread open as a todo - so that i set up the entire website publishing flow once i get home. okk. cool. onward. <!-- beat:2050 -->
+
+[chat with π](../../π/chats/f300bb3d-21ec-472b-8a32-529a9f734d90.md) <!-- beat:2055 -->
+
+[chat with π](../../π/chats/f300bb3d-21ec-472b-8a32-529a9f734d90.md) <!-- beat:2056 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2057 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2058 -->
+
+ok i need some more clarity on this flow from my perspective, like about my exact experience to craft artifacts and ship them. let me think about what i want. <!-- beat:2054 -->
+
+so, for example, i want to make a post about how i use social media given the beats above that contain my beliefs about why likes don't matter etc. there are a few beats above that are relevant, but the x post i imagine is literally a crisp 1 - 2 sentence para that we post, that captures the essence of it. so essentially there is a "crafting" process that turns beats in the stream into an "artifact" that is worth publishing, that we "publish" after it is crafted. <!-- beat:2059 -->
+
+so the steps to creating an artifact is: express the seed in the stream, create and iterate on the artifact from the seed (in the stream itself ofc), and once the artifact is ready to publish, we publish() from the stream - a simple chat message with π telling it to postI (artifact) - and this is like a function that we have ready that applies to this scenario. great. <!-- beat:2060 -->
+
+now what about the signals i want? let's say a DM or reply for a post comes in via the api (which lets us listen to these) - and π receives them because we have the webhook set up and everything. what do i want to see and where do i want to see it? you know this is super simple. it just shows up in the open thread pane. that is good. the open thread pane is the pane for everything that π thinks needs my attention. that's what it is. fundamentally. <!-- beat:2061 -->
+
+and let's also expand the notion of a "thread". a thread is simply a thread of consciousness. whether that is to perform an action, consume information, whatever - it doesn't matter. it is π saying here are threads of consciousnesses that i want you to pour your attention to - in this order (i mean it sucks at prioritizing now, but π will get better at this over time). <!-- beat:2062 -->
+
+great. now how would that dm / reply / <x> followed me (only if x is someone π deems is someone worth connecting with) - show up in the pane? i think all of them need to lead with the profile pic of that person. so like "<pic> <name> dm's you asking <overview>", or "<pic> replied to <post>: <summary>", etc. that is a simple format. and i want their profile pics there so that i can feel the human warmth in the potential connection. it is not some action, it is the possibility to form a relationship, and that is a special thing - more important than anything else that can show up in the left pane. <!-- beat:2063 -->
+
+and for now the filter doesn't have to be strong. literally any verified profile that replies or dms or follows should just show up there. but in a little bit we can craft the prompt to more intelligently, tastefully filter even verified profiles. great. <!-- beat:2064 -->
+
+/is this experience clear? what do we need to do in order to set this up? you have my safari - feel free to go get started, get my api keys, and everything and save them in env or whatever. or actually, should i do that from codex? the thing is, if those keys show up in your chat, then they are pushed to github, which is a problem. i'll start a sep thread to think about privacy and security of this stuff, so don't worry about that, focus on what we need now to set up this flow and this listening for signals and whatnot. <!-- beat:2066 -->
+
+/let's think about privacy and security - if π is adding api keys to env, will that show up in the thread info that is then pushed to github? how do we secure this? <!-- beat:2067 -->
+
+ok there is a serious problem here. for computer use, i think π is actually using my own cursor and whatnot? this needs to work the way codex does - which spins up its own cursor and whatnot. i wonder what we need to do to set up something similar? how does this work for codex? how do we set up computer use and browser use on the same computer such that π can do things on its own on this computer as i continue to stream? - i pasted this in codex and will address this there. <!-- beat:2068 -->
+
+basically anything that requires updating this system at the most meta level, i go to codex to do it. kind of like that saying if you want to understand the mind you have to step outside of the mind and observe it as a witness? - the ancients used this framing. makes sense right? to fix something you have to step outside of it so that you can first see it objectively! and that's what it feels like when i go to codex to do certain tasks that i feel require an "outside" vantage point to the entire system. <!-- beat:2069 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2071 -->
+
+and there is a problem. there is a never ending thread now of π trying to control the browser to get the api key and whatnot, but i took back focus from the browser so i don't think it can do that (bec it was trying to do it using my own cursor and workspace i think?) and now it's like stuck i think. but the thread has not stopped. so this is a bug we should work on perhaps. will check this out from codex. <!-- beat:2070 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2073 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2074 -->
+
+a b <!-- beat:2072 -->
+
+[chat with π](../../π/chats/9e759c6d-5325-4639-9883-de69f1253f85.md) <!-- beat:2075 -->
+
+[chat with π](../../π/chats/9e759c6d-5325-4639-9883-de69f1253f85.md) <!-- beat:2077 -->
+
+what if we just have a good security pass on commits before pushing anything to github and just be ok with that? i wonder if that will suffice. yea this requires me to better understand how things are working here. some unknowns here that are causing some stress lol. <!-- beat:2076 -->
+
+ok yea a few things to figure out. i'm working with codex rn to figure out how to get π to have its own cursor / browser / computer use env so that it doesn't clash with mine. <!-- beat:2079 -->
+
+but in the meantime... ok cool codex tells me there's like a complete browser use service that openai offers. nvm local seems to be better. makes sense. just use a damn browser on this machine. no need to do some fancy cloud shit. keep things simple. ok so codex is working on the local browser stuff. once that is done i'll get back to setting up the posting on socials thing. <!-- beat:2080 -->
+
+ok... where am i? lots of threads in the mind. but most of them aren't threads that i need to give space in my mind to tbh. ai today, or in a few months, will knock those out entirely on its own. need to go a few levels higher. what are the higher order desires / threads here? what are the possibilities in this moment? in the present? <!-- beat:2082 -->
+
+just want to express gratitude for artificial intelligence. i'm feeling so grateful for it right now. it just handles so so so much of the kind of work that i never wanted to, and never will want to, do. really. what a blessing. what a time to be alive. i literally sit here, express desires and watch them get fulfilled. i mean that's just great. and if the game comes down to having ideas, then that's precisely the game that i think i can be fucking great at. that's the craft i'm going to train for. and i believe i have the innate instinct for it. almost like i've been training this for a long long time already. <!-- beat:2083 -->
+
+ok so codex says that π now has its own browser thing. let's test this out. <!-- beat:2084 -->
+
+/let's log into x.com on your browser <!-- beat:2085 -->
+
+well nothing has happened yet. <!-- beat:2086 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2087 -->
+
+/let's try that again, i think codex fixed the issue <!-- beat:2088 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2090 -->
+
+ok nvm codex is going to download actual chrome and just set up π to use that. no testing version or whatnot.  <!-- beat:2089 -->
+
+[chat with π](../../π/chats/9e759c6d-5325-4639-9883-de69f1253f85.md) <!-- beat:2091 -->
+
+[chat with π](../../π/chats/9e759c6d-5325-4639-9883-de69f1253f85.md) <!-- beat:2093 -->
+
+yea idk i'll deal with this privacy security stuff later. not imp rn. <!-- beat:2092 -->
+
+/let's log onto x on your browser <!-- beat:2094 -->
+
+/ok ive signed into x and my yt (both @koopuluri) in your browser, let's now set up the social posting flow we discussed earleir. i have an x dev acct as well, let's set everything up <!-- beat:2095 -->
+
+alright, let's see how well this works now. i hope it can figure things out. i mean it ofc can figure things out. just need the integrations / connectors / permissions etc. to be set up correctly. that's all. <!-- beat:2096 -->
+
+alright... some more thoughts on the posting to socials flow... before that, i just noticed a desire to see what π was up to in this current moment for an ongoing thread. when i hovered on the thread in the pane, i wanted to see a little widget appear to its right with the actual "thinking" or actions or whatever π was actively doing in that thread in that moment. this is a desire i have to curb. i should not have visibility into that. or rather, visibility into that is a waste of my attention. i need to just have faith that π is going to do it. and if it can't, it'll come back to me with a concise summary of why it couldn't and ask for help / feedback or whatever. and that is when i can give it attention, but this desire to "peek into" an ongoing thread is not healthy. it will hold me back bec. it is a waste of time. let ai do its thing, you do your thing. don't meddle. pay attention to the thing that only you can pay attention to - the natural flow of things within you. <!-- beat:2097 -->
+
+ok interesting. i was just imagining a way to present this streaming exp. that was a p nice "launch video" for this that i saw in my mind's eye. but this is premature thinking. there is no need to think about that rn. "premature thinking" lol. <!-- beat:2099 -->
+
+naval had this thing he referred to as "proof of work" back in the day. like if you're building something and want feedback or want to work with someone or raise money or whatever, you need to send a "proof of work" along with your request - like a demo or code or paper or whatever - something that demonstrates a glimpse of what you are building. i think as ai gets better at building for us, we will need to show "proof of thinking" - which is the actual work now. by thinking i mean, the trains of thoughts that represent how you explore questions, ideas, etc. the flow of your mind. i see a future in which people make sense of others by asking their π to interpret another person's stream to see how deeply they've thought about something or whatever. <!-- beat:2100 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2101 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2102 -->
+
+/done <!-- beat:2098 -->
+
+/let's craft an artifact with the opening line "proof of work" -> "proof of thinking". <!-- beat:2103 -->
+
+^ this is a really good flow to turn a stream into a post that we can publish. i like that. damn. just stream naturally and whenever you feel like there is a post and you feel the opening line (which is the most imp thing), then can just get π to start shaping it to publish. vv cool. <!-- beat:2104 -->
+
+and once again, there will come a day when π applies its own judgement about what is worth shaping into a post - even that won't be something i do. it'll just start shaping something once enough of material is there and will just present it to me for feedback / asking to publish if ready. <!-- beat:2108 -->
+
+the underlying principle / north star here is to let me just stream - and not just stream, but stream toward higher order ideas. that's the direction we need to work toward. more just streaming + higher order (more ambitious, fundamental, etc. ideas). as ai gets better, the higher order i go, and the more it can just figure out how to translate stream -> worthwhile artifacts. beautiful. i think the way we are keeping track of work will set us up well to train the model that "fires" when it's time to craft an artifact from things in the stream. beautiful. <!-- beat:2109 -->
+
+on this note, i see many models here. like many sub-models, that i guess are part of the same larger model - koopuluri v1.0 etc. - that will be able to do all of these things. like for every judgement π will just hit koopuluri vX.X to basically access my taste which is represented in the model. π will use me to serve me. nice. this is the shape of this exploration. capture the right data and start training the model of me that represents my taste across everything i do. <!-- beat:2110 -->
+
+/what do you make of this? how would we go about training such a model? my friend G shared with me: https://thinkingmachines.ai/tinker/ - as something we can use to train such a model. research this and propose how we can get this started. i feel like we will soon have enough meaningful data to get this work started <!-- beat:2111 -->
+
+<!-- beat:2112 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2113 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2114 -->
+
+/go ahead and do all that. don't worry about secrets in your eyes - we will clean thigns up before pushing to github so don't worry. just get every single thing set up here and let's try things out <!-- beat:2107 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2116 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2117 -->
+
+/i have no idea what this means. i can't open artifacts. show me what it actually contains <!-- beat:2115 -->
+
+[chat with π](../../π/chats/8a319766-7740-49a6-b07a-ddd4f851a436.md) <!-- beat:2119 -->
+
+[chat with π](../../π/chats/8a319766-7740-49a6-b07a-ddd4f851a436.md) <!-- beat:2120 -->
+
+[tinker-docs.thinkingmachines.ai](https://tinker-docs.thinkingmachines.ai/cookbook/recipes/decisions/) <!-- beat:2121 -->
+
+/i want you to think about the right starting point and which data to use from this repo to train it. choose a simple decision starting point and look this stream / repo to see how we can construct the data <!-- beat:2118 -->
+
+[π request](https://koopuluri.com/stream/2118) <!-- beat:2153 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2123 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2124 -->
+
+/ok firstly, there is some instruction somewhere in this repo that instructs π to leave comments in docs with the > π: formatting - let's remove that instruction entirely. never leave comments like this in docs and artifacts ever again. secondly, we need a function / prompt for turning stream beats into an artifact post. one of the instructions in that must be that each post must be self-contained. if it is not self-contained, then it needs to reference a prev artifact - (on x - like a quote post of that prev post) so that the audience can follow the entire thread. before doing anything let's actually think this through - propose this system. like when i say let's turn this into an artifact, that itself is a function that first determines what kind of artifact - essay / post / video or hwatever perhaps - and then each type of artifact is its own function wiht its own isntructions bec each flavor of artifact is approached differently i would think. not sure. think through this and propose an implementation strategy <!-- beat:2122 -->
+
+[π request](https://koopuluri.com/stream/2118) <!-- beat:2126 -->
+
+[π request](https://koopuluri.com/stream/2118) <!-- beat:2127 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2128 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2129 -->
+
+woah woah why is there any change to stream app... ok i'm confused i think you did something wrong here. how exactly did you implement publishing to x / yt etc.? the way it works is just through chat. not through some kind of highlighting and tooltip right? like there should be no change to the interface of stream EXCEPT in the thread pane which now has a new kind of thread that shows the profile pic at the start. actually this is not a new kind of thread, but just the same notion of a thread but expanded to show an image at the start - and thus some threads show the profile pic. <!-- beat:2125 -->
+
+/^ wyt? let's align on the approach here and not bloat things up. need to keep things super simple <!-- beat:2130 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2132 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2133 -->
+
+/there's another imp thing here - whenever we create an artifact and post it, in that artifact file, we need to link to all of its posts. like [view on x](/...), [view on youtube](...), etc. this way this function can know how to reference a prev post as a quote post for another post that needs to reference it. ya know? propose this as part of this architecture. use less words please i'm a lazy bum, just give me the gist really simple and concisely <!-- beat:2131 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2135 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2136 -->
+
+/great yes! fix this plz. and yea the webhook should just create a "new thread", but with the profile pic as part of the thread's iconSrc or whatever - use good judgement to design this schema, but yea go ahead and fix and implement this <!-- beat:2134 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2138 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2139 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2140 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2141 -->
+
+/ok what is the entire system now for posting - like the top level judgement about what kind, the sub function and the way all of this works <!-- beat:2137 -->
+
+[π request](https://koopuluri.com/stream/2118) <!-- beat:2143 -->
+
+[π request](https://koopuluri.com/stream/2118) <!-- beat:2144 -->
+
+/try again plz <!-- beat:2142 -->
+
+/try again the thread about choosing the right starting point for the model <!-- beat:2145 -->
+
+ok looks like π is returning an invalid. damn, this thing is breaking apart lolll. <!-- beat:2146 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2147 -->
+
+/ok great and in the make post (leave out the other functions for now we just start with make post) - we have thei nstructions aobut self containedness and to ref prev artifacts if we are building on them etc. right? if that is the case, go ahead and implement this so that we can test it out for the first post <!-- beat:2148 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2150 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2151 -->
+
+/live listening is off? as in the webhook for x is not active for replies dms and new follows from verified followers? actualy let's talk about that. when the webhook is fired, what happens? is there a prompt (a fucntion i'd presume) that is responsible for "processing" the event? and what does that function called and what is it rn? walk me through all of this <!-- beat:2149 -->
+
+ok navigating multiple threads here is getting CHAOTIC lol. so much going on... but that's not bec of the interface. this would be even more chaotic in like codex or whatever. the chaos is in having many simultaneous threads of attention going. the context switching is taking a toll. <!-- beat:2152 -->
+
+[chat with π](../../π/chats/8a319766-7740-49a6-b07a-ddd4f851a436.md) <!-- beat:2154 -->
+
+[chat with π](../../π/chats/8a319766-7740-49a6-b07a-ddd4f851a436.md) <!-- beat:2156 -->
+
+hmm... ok i don't want to think about this now, going to punt this. <!-- beat:2155 -->
+
+/archive thread <!-- beat:2157 -->
+
+[chat with π](../../π/chats/8a319766-7740-49a6-b07a-ddd4f851a436.md) <!-- beat:2159 -->
+
+also why the hell was that thread called "choosing b/w/ stream designs"? that has nothing to do with the model right? wow. this is bs. <!-- beat:2158 -->
+
+/^ help me udnerstand why that thread had that seemingly irrelevant title? <!-- beat:2160 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2162 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2163 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2164 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2165 -->
+
+/please be concise. are we listening or not? if we are not listening can you you set it up to listen. and if we are listening, what exactly is happening when the events for the signals we want come in?  <!-- beat:2161 -->
+
+[chat with π](../../π/chats/6dd9ba31-b882-4e72-abaa-ee2482864fab.md) <!-- beat:2167 -->
+
+[chat with π](../../π/chats/6dd9ba31-b882-4e72-abaa-ee2482864fab.md) <!-- beat:2168 -->
+
+/the title should summarize the essence of the entire thread - not a micro decision / question within the thread. is there an opp. here to update the prompt that determines the title? what is the current prompt and what is the better one given this? <!-- beat:2166 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2170 -->
+
+/what do you mean by direct X listener vs. public webhook?? the api lets us listen right why aren't we just setting up a listener with the api? and i'm not going to make this connection or paste tokens or wahtever - you must do this yourself. if you cannot, tell me what you need to enable you to do this. you must never ask me to do dumb work like this unless absolutely required. <!-- beat:2169 -->
+
+[chat with π](../../π/chats/6dd9ba31-b882-4e72-abaa-ee2482864fab.md) <!-- beat:2172 -->
+
+/great proposal. update the prompt <!-- beat:2171 -->
+
+ok something i just realized in this chaos, if we look at this example, it's clear to me that π is better positioned than i am to propose when to archive threads and when to keep them alive. like i honestly have no idea if after the prompt is updated, whether we've actually completed what we set out to complete in that thread! having π work to actively complete and close threads would be a huge win and reduce this chaos. <!-- beat:2173 -->
+
+let me actually think about that for a second... how would i want that to happen? i need to slow my mind down. <!-- beat:2174 -->
+
+that's the thing about many threads and context switching and whatnot. external chaos becomes internal chaos. the mind starts racing faster to keep up with everything, i start typing faster and whatnot. not a good thing lol. i want to design this experience / workflow to really protect me from rapid context switching. there are basically more things that π can do here for me that will better protect my attention. so let me think about this from the ground up. let me analyze the experience i just had with many simultaneous threads. i mean if you scroll up you can see just how my attention was pulled to many diff threads - and the timestamps are also there. lot of context switching. <!-- beat:2175 -->
+
+that is really cool. one can literally just look at this stream to understand how scattered my attention is. i also have to take the blame here. this isn't just about the interface / workflow / π - it is also about my own judgement for how i chose to scatter my attention. i have to be better about not doing that. i have to be much better about open threads sitting with action items / responses from π that i don't open until i think things through well. fast thinking is a sign of internal chaos (most of the time - there are obv exceptions). need to slow things down so that we actually make the right decisions here. if i'm not careful - like that example from earlier where π literally added some dumb tooltip / cmnd shift p to post or whatever BS - we will add unnecessary complexity. law of nature is increase in complexity. to keep things simple is like swimming upstream. requires strength. <!-- beat:2176 -->
+
+ok i just had a good idea (i hope) during the prev beat. i need to operate at more meta threads. like when there is a lot going on, i should do the following: <!-- beat:2178 -->
+
+/summarize open threads - what are we trying to do and how far along have we gotten for each - keep as concise as possible plz. <!-- beat:2179 -->
+
+[chat with π](../../π/chats/24021af5-5089-4ac2-ae1e-d11ed4f7815e.md) <!-- beat:2181 -->
+
+^ well that was a terrible answer, but you get the gist. there is a skill here to write that basically summarizes open threads and helps me operate on them from a meta vantage point without letting my own attention get lost in the chaos. i also really like how the prev "summarize open threads" didn't open a new open thread? wait, why didn't it? it should right? <!-- beat:2180 -->
+
+/^ ? <!-- beat:2182 -->
+
+this one opened a new thread. good. yea ok this is a really good opportunity to think deeply about this multiple thread system and how to work with multiple threads without letting it get chaotic. hmm... i'm also feeling a nice walk... maybe it's time to walk back home and pick up from there? and get some food on the way possibly? what do i want to eat today? it's a bit chilly... so maybe... ramen? idk. maybe not. kk we'll figure it out in motion. <!-- beat:2183 -->
+
+but before i go, a thought i have is that i don't want to talk about this streaming workflow, this app, and all of this until much further down the line – until i've like published a few worthwhile ideas. until i've proven to myself that this experience creates value for me – which i will only know if it helps me create things that are valuable to others. until then all of this means nothing and i shouldn't trust how i feel about it rn. <!-- beat:2184 -->
+
+on that note... well, i'm sort of feeling like saying something more. but is that just a feeling - a craving, an urge - or is there actually something worth saying? i think it's just an urge so i'm going to let it go and get started on my walk. tc! <!-- beat:2185 -->
+
+alright. well, i'm here at corgi cafe on thanksgiving, packed with a bunch of folks seemingly working on stuff. lol. not such a great energy tbh. there's something about working out of spaces like this that doesn't feel good. let me explore why... i think it comes down to the motivations. don't get me wrong i was, have been, and continue to be a part of the rat race. the rat race is like water - a fish in water can never escape it even though it feels like it has. that's how subtly the rat race has a grip on us - at the subconscious level of our minds. we are evolved for the rat race. mimetic theory <> rat race deeply connected. we derive a sense of purpose by simply mimicking what others are driven by. humanity is one big meme. this is why delusions spread so rapidly. there's a concept called group psychosis - i mean there's a specific term for this - and it's evident when one group gets disconnected from everyone else and gets deep into their own collective psychosis. it's evident from the outside that they're deluded but they don't realize it (ahem - because they are deluded). but it's almost certainly true that all of us are partaking in a group psychosis that we cannot tell, but someone (or an alien) who is grounded in reality can tell in us in the way we can for a smaller group. we just don't call ours group psychosis because it's the mainstream delusion - which just isn't called a delusion anymore. <!-- beat:2187 -->
+
+anyway, my point is... the rat race. that's what this environment feels like. i know seeing it that way sounds arrogant. like have i really escaped it? i certainly haven't. but at the same time, i'm definitely not in the "tech startup" form of rat race anymore. i'm pretty certain about that. i have no desire to compete in the realm of tools / software or whatever. i'm incredibly competitive. something i'm not proud of or want to be (to this degree), but i have to admit that i am. i have that competitive dog in me. i absolutely hate to lose. it disgusts me. this is why i have to be very cautious and careful about the games i choose to play. once i choose a game i know i'm going to give it my all to win. which is why i have to make sure the game is the right game. i'm careful to not blindly just play any game - esp ones that others have constructed for me - because the games i choose to play literally dictates my life. <!-- beat:2190 -->
+
+everything is a game in some sense. when siddhartha set out to liberate himself from suffering, he started a game. a game has a goal state. to have no goals is itself a goal and hence a game. you can't escape games. we are wired to play games. but we have to be really careful about the games we choose to play. "play stupid games, win stupid prizes" - by naval i think is a golden piece of advice. let's talk about naval. <!-- beat:2191 -->
+
+i vibe deeply with whatever the fuck is going on in this naval dude's brain. the way it thinks and the way it approaches life. i vibe with it. idk why but i feel like the shape of our mind's movements vibe. not saying we are similar. i don't know him at all really besides what he's published, but as we all know that is rarely even a glimpse of what a person actually is. but the kinds of concepts, ideas, perspectives i feel that i'm innately drawn to, i feel that he is as well. vibing with someone is not the same as being similar to them. i vibe with kyrie irving's approach to life despite us probably having no shared interests in the narrow sense of "interest". <!-- beat:2192 -->
+
+games. choose the right game(s). especially if you are hyper competitive like i am. you can't afford to not be thoughtful in the game you choose because playing a game someone else has chosen for you is like living a life that someone else has chosen for you. that's what that means if you are competitive because any game you play you give it your all - which is your life. this is why i'm spending a lot of time structuring this game. i mean this entire thing here is a game. this stream, the objective to create value, and working with π to do that – it's all a game. i feel like i'm gaining more clarity about this game as i get a better feel for it. but i want to be careful. the game brings with it incentives, and incentives always win. <!-- beat:2194 -->
+
+my brain is a bit tired lol. just got back from san ramon - met up with my childhood friend M and his girlfriend and his parents. spent a couple of hours with them before they went over to M's aunt's place to celebrate thanksgiving. i had my thanksgiving with them before they have theirs. i grew up with M - we were super close toward the end of elementary school and middle school in san ramon. we first met when we were like 9 / 10. the two weird kids in the class. i think i was the only indian in the class and he is blasian (dad's black mom's chinese-american). we looked different. and we had interests that felt different from everyone else in the class. we got deep into manga and anime back then. the first time i went over to him to chat was when i saw a shonen jump monthly manga collection thing on his desk that he ordered through the school book fair thing. i saw that and walked over to start a conversation because i felt really good that there was someone else interested in the same shit that i was interested in. that magazine was a bit too expensive for me to subscribe to, so i remember waiting until he was done with his so that i could borrow it. that went on for a few months i think until i got to subscribe to it myself. we'd read manga, play video games, and just run around and shit. you know, like what 9/10 year olds would do. oh and yu-gi-oh stuff too. idk there were quite a few things that kids in the bay did back then. airsoft guns. bikes. video games. anime, manga. i think i learned about cowboy bebop and samurai champloo through him and his brother. his brother A was an incredible artist. like he had real talent. sadly passed away in 2012 or so i think. young. tragic. was talking to M's dad today about general life stuff and i asked him what advice he has for young people and he was like do something that brings out the joy and enthusiasm from within. what you work on becomes a big part of life, so do something you truly enjoy. and that you don't know when life can be taken from you (referencing A), and that it's important to live without regret (paraphrasing, but this is what i got from it). M's dad is like a zen monk. he's so calm and warm and positive and observant. with a philosopher's mind - seeing the profoundness, the supramundane, in the mundane everyday things that the rest of us gloss over. M's dad grew up in hayward. i think his fam was there for multiple generations. M's mom was born in san francisco and grew up in the tenderloin - apparently before it got bad. this was back in like... well she's 70 now, so this is like 60-70 years ago! obv the city's changed a lot since then. M was talking about generational aggression. about how black and asian communities a couple of generations ago had it so rough that they developed a sort of aggression / fighting back attitude in order to survive out here. and how that is passed on through generations. i buy that. you either fight back or get crushed. for many people this is the reality they face every day. i see it in india a lot as well. i mean i see it everywhere, this isn't just restricted to the poor / oppressed, etc. you could have all the money in the world but still feel the pressure to fight or get destroyed. heck, most people in this cafe rn probably feel that pressure to some degree. <!-- beat:2195 -->
+
+do you have that fighting spirit? maybe you don't need it. maybe it's actually healthier to not have it. i'm not sure. but i know i have it. it's there. i often have to ease it, to calm it, because a fighting spirit left untamed will lead to you fighting yourself. it leads to a nervous system that is more on edge, ready for a fight, and if it doesn't find the fight outside, it will create the fight inside. with yourself. the fighting spirit can eat you from the inside if you're not careful. i have to be careful. i have to channel it into productive things. <!-- beat:2196 -->
+
+well, there are many kinds of fighting spirits. even the calmest, most balanced of monks have a fighting spirit because they are at war with their own habits that keep them from seeing reality as it is, from peace. that is a different kind of fighting spirit than the reckless sort i was hinting at in the prev beat. we all need a fighting spirit to achieve what we want. fall down 7, get up 8 - these are all reflections of a spirit that does not give in no matter what. the human spirit. that's what makes us, us. how can a person not give up even after years or decades of utter failure, ridicule, suffering? what keeps a person going through all of that and still hungry to keep trying? it looks like insanity. it truly does. until they win and then, within an instant, their journey is seen as inspirational. <!-- beat:2197 -->
+
+that's a funny thing about our world. we are quick to call people insane, and are even quicker to call them winners, inspirations, or whatever, as soon as they have a breakthrough. how many who we now consider geniuses were considered insane / looked down at while they were on their journeys to their breakthroughs? galileo comes to mind. i mean, a ton of names come to mind. in fact, every person i consider a genius i would say was at best ignored, at worst, considered insane and tortured and killed as a consequence of being ahead of their time. <!-- beat:2198 -->
+
+geniuses are ahead of their time, and therefore are far more susceptible to being seen as insane and penalized for their genius. that's why i think so many of them are so cautious about sharing their ideas. charles darwin famously held his discoveries for i think over a decade until he published them? and that too only bec he saw someone else inching toward publishing it? <!-- beat:2199 -->
+
+/fact check this for me - i vaguely remember this about darwin, but want to be better informed about what actually happened. <!-- beat:2200 -->
+
+when i first learned saw that i wondered why he held his discoveries to himself for so long. why not just publish and work with the scientific community to validate / further advance research, etc. but that was naive of me. natural selection, evolution, etc. went directly against the mainstream beliefs around god, church, etc. i mean, EVEN TODAY some people seem to want to prohibit natural selection from being taught at schools. TODAY. in 2026. now imagine what it must have been like during darwin's time. when you're that ahead of your time, you gotta be careful. he wasn't stupid. he had to make sure he wouldn't get screwed over for expressing the truth that he saw. <!-- beat:2201 -->
+
+[chat with π](../../π/chats/92f93e65-aa7d-4d95-9144-15fddbddd45a.md) <!-- beat:2203 -->
+
+“like confessing a murder” is so telling. wow. and bec of this caution, i think he wanted to compile a lot lot more evidence before publishing. i would bet that if darwin existed in a cultural context that wasn't outright against natural selection, he would have published his findings much much sooner. who knows? but i think so. <!-- beat:2186 -->
+
+alright. i feel like i'm reasonably eased into this sesh now. i was just streaming to sort of help myself ease the little headache i had (that i still do subtly - it's been there for a couple of days now, maybe a really mild flu or something? i know that's been going around). <!-- beat:2205 -->
+
+oh yea this morning on my bart over to dublin, i was writing a note in my notes app on my phone about private notes within the stream. i def need private notes which have context that i feel is useful for π to better understand and serve me, but information i don't want others knowing about. and a thought was to have a tag <private>blahblah</private> that marks that beat / span as private. maybe for now only entire beats are private, not spans. but you get the point... <!-- beat:2207 -->
+
+/how can we handle private notes? think about the entire system here. git repo. we will also publish the stream on koopuluri.com, etc. if we have private notes that π has access to, we also need to make sure the threads π has that touch those private notes are also private and whatnot. think through privacy in the context of this stream and effort toward personal ai. <!-- beat:2208 -->
+
+ok. in the meantime, well there are a few open threads i may want to deal with. but maybe not yet. yesterday i had started thinking through how to manage multiple open threads without allowing their chaos to enter into my mind. i want to think this through. i think this notion of managing multiple threads is so so important. i imagine a day in the not-too-distant future when i will have like dozens if not more open threads executing simultaneously. maybe even a hundred. i'm not sure. well, actually let me form an opinion on that because the number of open threads i expect will determine how i design for it. <!-- beat:2209 -->
+
+so there is a tension here. two opposing forces. on the one hand, as ai gets better, my prompts will be higher level; i will not have to worry about lower level implementation / architectural decisions and whatnot. like much of the back and forth i've had with π so far - i won't have once ai jumps an order of magnitude in capabilities. but at the same time, the more advanced ai becomes, the more desires i can fulfill – so even if my prompts are higher level, i'm just going to spin up way more ideas than i do today. obviously. and the more capital i have and whatnot, i will be able to spin up even more ideas. like i imagine in the not so distant future i will have an idea for a home and i just prompt it with a few sketches and references and ai will quickly present a video walkthrough of the home and after my approval start building it. as ai can manipulate the world of atoms and basically manipulate anything in our world digitally and physically - the range of ideas i can manifest will grow. exponentially fast. <!-- beat:2210 -->
+
+it's like a fun competition between ai and me. the better ai gets, the higher level i go, and the wider i go. it will be a test to see how creative i actually am. and i have to be careful, it's not quantity that matters here, it's creating value. so there will be some balance between the number of ideas i spawn and how deep i go into each and whatnot. ok this is really really difficult to reason about and formulate any hunch on. because i don't think it's static. there will be phases when i focus on a single really really ambitious idea that requires all of my attention that we just keep diving into with many many threads. ok actually the ambition of the idea doesn't impact the number of threads. wait, let me approach this again. <!-- beat:2211 -->
+
+the number of threads is approx a byproduct of the complexity of the idea i'm trying to manifest. the more complex the idea, the more threads i will need. it's that simple. so as ai advances, i will work on more complex ideas, and also more ideas (bec the range of what ai can do also increases). and so basically the number of threads i'm comfortable operating today will likely be similar in the future – unless i improve my ability itself. <!-- beat:2212 -->
+
+ok that makes sense. the number of simultaneous open threads i handle in any given block of time is more of my personal limitation, not derived from the complexity of tasks or whatever. no i'm wrong. look bro this is simple: if the idea itself is super complex, and each thread is therefore also complex, context switching across threads becomes harder! i can handle like 30 simultaneous threads for building a software product, but i cannot do the same for, say, designing a new country or whatever from the ground up. those are two different orders of magnitude of complexity. the more complex the idea, the more complex each of the threads are, and the more mental energy it will take to make the right decisions for each thread. the more taxing each thread, and context switching, becomes. this is true even as ai advances rapidly. just think about that example. there will soon come a day when a single person will be designing an entire civilization with ai – the legal system, how influence and power are allocated to people, how immigration works, etc. they will spin up each of these as threads that they attack simultaneously with ai. the context switching for that will be much much more taxing than it is for some b2b saas app. obviously. they would have to jump across threads, each of which have so so much complexity and depth. that is hard. <!-- beat:2214 -->
+
+so even if ai rapidly advances, the number of active open threads may not grow as much because each thread itself becomes much more complex and higher level because ai handles more. <!-- beat:2215 -->
+
+this is what i see. great. this means i have ended up with no more information really than i had before i tried to figure out how many open threads i'll be dealing with. LOL. that doesn't mean this thinking was useless. i think it will be useful somehow, somewhere. just not yet. <!-- beat:2216 -->
+
+what does that mean for us now? how do we think about managing multiple open threads? i think the answer for now is to just deal with it. and do more of what i just did in this session. i kept streaming even though π responded with some things. i did not allow those responses to break my stream of thought because i wanted to keep my attention on this. maybe the "solution" here is to just wield my own attention more effectively, more wisely, and not worry about building some "system" to manage these open threads. <!-- beat:2217 -->
+
+[chat with π](../../π/chats/a24843ba-ea27-4a26-86fa-7b5f0a836cfa.md) <!-- beat:2219 -->
+
+[chat with π](../../π/chats/a24843ba-ea27-4a26-86fa-7b5f0a836cfa.md) <!-- beat:2220 -->
+
+/for some reason when i select a thread, the message(s) are inserted after an empty beat. i don't want the empty beat. like if there is a new empty beat with a cursor blinking, the clicked thread should come int hat position, and the cursor then blinks below it. that feels more natural. fix this <!-- beat:2204 -->
+
+/for the privacy stuff - maybe let's punt this. i'll just write private beats elsewhere for now. and we can figure out later how π can access those beats - and how to keep those threads that touch those beats private as well. wyt? this feels a bit too much for now no? or do you think this is a straightforward thing. you just wrote like a full essay which is intimidating which led me to desire this shortcut. push back if you disagree <!-- beat:2221 -->
+
+[chat with π](../../π/chats/a24843ba-ea27-4a26-86fa-7b5f0a836cfa.md) <!-- beat:2223 -->
+
+[chat with π](../../π/chats/97944146-a0eb-493d-af1c-902d5ec070c1.md) <!-- beat:2224 -->
+
+[chat with π](../../π/chats/97944146-a0eb-493d-af1c-902d5ec070c1.md) <!-- beat:2225 -->
+
+ok this is actually a good train of thought to follow imo. there is a function we need here that summarizes what is open - like actually reads the threads - at least the last few messages in each - and comes back to me like a really really good personal assistant who in like one para / one crisp set of bullets what needs my attention (like what i actually have to do). and this launches whenever i ask something along the lines of "what's open? / summarize open threads / summarize, etc." <!-- beat:2222 -->
+
+/wyt? how should we implemnet htis? is this as straightforward as just creating this as a function? are functions auto-invoked if π feels like it's a good fit? are functions invoked just like skills? should we have a separate mental model of function vs. skill? i'm a noob, walk me through. <!-- beat:2226 -->
+
+ok. what now? there are a few open threads i think but fuck em. there are some other things i want to think through. good. don't be tethered to just the open threads. they are what the mind felt was important in the past, but there also exists the present. don't allow the past to completely dictate the present... you have free will my friend :p. <!-- beat:2227 -->
+
+[chat with π](../../π/chats/97944146-a0eb-493d-af1c-902d5ec070c1.md) <!-- beat:2229 -->
+
+/what would be good if this is always run whenever a thread is updated? i think we have other functions that run that way right? thigns that are run on every thread update / change? bec i would really want this "summary" to be locked and loaded. it is an extra call that may add up or whatever, but i would like speed here and we can optimize it later. wyt? <!-- beat:2228 -->
+
+you know what else i'd like? if i'm viewing a msg bubble that i've sent and its answer is ready, i would like a little button on my msg bubble itself at the bottom (like a pill that is half in the bubble and half out) that says "view response" that on click pulls π's response to it in its thread right below. bec. right now i have to see the left menu and then FIND the thread for the prev msg which honestly i have totally forgotten at that point. so yea. let's implement that feature. every msg i send, that has a response from π, will have this badge, that when clicked will render π's msg at the end of the stream. now maybe we should limit when this happens? i'm not sure adding it every time is the right move. like what if the response is already rendered? actually fuck it just have that view response button badge thing, and on click it renders the last π msg in its thread, at the end of the stream. <!-- beat:2230 -->
+
+/wyt abt this? any edge cases here i'm missing? if not, go ahead and implement this. <!-- beat:2231 -->
+
+[chat with π](../../π/chats/97944146-a0eb-493d-af1c-902d5ec070c1.md) <!-- beat:2233 -->
+
+^ also this is not cool it did not give me a recap. this was from a diff thread than my msg bubble above, that i clicked in the left pane. why is there no recap for this? whatever logic we have on whether to render recap needs to be revisited. <!-- beat:2232 -->
+
+/^ see what's wrong with this <!-- beat:2234 -->
+
+another feature that is useful here potentially is for a π message bubble, what if it had a "reply" badge button at its bottom, and clicking on that opens a msg bubble for me at end of stream, but DIRECTED to a specific thread (that thread) - bypassing the thread sorting call altogether. just a directly reply to that specific thread. but why? just answer naturally and the sorting should just put it where it needs to be right? if it's not doing that, THAT is the thing to fix, not adding more shit to the streaming interface itself - which should be kept as simple as possible. <!-- beat:2235 -->
+
+ok... i'm feeling like a nice sandwich from the good 'ol good luck cafe on the street i use to live on: commercial st x kearny st. that place has an incredible vibe. been around for a good minute. run by an older chinese couple who passed it onto a younger older chinese(?) couple. lfg. will figure this stuff out later. <!-- beat:2236 -->
+
+had a great sandwich. walked over to japantown to work. seems like this is one of the few open workspaces in the city this eve. blazing fast internet and open till like 10 at least (or at least that's when the bathrooms close after which it's just how long you can not pee for, but technically i think it closes at like 2am or something cray). <!-- beat:2237 -->
+
+ok. where am i? some thoughts about multiple threads and whatnot. something about private streaming - but punting that and just keeping private stuff actually private (and anything in this repo is considered public information). i think keeping it simple is the right move for now. <!-- beat:2238 -->
+
+just switched this mba to low power. have a feeling this is going to be a nice long sesh. want to make sure this lasts... it's currently at 74%, and low power mode just turned out. let's see how long this lasts. alright, let's get the ball rolling.. <!-- beat:2240 -->
+
+in codex i'm working through how to handle api keys and whatnot from being published to git and whatnot. like, threads are apparently sending bearer tokens when making requests and stuff, but that should obv not happen. i mean this is a solved problem, just getting codex to fix things up. <!-- beat:2243 -->
+
+alright, in the mean time, where am i? sitting at japantown mall. sipping my pistachio hot matcha latte no sweet (bec. why add sweet to something that is already perfectly sweet?). no sweet is usually never no sweet, it's just right most of the times. anyway, japantown mall is a great place to get stuff done imo. they recently set up wifi here. i think you can hit like 300 - 400 mbps here. it's p fast. toilets open till 10pm. you just don't want to ever take a dump here. i never have, but umm... let's just say these are the daily restrooms for all kinds of people who live in the city, many for whom this is their only bathroom. so yea. you can't do more than piss here, but that's good enough for long seshes. <!-- beat:2244 -->
+
+where am i? where am i? i'm having a deeper desire to practice more. to spend more time training the mind to be aware of what is happening within, and to be much better at letting go – from moment to moment to moment. so that it lets go of all of the habits that keep it from peace and love – which is what remains when you subdue / decondition all the bullshit (which there is a lot of! at least for me :)). <!-- beat:2245 -->
+
+sometimes i think about just how much energy is wasted stressing about things not worth stressing about. i mean, suffering is just a different way of saying wasted energy. energy wasted resisting nature, rather than surrendering to it. surrendering is ease. resisting is strain, tension, suffering. the way to ease is to let go. and i want to get great at letting go. <!-- beat:2247 -->
+
+let go of everything. even previous versions of your self, your mind, whatever "you" are. one of my favorite sayings / pictures or whatever this is called: the man who dipped into the river is not the same man who emerged from it. that is so powerful. this sense of continuity we feel from one moment to another, does it exist in reality? each moment is an opportunity to approach life with fresh eyes, with a fresh effort to better ourselves. you may have messed up so much till now, but this moment is truly a fresh opportunity to better yourself. this image of a person not being the same person across two moments in time is beautiful to me because it reminds me to approach each moment as an opportunity, with fresh eyes – with a beginner's mind – https://en.wikipedia.org/wiki/Zen_Mind,_Beginner%27s_Mind. <!-- beat:2248 -->
+
+![zenmind.pdf](assets/b53119f56608-zenmind.pdf) <!-- beat:2250 -->
+
+^ ok cool, looks like i can just drag and drop pdfs and whatnot into the stream! that's great. <!-- beat:2249 -->
+
+/for the pdf preview block there's an "open original" link, let's remove that and just if i click on the entire block it just "opens original" as it is doing now <!-- beat:2251 -->
+
+ok. i like this flow of being able to just add things that i like / find meaningful to the stream itself. but there is one thing i'm not yet able to do: browse. i can't get myself to use the browser block that we have. it's just... not good enough. well let me try. <!-- beat:2252 -->
+
+yea i can't. idk why. maybe out of habit? i'm not sure.  <!-- beat:2254 -->
+
+[chat with π](../../π/chats/96a767f3-ad8a-47a5-8e99-d25ee4881282.md) <!-- beat:2255 -->
+
+/for the pdf link - what i actually want happening is: if it is not in assets/ it needs to be moved into assets and the link is always to something in assets. like this is a principle. if from desktop i drop an image, video, pdf or whatever file into the stream, it needs to reflect in assets/ in this repo. is that happening? if not can you set that up (and also move this pdf file over to assets/ while you're at it? <!-- beat:2256 -->
+
+ok. let's talk about browsing. since i've been streaming, i've barely browsed. there's a sharp drop in me browsing <!-- beat:2257 -->
+
+[chat with π](../../π/chats/96a767f3-ad8a-47a5-8e99-d25ee4881282.md) <!-- beat:2258 -->
+
+[chat with π](../../π/chats/96a767f3-ad8a-47a5-8e99-d25ee4881282.md) <!-- beat:2260 -->
+
+/close thread <!-- beat:2259 -->
+
+[chat with π](../../π/chats/96a767f3-ad8a-47a5-8e99-d25ee4881282.md) <!-- beat:2262 -->
+
+![Screenshot 2026-11-26 at 5.26.28 PM.png](assets/d76f7d909c29-Screenshot_2026-11-26_at_5.26.28_PM.png) <!-- beat:2263 -->
+
+<!-- beat:2261 -->
+
+[chat with π](../../π/chats/96a767f3-ad8a-47a5-8e99-d25ee4881282.md) <!-- beat:2264 -->
+
+[chat with π](../../π/chats/96a767f3-ad8a-47a5-8e99-d25ee4881282.md) <!-- beat:2266 -->
+
+![Screenshot 2026-11-26 at 5.27.22 PM.png](assets/4d021e856ad7-Screenshot_2026-11-26_at_5.27.22_PM.png) <!-- beat:2267 -->
+
+/^ i cannot remove this line. when i press cntrl+k or backspace in such cases it should delete this line! if the prev block is something for which the cursor does not blink - like the image prev we have, then the cursor just naturally disappears that's ok. but i should be able to delete beats like that. and i hope the underlying beat id / tstamp system is robust enough to manage this ok. <!-- beat:2265 -->
+
+[chat with π](../../π/chats/a24843ba-ea27-4a26-86fa-7b5f0a836cfa.md) <!-- beat:2269 -->
+
+[chat with π](../../π/chats/a24843ba-ea27-4a26-86fa-7b5f0a836cfa.md) <!-- beat:2270 -->
+
+/for some reason as i'm scrolling up, the stream items are moving. i think it's because the "view response" pills are being added to a chatmsg only when it comes into view, pushing stuff below it down? i'm not sure what's going on but that is annoying. perhaps make it so that the see reponse badge – when made visibel - does not shift layout at all? or actually propose a better experience here. why not show and show, why not always show? or rather teach me: when do we show it and what is your reasoning for the current approach. let's just chat about this for now <!-- beat:2268 -->
+
+ok... i need to remind myself to not get carried away just addressing older threads. to protect my present attention as well – sufficiently well. need to be more mindful about this. and right now – esp this new "view response" thing is creating more distractions. i actually don't like it. the reason i wanted a "view response" is so that i didn't have to FIND it in the thread pane and click on it to open it because i forget which msg is for which thread, and so if i just want to see the response for a specific message, i should be able to. but the way this "view response" badge is showing up is pulling my attention to it too hard. not good. what is a better, perhaps more subtle way to continue to allow me to quickly get to the response for that specific message even after i forgot the thread it came from (making it difficult to click on the right thread in the thread pane for it)? <!-- beat:2271 -->
+
+perhaps if a message has a response, on hover, it like subtly lifts off the page hinting that it is clickable? and if i click it then - it opens its response at the end of the stream (and scrolls to it if need be)? <!-- beat:2273 -->
+
+/what do you think abt this approach? <!-- beat:2275 -->
+
+[chat with π](../../π/chats/a24843ba-ea27-4a26-86fa-7b5f0a836cfa.md) <!-- beat:2277 -->
+
+/how about this – it scrolls down to that messages reply in the stream if it already exists, if it doesn't then it adds to end of stream and scrolls all the way down? wyt? <!-- beat:2276 -->
+
+[chat with π](../../π/chats/a24843ba-ea27-4a26-86fa-7b5f0a836cfa.md) <!-- beat:2279 -->
+
+/i would not add that, the point is to not build for scrolling up. that is not necessary at all. what i do want tho is - like in the example above - i would like to know that the response exists. that's why the badge works, but i also don't want it bec it pulls my attention. there's an interesting tension here and i'm not sure what i actually even want for this... do i want to know when a response is available? yes. i do. i actually do. but not as such a big badge. something that just came to mind – what if we have two states for the msg bubble itself. or whatever states we have for a thread, we show it on the msg as well? like if the msg is being acted on - like it started a thread / is added to a thread and is being processed, the msg bg is animated - like a blue light passes from the the left to the right of the message bg as a wave or something. when it is completed, it looks like it does now (and has that hover style that you mentioned which shows that it can be clicked), and if it errors or something, or paused its bg becomes red / orange - whatever the colors are for the threads in the thread pane? this way the thread pane threads ui and the msg bubble ui also sort of match and it becomes a more cohesive experience? wyt? <!-- beat:2278 -->
+
+[chat with π](../../π/chats/a24843ba-ea27-4a26-86fa-7b5f0a836cfa.md) <!-- beat:2281 -->
+
+/no an ordinary bubble is fine! my use case is simple, after i, say, send this message, i want to know when it's done so that i can click on it and see the answer. that means if it looks ordinary, then i know it has an answer. if it doesn't have an answer - its' in a loading state then. if it is an error then clicking should show the error msg as it does now when i click on a red thread. an orange paused bubble clicking on it should just restart (or i guess that happens automatically?). right? <!-- beat:2280 -->
+
+[chat with π](../../π/chats/a24843ba-ea27-4a26-86fa-7b5f0a836cfa.md) <!-- beat:2283 -->
+
+/go ahead and implement this. <!-- beat:2282 -->
+
+[chat with π](../../π/chats/a24843ba-ea27-4a26-86fa-7b5f0a836cfa.md) <!-- beat:2285 -->
+
+[chat with π](../../π/chats/bc1e4599-3184-4543-979f-3d1c8d15889c.md) <!-- beat:2286 -->
+
+/do you have access to the current date and time? <!-- beat:2284 -->
+
+[chat with π](../../π/chats/bc1e4599-3184-4543-979f-3d1c8d15889c.md) <!-- beat:2288 -->
+
+ok great just tested out the little bubble animation thing while it's processing a thread and it looks p good. <!-- beat:2287 -->
+
+/archive thread <!-- beat:2289 -->
+
+[chat with π](../../π/chats/bc1e4599-3184-4543-979f-3d1c8d15889c.md) <!-- beat:2291 -->
+
+[chat with π](../../π/chats/a24843ba-ea27-4a26-86fa-7b5f0a836cfa.md) <!-- beat:2292 -->
+
+[chat with π](../../π/chats/a24843ba-ea27-4a26-86fa-7b5f0a836cfa.md) <!-- beat:2293 -->
+
+[chat with π](../../π/chats/97944146-a0eb-493d-af1c-902d5ec070c1.md) <!-- beat:2294 -->
+
+[chat with π](../../π/chats/97944146-a0eb-493d-af1c-902d5ec070c1.md) <!-- beat:2295 -->
+
+this re-ordering thing is also a bit annoying. it's actually really difficult / impossible to tell which thread is higher priority. i think chronological is prob best for now. once we have more data, and can better measure progress and whatnot, i think we can have better judgement and have more value in auto-prioritizing the threads on every update. hmm... <!-- beat:2290 -->
+
+[chat with π](../../π/chats/ce74a95d-6b61-458b-8476-d6201e4d5de5.md) <!-- beat:2298 -->
+
+/^ when a bubble is clicked and its follow-up comes at the end of the stream, if the end of the stream view no longer has the original bubble, then the recap bubble needs to show above this, else it is confusing. <!-- beat:2296 -->
+
+[chat with π](../../π/chats/ce74a95d-6b61-458b-8476-d6201e4d5de5.md) <!-- beat:2300 -->
+
+stream 11/27 (from phone) <!-- beat:2299 -->
+
+right now in feeling like going inward. observing and sitting with the reality within myself. that is always accessible, but i ignore it to pursue fleeting joys and pleasures of the world. i can literally see my ignorance in my priorities and actions, and yet this urge to do things in the world, external, is deeply ingrained. understandably. evolution wouldnt want us to spend too much time understanding what we are, it wouldnt want us to see past our self delusions and ignorance because that is probably not aligned with reproduction. <!-- beat:2301 -->
+
+ok. lot of open threads from yest. but im going to think abt something else now. something seemingly disconnected from all of this. i want to think about what i want to put out into the world. there is something deeper here that i want to express. no shallow expressions that arent fulfilling. what im feeling is the notion of self-sovereignty. the notion of building for freedom. to create tools and spaces and whatnot that protect and nurture the human spirit. i know these are vague terms but im trying to grasp at the right words here, that feel difficult to find in this moment. <!-- beat:2302 -->
+
+but yes. this feeling that we finally have this opportunity to engage with the world the way we want to through ai. thats what it feels like to me - the notion of using ai as a means to filter out what we do not want to pay attention to, and help us pay attention to what we want to. this is an incredible opportunity that i feel like diving into right now. <!-- beat:2303 -->
+
+i think liberation, freedom, self-sovereignty all stem from the same underlying desire i have to be free. not just from external forces, but also free from my own habits that i do not want to have. liberation from external and internal forces that keep me from being what i want to be. this is one of, nah, this is the deepest desire i have. no other desire comes close to this i think. well creating value does, but i view greater freedom and value creation to be nearly perfectly aligned. <!-- beat:2304 -->
+
+given this feeling, what is the artifact i want to ship? i think it is a short film or essay of some kind. directed toward myself of course. to remind me of the beauty of freedom, to inspire me to walk the hard path toward it, to remind me of the importance of shaping ai to help me become more free. this is the rough direction / purpose of this expression. <!-- beat:2305 -->
+
+i dont want to be attached to this being a short film. that may be a part of it, but this expression is deeper. it lives in the superposition of mediums - it can be expressed across all mediums. it ought to be. <!-- beat:2306 -->
+
+what is this expression? i have a feeling. im feeling it right now, but i dont know what it means to manifest this feeling into an artifact. this is an interesting feeling of, you know, the feeling of knowing exactly what you want to say but not finding the words for it? so interesting. let me sit with this inability to express. this feeling of inability to express. just sit with it. <!-- beat:2307 -->
+
+so fascinating. let me not get stuck. let the mind move a bit. but no the mind actually does not want to move. it wants to dig into this feeling. let it. there is an experience here that i want to experience. an artifact here that i want to experience that represents this feeling that im feeling. <!-- beat:2308 -->
+
+ok let me look at this tangibly. this feeling translates to the desire for freedom which translates to a way of life - a way of operating and using ai to cultivate freedom, self-sovereignty etc. <!-- beat:2309 -->
+
+this is the thing. ok im finding the anger here good. platforms have us by our necks. if i say something that a platform does not like i am banned. but that is actually an edge case. i actually dont think anything i would want to say would get me banned from... well, i dont know. but the more pertinent reason for anger is the feeds through which i consume information. they are built on incentives that do not value my attention. its that simple. well it values grabbing my attention but does not value truth. ok we're getting somewhere. social platforms promote content that grabs attention, even if misaligned with truth. this is the truth of social media today. an ai doomsday vaguepost will easily rack up tens of mils of views and whatnot, but a more truthful take will simply not. this is a reflection of human nature ofc - what grips our attention is drama, not truth. and social platforms given their ad based business model, simply take advantage of this innate human tendency. fine. <!-- beat:2310 -->
+
+how to break free? we have the tools now. the missing tool was ai - a means to consume and filter in a way that is aligned with an individual's unique taste. is that really the only unlock here? no, far from it. but its a really good starting point. hmm... <!-- beat:2311 -->
+
+alright. back to laptop at sightglass at divis. alright. a few thoughts came to mind on my walk over here. i was thinking about the notion of a decentralized social network and realized that we can lit launch it today. the starting point is super super simple. every "user" has a git repo of their "self" - contains whatever they want others to know about them - including ofc their essays posts whatever they want to share. for many this will just be their personal site repo, but for others (like me) it'll be richer - like koopuluri/self contains a lot more than the typical personal site would. my personal site / artifacts will be an increasingly minor subset of this repo. <!-- beat:2313 -->
+
+so you would subscriber to a person by having your agent subscribe to repo updates (using the standard github / whatever / webhooks to do so). so say i subscribe to 10 people - i would be listening to 10 repos, one for each person. <!-- beat:2314 -->
+
+my personal ai (π) - would then synthesize the new information (the updates to the repos) and bring any new posts or whatever to my attention that it believes would be interesting / useful to me. <!-- beat:2315 -->
+
+unsubscribing is simply unsubscribing from the person's git repo. <!-- beat:2316 -->
+
+now what about giving the person feedback? the notion of "likes", "views", etc. can be useful no? maybe. maybe not. a simple way to do this would be to have your ai send their ai the "like" in natural language. "karthik liked <>, and broadly <xyz> things you're working on and wanted you to know". a like / reply / dm etc. basically the same thing! you are sending information to another person. wait no, there is a difference here. a reply has a different visibility than a dm, and is tied to a specific post. <!-- beat:2317 -->
+
+ok so there is a meta layer. a person's expressions and the way people engage with it – whether they like / dm the person, or whether they want to reply to that post in a way that others can see their reply to the post. let's think about that. would this then require a protocol / coordination layer or whatever? basically, how would i know "who" replied to an expression? look i think all of this can come later. personally i don't even care about replies and whatnot rn. <!-- beat:2318 -->
+
+if we have 1000 - 10k people with such repos (and we actually already do if we take into account personal sites!), then i can already construct a great feed of information with π - having π subscribe to those repos and having a good prompt / model to surface the right things from them at the right time! <!-- beat:2319 -->
+
+so yea i can just do this right now. the other layers to this decentralized social media (notion of user ids, comments, replies, trustable timestamps, etc. – i mean there's a lot – can emerge organically after a handful of people get started operating this way. bit premature to think about all of that rn. the starting point is super simple. an agent-first "network" that emerges right on top of our personal sites / repos. that's it. <!-- beat:2321 -->
+
+i like this notion of /self representing what i am. and how you can literally "see" how i change across snapshots of self/. reminds me of that river picture / analogy of how the person who took the dip into the river is not the same person who emerged from it. "i" is different across two commits of self/. cute. whatever. onward. <!-- beat:2322 -->
+
+ok enough keeping things to myself. it is time to start putting ideas out into the world again, but now through the stream. it's better to avoid working in the dark. it's better to share as you go. create the right environment for lady luck to grace you and connect you with the right people. <!-- beat:2323 -->
+
+and let's make the starting point really simple. like just so simple. i just want a really simple "format" so that i can start publishing again. how about this: no essays / no "polished" artifacts for now. ship the natural / fluid takes from the stream itself, with minimal polishing and whatnot. i mean we craft it, but not as some sort of "Essay" with a capital E sort of importance, you feel what i mean? when i see the title of a pg essay, that is a crafted, polished artifact. when i see a nolan film, you can tell the guy polished the fuck out of each and every scene, dialogue, pause and whatnot. let's not make that our starting point. i know one day i will do that form of expression. but now is not that day. <!-- beat:2325 -->
+
+why? on the spectrum of "light" -> "heavy" expressions, why bias toward light at this stage? is this even worth thinking about? yea. ok. "heavy" runs the risk of anxious perfectionism. that is one of my weaknesses. i can get lost in the incessant polishing of something. and one of the qualities i'm looking to cultivate & develop is the ability to be comfortable with imperfection. to just ship something that is 80% there without waiting for the remaining 20% which may take another month to get right. because i think there is a lot to gain from imperfect, sooner, shipping esp in the world we are heading toward. <!-- beat:2327 -->
+
+i expect an agent-first approach to consuming information becoming the norm among the ones with the greatest potential. in such a world, it's actually advantageous to ship hunches and imperfect expressions because people aren't actually the audience for that expression! it will go through their ai and will reach them in the right way at the right time according to their current interests and priorities. so shipping a rough sketch of an idea will have a chance of getting me connected with someone who's had a similar idea in the past - bec. their agent will be like "yo, karthik just expressed something similar to your <abc> idea, wanna connect?", and vice versa. <!-- beat:2328 -->
+
+as we increasingly consume information through ai, rough expressions fast matter a lot more. this wasn't the case in a pre ai world. if pg hadn't painstakingly crafted his essays so well - with incredible titles, opening lines, introductions, etc. - there would have been a steep drop off in the people who read his work. maybe. i may be wrong about that actually. but i do think it made more sense to polish expressions really well pre ai. <!-- beat:2330 -->
+
+now, if pg were reading this, he would push back with a brilliant point. i think he'd say "polishing an essay by crafting a great title, intro etc. is also polishing the actual thinking in the essay". in other words, we arrive at better, deeper understanding when we polish an essay. that a person who actually crafts a great title and intro for an essay, actually understands what they're talking about better than someone who doesn't (on average). that understanding and presenting are more tightly coupled than it seems. i think he'd say this bec he once talked about how making an essay read better also improves the essay itself. i'm paraphrasing ofc, but this is a really imp point. <!-- beat:2331 -->
+
+/find the pg essay where he talks about this - and present that exact phrase and the surrounding context <!-- beat:2332 -->
+
+ok so if this were true, if there is an intersection between presenting an idea well and actually understanding it, then rough expressions may mean rough understanding, which could potentially be more detrimental than polishing (something something proportional to how much presentation and understanding are coupled). <!-- beat:2333 -->
+
+[chat with π](../../π/chats/ac89e779-f65a-403d-b7bc-ad91b40b9103.md) <!-- beat:2335 -->
+
+[paulgraham.com](https://paulgraham.com/goodwriting.html#f3n) <!-- beat:2336 -->
+
+right i wasn't saying he made the same point, but that i bet he'd make that point given this point that he made. which, as i read this, i def think he would. <!-- beat:2334 -->
+
+ok so this begs a deeper question, what is the point of an expression (like a post / essay, etc.). and i think how you view the purpose of it determines a lot about how you go about it / how much you value presentation, etc. <!-- beat:2337 -->
+
+for some, the post / book / essay / video or whatever IS the end product. like for haruki murakami, his books are the product. that's how he creates and captures value. therefore, for murakami, getting every word, phrase, sentence, para, chapter title, title, cover art, narrative, etc. etc. etc. are all super important. after all, that IS the product that he is creating. <!-- beat:2338 -->
+
+for others, expressions are a means to an end that is not the expression itself. like, i'm a fan of karpathy's posts. he discovers an insight about something as he's naturally working on things, and he just shares them (maybe to start a discussion, get other perspectives / feedback, or maybe it's instinctual and there isn't even a clear purpose behind it - i'd bet the latter; sharing is human nature). but his post is not the product. i don't think he's going to spend an hour crafting a title before he publishes. he's trying to get back to the main thread, this post was just a brief aside. <!-- beat:2339 -->
+
+what am i looking for? clearly i'm the latter type. and there's an interesting contrast here between these types from history. when i think of vedic traditions vs. siddhartha i see this contrast there as well. the sanskrit scholars were gung ho about the beauty of language, being concise for the sake of beauty (look at how compressed patanjali's sutras were), whereas siddhartha simply viewed language as a medium to express what he considered to be valuable knowledge, to people who wanted to learn from him. like for siddhartha, the path to the cessation of suffering was the "product" he was shipping to the world, not a scripture or text that "pointed" to that product. whereas the sanskrit scholars viewed the pointer itself as the product. <!-- beat:2340 -->
+
+lol many hindus are going to hate my ass for saying this but i think this is true. look at the choices siddhartha made. firstly he was like fuck sanskrit bec the average person doesn't understand it. he chose to express in pali because pali was far more commonly used than sanskrit. and siddhartha adapted his analogies and whatnot to the audience. when speaking with the kuru people he chose an angle that they would naturally vibe with given their culture. and when he spoke with monks vs. nuns he would take an approach that would vibe more with men / women etc. (for ex: i think once when he was talking to monks who used to be from a warrior class, he compared walking the path to fiercely fighting a battle with the negative habits of the mind – stroking the warrior conditioning those monks already had given their background). <!-- beat:2341 -->
+
+and i think if siddhartha existed in the world today, he would speak / write in english! when your product is not the medium itself, then you are not attached to a particular way of communicating something, you are not trapped in perfectionism, because the expression is simply a means. <!-- beat:2342 -->
+
+i think it's really important to not let the expression itself be the product. this begs the question, what "is" the product then? companies? truth? investing? ok good there are many ways to capture value that is becoming evident as i explore this. truth is the right aim. being aligned with truth in our world correlates with owning assets that will grow. let's explore this. <!-- beat:2349 -->
+
+if i know truths about the world, then i will effectively allocate capital according to the truth, and thus i will invest well. hmm... this isn't a necessary train of thought because i think i know the answer to what the "product" is... it's me. whatever the hell "i" am is the product here. the entity that is beyond any single expression and whatever. this means all sorts of things: shipping expressions, products, investing, etc. everything. actually as i wrote that i felt it was wrong somehow. i'm not sure. ok that's the truth: i don't know what the product is. but i do know what it isn't: individual expressions like essays or posts. great. let's approach it this way. i don't know what it is, but i know what it's not. and this is enough clarity for now. <!-- beat:2350 -->
+
+since i know my products aren't the expressions themselves, it doesn't make sense to polish them and whatnot. ok but what about pg's point? what if i miss out on understanding because i don't spend enough time polishing? let's accept that cost for now, and adapt in motion as required. i think this will resolve itself naturally. there will be some posts where i read it and i'm like, this isn't true, and i keep sitting with it and iterating my understanding of it until i have a great understanding at which point the expression will also be the right "polished" expression. lol. so yea ok let's not think abt this anymore. <!-- beat:2351 -->
+
+ok this all started from creating a simple format of sorts to express. and i think i have it now. nothing overly polished or crafted. minimal transformations to things that are in the stream. this is the starting point. <!-- beat:2352 -->
+
+how / where to publish? i think x is the main platform to publish for now. with the actual source of truth for every post on my website. since posts don't actually have titles or whatever, what is a good way to present them on my site? <!-- beat:2353 -->
+
+let's look at the site first. <!-- beat:2354 -->
+
+/localhost:3000 <!-- beat:2355 -->
+
+[http://localhost:3000](http://localhost:3000) <!-- beat:2357 -->
+
+[localhost](http://localhost:3000/) <!-- beat:2358 -->
+
+ok the server is down. <!-- beat:2356 -->
+
+/spin up the personal site dev server <!-- beat:2359 -->
+
+ok anyway i think it's actually p clear, don't have to look at it. do we continue to have the 3 segment breakdown? <3 | π | $? i think so.  <!-- beat:2360 -->
+
+[localhost](http://localhost:3000/) <!-- beat:2361 -->
+
+[chat with π](../../π/chats/d543d1a4-d6dd-42af-aded-794152ce2794.md) <!-- beat:2363 -->
+
+ok let's talk about the site. just gave it a look: <!-- beat:2362 -->
+
+![Screenshot 2026-11-27 at 1.00.40 PM.png](assets/50171922dae9-Screenshot_2026-11-27_at_1.00.40_PM.png) <!-- beat:2365 -->
+
+^ let's focus on the landing page first. ok firstly, let's keep this site simple. not too many nested stuff. and this isn't just "essays". in fact, let's rename this "expressions". what comes below expressions? actually let's look at the bio first. we have my name and the link to x. great. we can also add yt to the right of x - (x | yt) - basically in parens will be all of my profiles across the socials that i'm operating on. <!-- beat:2364 -->
+
+actually let's do it this way. [profile, name, socials links in parens] in a vstack. the name has its own line. but ofc this isn't enough. what is other information that is "above" the divisions below (above expression, personal ai, personal stock)? two things come to mind: the stream of consciousness, and the self repo. so let's add that as two more rows: [stream of consciousness, repository] - these are links that open (/stream), (github.com/koopuluri/self) respectively. <!-- beat:2367 -->
+
+ok i think that is good for now. the /stream page is going to be really cool, so i'll think about that design later - after all of these pages - bec i want to spend some time on it. <!-- beat:2368 -->
+
+ok so instead of "essays" we have "expressions". what comes below it? no more polished titles and whatnot right? so how should we present posts? look, even if there are no titles, i do expect my posts to have sharp opening sentences. that is important for my own understanding of what it is. in fact, i expect to spend most of my time pulling a post from the stream on the opening line. so let's assume the opening line is worth sharing. so what if we just had a "stream" of posts that are the opening lines + an ellipses after that. or why don't we just copy the x format! that's fine. so there's a "read more" if the content is longer than a certain amount (whatever it is on x). so all of my artifacts will just show up here in this "feed" under expressions. and that's it. and if the post contains a video, you should be able to play it from right there in the feed. and if you click on it, it should go to that artifact url: /<artifact_id>. simple. so it sort of resembles what you see on x, but it's on our own stuff. nice. <!-- beat:2369 -->
+
+what order? chronological. keep it simple. the organization doesn't matter bec anyone who is interested in consuming things i create, will just have their ai process my entire repo - and present it in the order that is right for them! who the hell am i to determine the priority of my expressions to someone else without knowing their interests! that's the key point here. agent-first social media puts the consumer first and present information in a way that is best suited for the consumer. the creator must relinquish control over the presentation of their work – the consumer determines how they want to consume information. as it should be imho. <!-- beat:2371 -->
+
+great. so that's done. next page: <!-- beat:2373 -->
+
+<!-- beat:2374 -->
+
+![Screenshot 2026-11-27 at 1.12.12 PM.png](assets/a361e5a4abdd-Screenshot_2026-11-27_at_1.12.12_PM.png) <!-- beat:2375 -->
+
+^ ok firstly that π note there is atrocious. π should not be leaving notes lol. i think we fixed that, but just have to clean up the repo of all such examples. <!-- beat:2370 -->
+
+ok, what goes here on this page? all of the threads! right? ok i actually want to think about this for a sec. what is even the purpose of this page? the purpose of this page is to share what my personal ai is up to. ok no, this is more than that. this will eventually be how people interact with the site. or rather, let's look at it this way: π is responsible for making me legible to the world. that is a much better view of this page itself. hmm... <!-- beat:2376 -->
+
+yea it's not about understanding π. lol. it's about understanding this site through π. maybe you could chat with π. "what is karthik working on today?" - is perhaps one of the suggested questions to ask π. and it answers from today's stream. as an example. umm... but where to present models, threads and whatnot? why? what is the purpose of showing all π threads here? every page needs a clear purpose - a clear desire that it is fulfilling. expressions is clear - if you are on this site it means you want to consume more about me (otherwise why would you even be here?). and if that is the case, expressions is just me giving you me. clear desire that is fulfilled. personal stock page is also clear. it is the page dedicated to creating value - my objective. it has my cap table, the assets i currently hold a stake in, my current transactions. everything to do with value creation. to fulfill the desire of: how is karthik creating value? that is actually p clear. what about the personal artificial intelligence (π) page? you know what, let's keep this simple for now. <!-- beat:2377 -->
+
+π page will just have the intro, and then a header for "threads", and shows all the threads in chronological order. clicking on a thread opens /π/thread/<id> - and renders the thread. simple. that's it. let's not waste time on this for now. <!-- beat:2378 -->
+
+and for the $ page, let's have 3 headers below personal stock: cap table, assets, transactions. if the main title ("personal stock") is an h1, these other headers should be h2, etc. the transactions will be pulled from my mercury acct. we can publish the entire info here: timestamp, place of purchase, etc. everything can be transparent. there is no need to hide anything i think. assets are currently none. cap table is just me with 100% equity in my personal stock. <!-- beat:2379 -->
+
+![Screenshot 2026-11-27 at 1.39.25 PM.png](assets/77c289309105-Screenshot_2026-11-27_at_1.39.25_PM.png) <!-- beat:2382 -->
+
+i think the captions for each header across pages imp. for this page, personal stock -> my stock represents the value i will create across my life – through assets with extreme upside potential such as companies, other personal stocks, etc. holding my shares is holding a proportional stake in my success. (read agreement). [dm](x.com/koopuluri) if you are interested in becoming a shareholder. <!-- beat:2381 -->
+
+and that's it. i think the other headers are p self explanatory. <!-- beat:2384 -->
+
+ok so where am i? the site is clear. just need to implement it. and let's start with the expressions page - what do we need to do to get the artifacts rendering as discussed? <!-- beat:2385 -->
+
+/let's start building out the site acc to these ideas. let's chat. propose the steps required to get this off the ground, and feel free to push back / give feedback where you think appropriate. let's make a great site. <!-- beat:2386 -->
+
+ok. now coming to expression. expression is super clear as well - we just pull from stream! that's it. super simple. for the expression stuff, just need to connect x and get the prompt / flow that works for me to craft a post from the stream. <!-- beat:2387 -->
+
+i want to be clear: i want this system up and running today. it is time to break the silence and start putting ideas out into the world and engage with the world again on socials and generally start consuming from other people and reach out to people and whatnot. it's time. <!-- beat:2388 -->
+
+but right now... i feel like going on a walk through the panhandle, and sit for a while, and then get back to it. steady pace. steady flow of attention. grounded. balanced. at ease. onward! <!-- beat:2389 -->
+
+ok ended up running a game of bball at the panhandle. that got competitive lol. i was just shooting around for a good min trying not to play a game, but some regulars showed up and after asking me a couple of times and since they only needed one more i "had" to hop in the game lol. i don't want to play bec when i play i play to win. there is no "low" or "chill" gear. and playing hard takes a toll on the body, so i really didn't want to play. but if i really didn't want to play why did i go to the court? did i really think i would just be able to shoot around without playing? lol. this is what it looks like when subconscious desires pull me without me realizing until after the fact. but damn that was a blast. my legs feel tired, but we ended up winning two in a row after a disgusting first game when we lost. and then all of us turned it the f up and really started to click toward the middle of the second game. this dude D from nyc just moved to sf and was biking around until he found us playing and decided to join in. and he brought that overly physical east coast playground style of bball. was super annoying. constantly fouling. but it was fun haha. reminded me of playing in nyc playgrounds, and also in maryland when those baltimore folks showed up to ball. they just foul the fuck out of you and that's that. there's no driving in, there's really nothing except becoming a sharp shooter in those scenarios. and that's what we ended up doing here sufficiently well. just take the jump shots and make 'em. if you go inside it's hack-a-shaq. that's it. that's how you win in playground ball. it's not that hard. pick and rolls. take (and make) your shots, and keep moving the ball until you get good shots. and that's it. driving inside and whatnot i do not recommend unless you like getting bodied hard. i mean, you're going to feel it at night if you keep driving in. as you get older, you realize it's not worth it. you realize there are smoother ways to win. you can see this with pros as well. nba players as they age, as they get into their early / mid 30's, you see them play more wisely. they're more efficient. it's not just about winning or scoring anymore. it's about winning with the least effort, with the least toll on the body. an efficient game. no explosiveness wasted - bec you only have so much - because your body can only take so much. basketball is terrible for your body. look at pros after they've retired. they just limp around. i'm grateful i've mostly been a casual hooper. can't imagine living the majority of life in a broken body. <!-- beat:2390 -->
+
+ok. where we at fam? where we at. reveille. half-caf cap on my desk. streaming away. what we got goin on rn? we got a lot goin on. but nothing too complex. umm... i think something about my personal site, and also about posting on x. that's it. super simple. and i'm serious about setting this flow up today. let's get it. it's time to let this little voice of mine shine. oh wait, was it "light"? there was this commercial growing up. "this little light of mine, i'm gonna let it shine!" - something something christmas carols / christian music cds they were trying to sell i think. but like yea they'd run these commercials all the damn time. and it's like this little girl who sang this one i think. i can hear her sing it in my head right now. it's a good song. this little light of mine. i'm gonna let it shine! <!-- beat:2392 -->
+
+let me check in on the website thread... <!-- beat:2394 -->
+
+[chat with π](../../π/chats/7ff6ddf1-43a0-4398-a24a-6e9b868fb6db.md) <!-- beat:2395 -->
+
+[chat with π](../../π/chats/7ff6ddf1-43a0-4398-a24a-6e9b868fb6db.md) <!-- beat:2397 -->
+
+/ok let's do π and $ after the main page is wrapped up. i'm aligned with this. but i also want to prune almost everything we have in artifacts! i think there are a bunch of garbage things there. all i really want there is personal stack and maybe lovebirds. that's it. just those two. delete everything else. actually wait, personal stack, principles and lovebirds. everythign else let's delete. also it sounds like there is a new format for an artifact that includes the timestamp or something? how does that work? do we record the timestamp or just use the system lastEditedtimestamp or something? maybe i shouldn't think about this. yea i'm micromanaging too much. figure all of this out and just ship the main page and tell me when it's done. use good judgement for how to render stuff. also, the posts and the format we will have will look a bit diff than what we have. like the two we have is an essay format. but let's render them the same way. personal stack shows the title and the stuff starting and then read more after to open up the entire thing. that's fine. like how things are done on x. ok i'll leave it to your judgement. ask me anything you need before you start, but if you have enough, just show me the finished thing. godspeed. <!-- beat:2396 -->
+
+/ok. i think there was another thread about posting to x. give me an update about where we are on that, and i want to decouple that from the listener for replies and signals from an x post. like let's get posting working first before all the other jazz. and there was another thread i think about the function to actually craft a post? yea there was all of these things going on, give me a summary of where these are at and how we can move forward. <!-- beat:2398 -->
+
+[chat with π](../../π/chats/52c35fdf-ba54-4f72-8c66-165bfc78b12d.md) <!-- beat:2400 -->
+
+/bro don't give me an overall summary, look at open threads and address the exact q i asked in the prev msg <!-- beat:2399 -->
+
+^ this is actually something i see myself doing often: when there have been a lot of threads, i'm just going to ask π to help me make sense of all the open things and help me work through them. there is no need for me to try and parse threads myself etc. good. and this is natural. i'm a forgetful dumb dude, i'm going to need π to help me make sense of things. i'm just vibe-exploring. <!-- beat:2401 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2403 -->
+
+[chat with π](../../π/chats/7ff6ddf1-43a0-4398-a24a-6e9b868fb6db.md) <!-- beat:2404 -->
+
+/does the proof of thinking post still exist or did this other thread delete by mistake? <!-- beat:2405 -->
+
+[chat with π](../../π/chats/7ff6ddf1-43a0-4398-a24a-6e9b868fb6db.md) <!-- beat:2407 -->
+
+/umm... let's update permissions somehow so that you can check trash. i want you to bring that back and show it to me in the site <!-- beat:2406 -->
+
+[chat with π](../../π/chats/7ff6ddf1-43a0-4398-a24a-6e9b868fb6db.md) <!-- beat:2409 -->
+
+/is this the right order? how are these posts ordered? shouldn't the proof of thinking be at the top since it was most recent? <!-- beat:2408 -->
+
+ok there are a few problems here... <!-- beat:2410 -->
+
+![Screenshot 2026-11-27 at 4.57.43 PM.png](assets/18a30b9e227e-Screenshot_2026-11-27_at_4.57.43_PM.png) <!-- beat:2412 -->
+
+^ this is the site rn from what i see. <!-- beat:2411 -->
+
+firstly the stream of consciousness and repository links need to be in the bio section ABOVE the segment control. like my name in one row, then the social links (x | yt) in the NEXT ROW, and then a single row for STREAM, and another row for the repository. so it's like multiple lines in the bio. <!-- beat:2413 -->
+
+secondly, we should not have titles like this in the posts. in fact, since we are taking the simpler post format, let's do this:  <!-- beat:2414 -->
+
+![Screenshot 2026-11-27 at 5.00.05 PM.png](assets/33235b4ca94f-Screenshot_2026-11-27_at_5.00.05_PM.png) <!-- beat:2415 -->
+
+^ for the post page, there is no longer a notion of a title. like no title field. and for the date i think there should be one, but i'm not sure if it's something that is manually set or calculated automatically - i feel latter. anyway, the point is, for, say, this essay, it should just start with "The Personal Stack" at the top as regular text. or perhaps as an h2 – which renders in the content normally. you see what i'm getting at? bec. all of our posts will now resemble the "proof of thinking" style - which does not have a title (and is now incorrectly showing the slug as the title which is dumb). so let's simplify the essay format, which should also then reflect the same simplification on the main page. and we are showing too much, i think few characters before "read more" is better. just one sentence / one para is enough. <!-- beat:2416 -->
+
+/^ implement <!-- beat:2417 -->
+
+ok. another thing that came to mind just now is that i'm not going to browse from within the stream. building that block well enough to be seamless here feels like a lot of work. unnecessary even. how about a chrome / safari plugin that tracks literally everything that i browse: basically save every single thing that i see on the page (minus ofc all the bloated garbage that is under the hood that is a waste to save), so that we capture all of this data (along with timestamps!). and actually all the sites i see should show up in the stream as they do today. but clicking on the link should open up the actual browser, not the block within this stream. that feels much better. i don't want us to build that. you know why? because one day i will not use the browser at all. there will come a day when π presents information from the web to me right here in the stream, it will act as the *medium* through which i engage with the internet, it will become a sort of *browser* in and of itself, and i will not have to expose my attention to websites themselves - which often do not have my best interests in mind (no shit). and so this friction of using a separate browser app is a good friction because it will remind me to keep working on this stream and π such that one day everything i need will just come to me here magically. <!-- beat:2418 -->
+
+/^ plan this browser plugin that tracks everything i do in the browser. chrome seems better choice - more support and whatnot, but i don't want my browsing seshes to clash with π's who i think is also using chrome? so maybe we can have a nice boundary: safari for me, chrome for π and everything in the browser i use, well actually everything across both browsers is fully entirely tracked. if there is any personal browsing i want to do outside of this, i can do it on my phone i guess. also think about privacy for browsing data. i don't think this should be in the public repo. anyway, think about this, plan this out and propose what we should do. and start with the purpose of this. there is a purpose for which we want to track this data - look at the stream at the times we've talked about this - and yea pitch me this feature and how this fits into our big picture aim. <!-- beat:2419 -->
+
+![Screenshot 2026-11-27 at 5.10.04 PM.png](assets/c4b7f08a87df-Screenshot_2026-11-27_at_5.10.04_PM.png) <!-- beat:2421 -->
+
+/^ in the website, this should look liek the headers for personal ai and personal stock, let's keep the headers across consistent <!-- beat:2420 -->
+
+[chat with π](../../π/chats/a4c7432d-643f-42e5-973c-037287a0d95b.md) <!-- beat:2423 -->
+
+/actually i want my browsing data to be public. it just simplifies everything. but the one concern here is like sensitive information. like for ex: if i sign into mercury or whatever. idk, let's think about this, but try to bias toward openness (bec it's faster and simpler). remember, i have other devices in case i want something truly private (idk when and why yet, but it's possible). so take this into consideration and lmk what u think. <!-- beat:2422 -->
+
+alright. another thought i just had is that the way i "view" my own artifacts or filesystem is through the dev version of my personal site that's running lol. i was just reading the post about "proof of thinking" and found some things i want to change, and i would paste that here and just work on it and then have π update the file, see it again and continue. that is totally fine for now. there is no need for a "document viewing block" thing. the less we build the better. and this is great bec i judge a post the way a website visitor would. there is no diff b/w/ my view of my post and someone else's view. <!-- beat:2424 -->
+
+in fact, i think it's worth just eliminating all "blocks" that we have even for like images and stuff? nah let's keep that for now. i want to see the image preview ofc, but opening could just open in the mac native way? that is actually prob better. same with vid. well, no, i want to be able to play the video from right here. ok let's not get too extreme with minimalism. but yea no need for browser block and stuff. it should just open in safari now. <!-- beat:2426 -->
+
+[chat with π](../../π/chats/a4c7432d-643f-42e5-973c-037287a0d95b.md) <!-- beat:2427 -->
+
+/i'm a bit confused. are you saying if i visit a page signed in, you would only capture that same page from a signed out perspective <!-- beat:2425 -->
+
+[chat with π](../../π/chats/a4c7432d-643f-42e5-973c-037287a0d95b.md) <!-- beat:2429 -->
+
+/ok so there is some judgement about which sites to even capture from? is this like potentially a model call on each page information to judge whether saving it or not? <!-- beat:2428 -->
+
+[chat with π](../../π/chats/a4c7432d-643f-42e5-973c-037287a0d95b.md) <!-- beat:2431 -->
+
+/let's just have a sensible blacklist (mercury, etc.) and just capture everything else. and look if i happen to capture something i shouldn't have, then the publishing flow would flag it before pushing to github and whatnot. so we should be good. let's make this set up a bit more optimistic so that it's more seamless. and ofc don't ever save cookies / login information and whatnot. i wonder how that would work - there should be some easy logic for that. like if i go to abc.com/login - and i type stuff there, that should be tracked right? but if i... oh wait is user input going to be tracked as well? i would assume... no? like why and when would i be typing information anymore? idk, think about what we track and all of these nuances <!-- beat:2430 -->
+
+ok.  <!-- beat:2432 -->
+
+![Screenshot 2026-11-27 at 5.23.35 PM.png](assets/453a080c5f5d-Screenshot_2026-11-27_at_5.23.35_PM.png) <!-- beat:2433 -->
+
+^ this is what i currently see in my website landing. and i'm not happy with it. why am i not happy with this? let me try to understand my own disgust that i'm feeling rn. lol. <!-- beat:2434 -->
+
+firstly, the first post here is associated with the header "expressions" itself, which is not the case at all. actually yo, let's simplify this. maybe let's just have the first line of the post and that's it. no timestamp, no "read more". the first line (until the newline - therefore it could be a para!) is just what is presented as a link form. with the right spacing b/w them ofc - the spacing b/w expressions header and the vstack below should be double the spacing b/w/ the items in the vstack. sigh... why the fuck am i spelling these noob things out? it's crazy. llms can solve some cray problems but i still see them messing up on these basics. anyway, get the spacing right bro. make it consistent with what's in the post pages, and whatnot. please. common sense plz. thnx. <!-- beat:2435 -->
+
+/^ let's try this out for the site <!-- beat:2436 -->
+
+/bruh, the gap between expressions and the vstack below is greater than the gap b/w/ the personal ai header and its content below. shit has to be consistent pleeaaase..... <!-- beat:2438 -->
+
+ok this is good now. fantastic. that took a while eh. <!-- beat:2439 -->
+
+/how does the ordering work for this? is it from the timestamp frontmatter? are we siltl setting the timestamp ourselves? yea how does the ordering and the "date" for each post work? <!-- beat:2440 -->
+
+[chat with π](../../π/chats/7ff6ddf1-43a0-4398-a24a-6e9b868fb6db.md) <!-- beat:2442 -->
+
+/sounds like we need to make the date format consistent across posts eh? i'm fine with "2026-11-25" - in the file, but rendered as: "November 25th 2026" in the site. let's do that. update all posts <!-- beat:2441 -->
+
+/ok maybe "November 25, 2026" - better format. update to this <!-- beat:2443 -->
+
+ok i want to figure out the posting stuff now. but before we post, i need to work on this post lol. it sucks ass: <!-- beat:2444 -->
+
+--- <!-- beat:2450 -->
+
+"proof of work" -> "proof of thinking" <!-- beat:2445 -->
+
+naval had this thing he referred to as "proof of work" back in the day. like if you're building something and want feedback or want to work with someone or raise money or whatever, you need to send a "proof of work" along with your request - like a demo or code or paper or whatever - something that demonstrates a glimpse of what you are building. <!-- beat:2447 -->
+
+i think as ai gets better at building for us, we will need to show "proof of thinking" - which is the actual work now. by thinking i mean, the trains of thoughts that represent how you explore questions, ideas, etc. the flow of your mind. <!-- beat:2448 -->
+
+i see a future in which people make sense of others by asking their π to interpret another person's stream to see how deeply they've thought about something or whatever. <!-- beat:2449 -->
+
+--- <!-- beat:2451 -->
+
+^ this is what we got rn... let me edit this right in the stream: <!-- beat:2452 -->
+
+"proof of work" -> "proof of thinking" <!-- beat:2453 -->
+
+naval once talked about how if you're building something and want feedback / want to raise or whatever, you'd need to send a "proof of work" – a demo or something that demonstrates a glimpse of what you're building. <!-- beat:2454 -->
+
+as AI eats execution, "proof of thinking" – the shape of your desires, how you frame things, ask questions, explore, etc. – the movement that *produces* ideas, matters far more. <!-- beat:2459 -->
+
+--- <!-- beat:2462 -->
+
+^ ok this is better but i don't think this is even worth sharing. this is garbage. <!-- beat:2463 -->
+
+/let's remove this post from the site, we're not going to publish this <!-- beat:2464 -->
+
+LOL. this is something we can think about sharing once we can actually share "proof of thinking" - once we can share the stream. what is the point talking about this now? no point. because you don't have the "proof of work" to demonstrate the "proof of thinking". haha. ok onward. <!-- beat:2465 -->
+
+/let's remove lovebirds as well. don't need that rn. <!-- beat:2466 -->
+
+/find something from the stream - perhaps a single para or so that is a nice punchy thing that we can post on x - something that is a worthy post, that we can use to test out publishing to x! <!-- beat:2467 -->
+
+also the editing i was doing above to that post - doing that in the stream is the way to go. that is p useful training data for π to know how i sharpen expressions. my way of sharpening expressions. that's something i do a ton. would be awesome to have enough training data to train a model that π can use to sharpen shit like i sharpen. to help me scale myself. <!-- beat:2468 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2469 -->
+
+/nah delete that. also we need to figure out the way we create posts. let's just make the id a system generated id not human readable. second, propose 20 options, not 1, i want some things to choose from. and lastly don't create an artifact unless i ask you to <!-- beat:2460 -->
+
+this is a rule. i think it's a general rule? like it goes in agents or whatever? yea that's the other sort of judgement here: which instructions go where, at what level of abstraction? i think there are many more instructions that go top level that are currently too narrowly defined in a single function or whatever. <!-- beat:2470 -->
+
+/^ what do we have in the main agents, and what are the instructions we have in specific functions. like summarize each - a simple para for each of these so that i basically get the lay of the land. <!-- beat:2471 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2473 -->
+
+/holy no brother, DO NOT CHANGE MY WORDS. i want you to grab SELECTIONS from this stream that we can post as is (or maybe with some refinement). do NOT change any of my words / paraphrase / summarize or whatever. try this again <!-- beat:2472 -->
+
+[chat with π](../../π/chats/ff1d8e16-f33f-4234-80da-011021c5e633.md) <!-- beat:2475 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2476 -->
+
+"avoid working in the dark. it's better to share as you go so that lady luck has the chance to connect you with the right people." <!-- beat:2474 -->
+
+damn whenever i polish i realize that it's not worth posting. there is nothing so far worth posting? nah, there def are things. for example, i think there is a neat thread for decentralized social media, why feeds have perverse incentives and a simple mvp (personal site repos that our agents can subscribe to) - like there's somethign simple here perhaps that we could turn into a post? <!-- beat:2478 -->
+
+/^ try this <!-- beat:2479 -->
+
+i'm actually concerned how far back π can look. is it actually able to search through the entire stream? bec this is now a p large file i'd assume... hmm...  <!-- beat:2480 -->
+
+[chat with π](../../π/chats/da405788-15f2-4c7f-88cf-563b14acf05a.md) <!-- beat:2481 -->
+
+sigh... it's now overly fixed on verbatim even tho that was only instructions for presenting the options. this will be fixed as we iterate on the make-post skill. ok. time to head out. will do this at home. i want to get a nice sit in before i do. and also grab some food on the way back home. lfg. <!-- beat:2482 -->
+
+ok. well, had an early start to the day, started the day off at sightglass mission and had a nice chat with C - an early morning regular who i usually miss bec i get there late am. but anyway that was nice. he was positive, things looking up for his startup, they have momentum now that they didn't have the last time we met. it's incredible to see the impact of growth on an individual's energy. when we make progress in work, it manifests in the energy we carry through everything. our mind doesn't compartmentalize in the way we think it can sometimes. it's the same mind across everything. so yea it was nice to see him that way. i'm super happy for C. he's heading to miami soon to (re)close a customer / upsell them, and he seems pumped about it. all the best! <!-- beat:2483 -->
+
+just got to jandii in the castro. is this actually the castro? i guess so bec they say so but didn't realize this neighborhood was part of the castro. til. ok, anyway, let me lean into the moment. oh, one thing C and i discussed was how SF is the most important place in the world right now. the future will be written here. and the gap b/w/ SF and the rest of the world - even other parts of america - is about to grow sharply. <!-- beat:2484 -->
+
+i want to express for and build tools for those who want to be exceptional at what they do. this is what i would consider to be my audience, if i were to think about my "target audience" beyond myself. i am my primary target audience though. in fact, there's no need to think beyond myself as the audience. that will pollute creation. by creating for myself, i can best create for others. that's just the way things work imo. the artist approach beats the entrepreneur approach esp as ai gets better and eliminates the need for middlemen between an individual's desires, and them fulfilling their desires. <!-- beat:2485 -->
+
+i really vibe with that framing. ai will eliminate middlemen between an individual and fulfilling their desires. no, there's a sharper / better framing: AI will eliminate the middlemen between desires and fulfillment of desire. or actually "and fulfilling those desires". something to this effect. let's actually use this as the test post for x. <!-- beat:2486 -->
+
+^ make a post artifact out of this. and before that, let me think about the prompt for make post. "make post" should do the following: the first step is to create the artifact file and letting me know. and if the dev server for the site is not running, to start the dev server and show me the link for the artifact: localhost:<>/<artifact_id>. all artifact ids will be system generated, so some kind of number or uuid or whatever. this is the first step. so basically make post returns a... well, ok let's think about this. i presume that i will want to edit the post a bit before publishing. but that won't be the norm. the norm will be that π gets it right. let's actually think about that first. what should π extract from the stream to turn into a post. <!-- beat:2490 -->
+
+in the example above, i basically found the words i want for the post. it's mostly there. and it's a small one. in that case π will just make it as is. it's p straightforward. other times, i will have multiple paragraphs about something, and will then ask π to make post giving it the sharp opening line i want. that processing will take more effort. rather than describe the process exactly how i do it, let me think about it from the outcomes i want. or rather like features of the ideal outcome. <!-- beat:2491 -->
+
+features of the ideal post:  <!-- beat:2492 -->
+
+1) firstly, it is self-contained, or if needed, references another artifact (think quote post on x) that, together, becomes self-contained (bec. that post could similarly reference another one, creating a self-contained chain). good. this is the first feature. <!-- beat:2493 -->
+
+2) references to π must be spelled out. i use π freely in the stream to mean my personal artificial intelligence. so in a post, for the first use of π you need to define it, "my personal artificial intelligence (π)..." and ofc the subsequent references can remain π since it's been defined. and this applies to any other terms etc. that require such definition. i don't think there are any other ones. don't do this for obv things AI which everyone knows at this point. <!-- beat:2494 -->
+
+3) cut as much fluff as possible while minimizing rewording. when i stream ideas, i often repeat myself in it to build rhythm. but it's often possible to craft the single sentence / find the single sentence within the para that can stand on its own sharply. i say minimize rewording because we must retain my voice. <!-- beat:2495 -->
+
+4) if a sharp opening line is not provided, craft one. this sentence needs to be sharp and capture the essence of the post. this is the most important thing to craft bec it is the first thing people see, and on our site feed, the only thing people see before they determine whether to open the post. <!-- beat:2497 -->
+
+ok let's get into the flow of steps for make post that i see. also let's rename this skill to craft post. i like the word "craft". beautiful word. ok what are the steps to crafting a post? <!-- beat:2498 -->
+
+1) create an artifact for this post if one doesn't already exist. respond with message that contains the entirety of the post, with the link at the end to view it on my dev server website (spin it up if it's not already running). if the post quote-posts a prev artifact we have, link to that at the end of the artifact: something like "previous thinking: </>" or something to that effect. <!-- beat:2499 -->
+
+2) after i approve it, publish it on x. if we are quote posting a prev artifact, obtain the x link for the prev artifact and use that to quote post on x for this one. <!-- beat:2500 -->
+
+3) once x post is published, update the artifact with the x link: "<view on x>". this way if this artifact is quote posted in future, we can just obtain the x link from the artifact doc itself. <!-- beat:2501 -->
+
+the first step also has to determine if this post is a quote post of a prev post or fresh. so it'll have to read all of our artifacts in that step. <!-- beat:2487 -->
+
+/^ this is how is see craft post working. let's get this flow set up, and not worry yet about listening to signals from x. let's get this up and running and make our first post. let me know when the skill is ready, and i will invoke it in a fresh message referencing that example above. <!-- beat:2502 -->
+
+great. one thing i want to get better at during streaming is to not treat it like a document. rather than backspacing and deleting something i've said, i need to just correct it with more words. sort of like how i did with the ai framing that i want to turn into a post. that way we capture how i iterate on things – which i think will be some of the most useful data we capture. this is aligned with the principle that the stream is meant to be a continuous forward flowing form of expression. (not the stream, but rather "streaming"). good. <!-- beat:2503 -->
+
+there's a post / expression about streaming itself. it's a bit premature for it. but one day after shipping things that are valuable, i will reflect on this process of streaming itself, and the process of creating (with π) through streaming. there's something cool here. i think. maybe. <!-- beat:2505 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2507 -->
+
+/craft a post from the beat above about the AI framing i vibe with <!-- beat:2508 -->
+
+ok let's see if this works! going to be the first post in like a week or so. <!-- beat:2509 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2510 -->
+
+[localhost](http://localhost:3100/c4bba474-fbf5-4cc5-906f-3d8db685e93b) <!-- beat:2512 -->
+
+/post to x <!-- beat:2511 -->
+
+moment of truth. does the connector work? we'll see... <!-- beat:2513 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2514 -->
+
+/^ i don't want to have to do this. just post to x when i say post to x like i did. <!-- beat:2515 -->
+
+ok this is something i notice about ai. it often adds unnecessary steps to things. i guess this is on brand - ai likes to add unnecessary complexity because people like to do the same, bec nature likes to do that. this is natural. which is why simplicity is swimming upstream. <!-- beat:2516 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2518 -->
+
+/post to x <!-- beat:2517 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2520 -->
+
+[localhost](http://localhost:3100/c4bba474-fbf5-4cc5-906f-3d8db685e93b) <!-- beat:2521 -->
+
+/post to x <!-- beat:2519 -->
+
+[chat with π](../../π/chats/c9f7481d-b0a1-4465-99e8-b087d3fbe754.md) <!-- beat:2523 -->
+
+/whatever is in the artifact! <!-- beat:2522 -->
+
+ok i'm getting suspicious. is it bs-ing bec it can't actually post? <!-- beat:2524 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2525 -->
+
+/is this posted on x? <!-- beat:2526 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2528 -->
+
+/ok is the x api connector not set up? we need to PUBLISH that to x and respond with the x url and also update the artifact with that url. and this should be a separate skill - "publish post". let's work through this. what do you need to get this set up? <!-- beat:2527 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2530 -->
+
+/great. go ahead and set up this skill and then invoke it to publish the artifact we already have <!-- beat:2529 -->
+
+these are some unnecessary back-and-forths. thought this would be more straightforward. <!-- beat:2531 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2532 -->
+
+ok i'm going to try to set this up from codex. feel like an outsider's perspective is required here. ok it looks like the x api key didn't have the appropriate grant. codex opened up the page in safari to set it up and i "connected" it there. i wonder why π wasn't able to do this on its own? why did i need to go to codex to get this to work? <!-- beat:2533 -->
+
+/publish the post now, it should work <!-- beat:2535 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2537 -->
+
+[x.com](https://x.com/koopuluri/status/2126743811535896720) <!-- beat:2538 -->
+
+[x.com](https://x.com/koopuluri/status/2126743811535896720) <!-- beat:2539 -->
+
+/let's actually reply to that post saying "(middlemen we don't want)" - and add this as a newline to the artifact as well. - this will be a common form of updating i think. <!-- beat:2536 -->
+
+/ok interesting. i also think it's time to set up the browser tracking? actually let's just work with π to see what's open, why it's open, and what is a good thing to tackle. <!-- beat:2540 -->
+
+[chat with π](../../π/chats/84ada1dc-318e-4f34-ba13-ecc5bdd646ac.md) <!-- beat:2543 -->
+
+/archive all threads <!-- beat:2542 -->
+
+[chat with π](../../π/chats/13406c8e-51ad-4b7d-b4b9-367d6b4f5430.md) <!-- beat:2545 -->
+
+ok phew. that was getting annoying. at some point thread bankruptcy must be declared. probably more often than not! <!-- beat:2544 -->
+
+/there was a thread about the browser plugin to track my browsing, and getting rid of the browsing block. let's talk about that again <!-- beat:2546 -->
+
+/also for the artifact, when updating, don't add the "reply on x" link. just link to the main post is enough. <!-- beat:2547 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2549 -->
+
+[chat with π](../../π/chats/a4c7432d-643f-42e5-973c-037287a0d95b.md) <!-- beat:2550 -->
+
+/can you also look at the archived thread that pertains to this and give me a gist of what you proposed in that thread - what the next step is / the action item is <!-- beat:2548 -->
+
+hmm... can π not see the archived threads? ofc it can right? it's just in this dir as reg files. <!-- beat:2551 -->
+
+[chat with π](../../π/chats/a4c7432d-643f-42e5-973c-037287a0d95b.md) <!-- beat:2552 -->
+
+/"it’s attached to the reopened thread" - what does this mean <!-- beat:2553 -->
+
+[chat with π](../../π/chats/a4c7432d-643f-42e5-973c-037287a0d95b.md) <!-- beat:2555 -->
+
+/ohh interesting. so when a new msg is associated with existing thread, it checks all threads and not just open threads?? <!-- beat:2554 -->
+
+fascinating. i don't think that should happen. that feels unnecessary and likely to spin up old threads that we really shouldn't be touching. like if i asked to update the site, i don't want this message to go to older threads. <!-- beat:2556 -->
+
+[chat with π](../../π/chats/a4c7432d-643f-42e5-973c-037287a0d95b.md) <!-- beat:2557 -->
+
+/then how could that thread be in your thread already? that doesn't make sense to me. <!-- beat:2558 -->
+
+[chat with π](../../π/chats/a4c7432d-643f-42e5-973c-037287a0d95b.md) <!-- beat:2560 -->
+
+/ohh... i'm confused now. because i had called archive all threads before calling this one. but it sounds like you picked up the older context of that thread from the stream itself? actually that's prob a better way to do things right? bec any responses from prev threads exist in the stream somehwere. this older beat - 2419 - did you have that at the start of this chat bec you were given that as context somehow? <!-- beat:2559 -->
+
+/this leads to a deeper point. how can we organize the stream so that not just immediate vicinity beats are sent as context, but all relevant beats (up to some limit) are sent as context - from across the entire thread. this may require us to set up some form of memory / recall for this stream? each beat a vector array of some kind, and some kind of mapping? let's think about this. also - do some research on supermemory.com and see how that could apply here <!-- beat:2561 -->
+
+[chat with π](../../π/chats/a4c7432d-643f-42e5-973c-037287a0d95b.md) <!-- beat:2563 -->
+
+"the router doesn’t search every archived thread. the exception i missed is that it also accepts threads from the last delivered status update, even if they’ve since been archived. that gives it a way to resume an archived chat from a stale list." - ok we need to think about this behavior deeply. <!-- beat:2565 -->
+
+here's actually what i think should happen: context for a new thread should come purely from the stream. and we should organize the stream in a way that allows us to retrieve the right context from anywhere in the stream efficiently without sending unnecessary things. ofc vicinity beats (say the preceding 10 or so) is good, but in addition, we want memory beats as well - segments of the stream that may be relevant, with a bias toward more recent ones. <!-- beat:2566 -->
+
+here's what i mean by the bias: let's say i had relevant beats from yesterday, last week, and 3 months ago, the further out the beats / segments of the stream were, the more we pass that as a "summary" rather than as beats themselves. bec it is true that the older the beats, the more they have drifted from our current understanding (and we can assume for now that understanding strictly improves over time - even though that is certainly false, but we will add this nuance later - meaning more recent beats about a topic are "better" than older beats about the same exact thing at the same level of abstraction). <!-- beat:2568 -->
+
+ok so we are trying to figure out which context to send to create a new thread. and so far we have two categories: vicinity, and memory. in memory we send more complete context (beats as is) for more recent beats, and short summaries for older beats - and π can ofc choose to seek and read those if it thinks it may be necessary. <!-- beat:2569 -->
+
+archived threads are only ever seen if i explicitly ask π to check that, but by default context should not be created with that. the reason is that the relevant work that archived threads did will be reflected in the stream itself! like if i know of the existence of an archived thread, then it is only because i have seen its response(s) in the stream itself! this is why the stream is the ultimate source of context. there may be cases when you want to see an archived thread to see what actions it actually did that aren't reflected in responses, but that is an exceptional circumstance. and simply being able to "search threads" as an action π can take should suffice for that. and i hope π is able to do that (if it can't we should also talk about how π can efficiently search through the filesystem and its contents and gather relevant things). <!-- beat:2570 -->
+
+actually that whole vector representation / memory / recall shouldn't just be for the stream right, it should be for everything in self/. that way even older threads are quickly searchable given a certain theme or whatever (but not using archived threads as default context still stands). <!-- beat:2572 -->
+
+/let's talk about this. there is a more fundamental architecture / design here that we ought to flesh out that i think will improve this system greatly. memory. it's time to think about memory. <!-- beat:2573 -->
+
+ok other than that, where are we? ok let me check with codex to see if there are any keys or whatever in this stream, and generally about the publish flow. git and for the assets. ok yea this is important. there's a lot of unsaved work rn. not good. <!-- beat:2574 -->
+
+[chat with π](../../π/chats/4afee62d-4dfb-4f8c-9ef6-9489376140a8.md) <!-- beat:2576 -->
+
+/this is great. i love the term "episode". episode is a collection of beats that represent a train of thought. and this should be somewhat robust to little distractions within a train. like a train of thought that is sporadically broken by other trains that are asides / multi-tasking. how should we track episodes? this feels like a background process that is constantly identifying and tracking episodes as i stream? how do we represnet all of this. did you do the research on supermemory.com? see what they have. this is a reasonably solved problem (or rather, i mean that's silly this problem is far from being "solved", but what i mean is that close-to-frontier capability and best practices should be out there for us to quickly implement. let's try and not reinvent the wheel here. <!-- beat:2577 -->
+
+ok i want to take the time today to set up this memory. i feel like this project is getting to a point (few hundred thousand word stream) when memory recall is going to become really powerful. <!-- beat:2578 -->
+
+[chat with π](../../π/chats/4afee62d-4dfb-4f8c-9ef6-9489376140a8.md) <!-- beat:2579 -->
+
+ok, i want to work on the following: <!-- beat:2580 -->
+
+/1) let's talk about and then set up publishing (git, assets, and the website - connect vercel). and this includes a passthrough of the diff() to see if there is anything we should not be publishing publicly - since everything in self/ is public information. <!-- beat:2582 -->
+
+/2) let's set up the browser plugin that tracks info. i want to be vv clear about what we track. and i also want the plugin to modify x.com so that i don't see any notifications on the site, and a lot of the distractions on the site are removed (news, trending and whatnot). let's discuss the spec of this: exactly what information is tracked, what is reflected in the stream, exactly what is modified on x.com). let's discuss and only execute once aligned. <!-- beat:2587 -->
+
+3) memory. i'm actually going to try and think about this a bit myself. i think there is a really simple, powerful design here that will be magical. <!-- beat:2583 -->
+
+memory set up in the right way is super important for π. and for people. what are we but a bundle of memory? working on π is like making sense of the human condition as well. because that's what we're trying to do essentially. create what we are. <!-- beat:2590 -->
+
+before i check on open threads, let me dive deep into memory. <!-- beat:2591 -->
+
+https://supermemory.ai/docs/concepts/memory-vs-rag#memory-approach-right - going through this right now. great comparison. i've only ever used rag. and their example is solid: <!-- beat:2592 -->
+
+![Screenshot 2026-11-28 at 11.01.37 AM.png](assets/45da4a747fca-Screenshot_2026-11-28_at_11.01.37_AM.png) <!-- beat:2594 -->
+
+![Screenshot 2026-11-28 at 11.01.44 AM.png](assets/09220badda24-Screenshot_2026-11-28_at_11.01.44_AM.png) <!-- beat:2595 -->
+
+![Screenshot 2026-11-28 at 11.01.52 AM.png](assets/6532e9f078a6-Screenshot_2026-11-28_at_11.01.52_AM.png) <!-- beat:2596 -->
+
+we def need memory here, not just rag. hmm... i think so at least. but what is a quick and dirty 10x improvement from what we have? and also yea ok. let me actually think deeply about this. but first, let's push shit to git bruh i'm getting nervous and can't leave my laptop alone to take a piss bec i'd lose a good chunk of stream. <!-- beat:2593 -->
+
+[chat with π](../../π/chats/7d8ec265-b4be-4225-92bf-ffc2e4a7bc6b.md) <!-- beat:2597 -->
+
+[chat with π](../../π/chats/7d8ec265-b4be-4225-92bf-ffc2e4a7bc6b.md) <!-- beat:2599 -->
+
+/i'm confused about the website reads from live folder thing. this entire proejct was set up on another laptop such that pushing to repo meant vercel understood what part was site and deployed it? is that broken? and yea let's log into vercel and all that jazz <!-- beat:2598 -->
+
+[chat with π](../../π/chats/7d8ec265-b4be-4225-92bf-ffc2e4a7bc6b.md) <!-- beat:2601 -->
+
+/i'm signed in <!-- beat:2600 -->
+
+that was nice. π opened up chrome and let me sign in. cool so that's working well. <!-- beat:2602 -->
+
+[chat with π](../../π/chats/7d8ec265-b4be-4225-92bf-ffc2e4a7bc6b.md) <!-- beat:2603 -->
+
+/done <!-- beat:2604 -->
+
+/also shouldn't we just sign into vercel in the cmd line so that you can do things with it directly from there? <!-- beat:2605 -->
+
+[chat with π](../../π/chats/7d8ec265-b4be-4225-92bf-ffc2e4a7bc6b.md) <!-- beat:2607 -->
+
+/ok it says signed into vercel cli <!-- beat:2606 -->
+
+[chat with π](../../π/chats/7d8ec265-b4be-4225-92bf-ffc2e4a7bc6b.md) <!-- beat:2609 -->
+
+/woah woah, i'm confused. whatever the vercel configuation is right now worked perfectly well from old mac? my point is, maybe vercel isn't connected to /self, and maybe every time WE publish self we publish the personal site to vercel separately? <!-- beat:2608 -->
+
+[chat with π](../../π/chats/7d8ec265-b4be-4225-92bf-ffc2e4a7bc6b.md) <!-- beat:2611 -->
+
+/ok let's now talk about running some checks before pushing to git. what do we need to check for? how to do it? it sounds like we have the website pushing set up so that shouldn't be a prob anymore right? <!-- beat:2610 -->
+
+[chat with π](../../π/chats/7d8ec265-b4be-4225-92bf-ffc2e4a7bc6b.md) <!-- beat:2613 -->
+
+<!-- beat:2612 -->

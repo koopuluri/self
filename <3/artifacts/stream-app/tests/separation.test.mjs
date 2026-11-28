@@ -112,10 +112,40 @@ test('the margin restores context on demand and binds the adjacent reply to its 
   chat.messages.push({ role: 'user', text: 'next?' }, { role: 'assistant', text: 'send it' });
   await fs.writeFile(path.join(store.pi, 'chats/draft.json'), JSON.stringify(chat));
   assert.equal((await client.openThreads()).find(c => c.id === card.id).unread, true);
-  const next = await client.showThread({ threadId: card.id, visible: [] });
+  const writingSlot = store.beats.at(-1).id;
+  await store.complete(writingSlot); // empty cursor line with another beat below it
+  const following = store.beats.at(-1).id;
+  await store.edit([{ id: following, before: '', text: 'keep this writing' }]);
+  const before = store.beats.map(b => b.id);
+  const next = await client.showThread({ threadId: card.id, visible: [], writingSlot });
+  assert.equal(next.slot, writingSlot);
+  assert.deepEqual(store.beats.map(b => b.id), [...before.slice(0, -2), next.first, next.result, writingSlot, following]);
+  assert.equal(store.beat(following).text, 'keep this writing');
   assert.equal(store.metadata.beats[next.first].bubble.text, 'choose a draft recapped: you wrote: “next?”');
   await store.transact(() => { store.metadata.readResults = { thread: { chatId: 'draft', index: 3 } }; });
   assert.equal((await client.openThreads()).find(c => c.id === card.id).unread, false);
+});
+
+test('opening a failed request brings its linked error and reply slot to the end', async t => {
+  const root = await fs.mkdtemp(path.join(os.tmpdir(),'stream-failed-request-'));
+  t.after(() => fs.rm(root,{recursive:true,force:true}));
+  const store = await new StreamStore(root).init();
+  const source = await store.append('/training question');
+  const failure = 'Routing stopped. Your message is saved in the stream.';
+  await store.transact(() => Object.assign(store.metadata.beats[source], {kind:'bubble',bubble:{role:'user',text:'training question',failure}}));
+  const client = await piClient(store, () => {});
+  const card = {threadId:'request-' + source,visible:[]};
+  const first = await client.showThread(card);
+  assert.deepEqual(await client.showThread(card), first);
+  await store.edit([{ id: first.slot, before: '', text: 'unrelated writing' }]);
+  const before = store.beats.map(b => b.id);
+  const shown = await client.showThread(card);
+  assert.deepEqual(store.beats.map(b => b.id), [...before, shown.result, shown.slot]);
+  assert.deepEqual(await client.showThread(card), shown);
+  assert.equal(store.beat(shown.slot).text, '');
+  assert.equal(store.beat(shown.result).text, '[π request](https://koopuluri.com/stream/' + source + ')');
+  assert.equal(store.metadata.beats[shown.result].bubble.text, 'saved request: training question\n\n' + failure);
+  assert.equal(store.metadata.beats[shown.result].bubble.source, 'system-status');
 });
 
 test('routing hands off to one working row in either publication order', async t => {
@@ -182,4 +212,66 @@ test('an archive receipt appears once below the command even after writing conti
   assert.equal(receipt.bubble.text, 'archived: First Draft');
   assert.equal(beats.filter(b => b.bubble?.source === 'archive-receipt').length, 1);
   assert.equal(store.beat(next).text, 'keep writing');
+});
+
+test('view response follows the source bubble, not the adjacent thread or an unfinished turn', async t => {
+  const root = await fs.mkdtemp(path.join(os.tmpdir(), 'stream-view-response-'));
+  t.after(() => fs.rm(root, { recursive: true, force: true }));
+  const store = await new StreamStore(root).init(), client = await piClient(store, () => {});
+  const messages = [], c = { id: 'a', threadId: 'alpha', messages };
+  const file = path.join(store.pi, 'chats/a.json');
+  const save = () => fs.writeFile(file, JSON.stringify(c));
+  const ask = async text => {
+    const id = await store.append('/' + text), index = messages.length;
+    messages.push({ role: 'user', text, traceId: `beat-${id}`, sourceBeatId: id });
+    await store.transact(() => Object.assign(store.metadata.beats[id], { kind: 'bubble', chatId: c.id, messageIndex: index, bubble: messages[index] }));
+    return id;
+  };
+  const old = await ask('first ask'), next = await ask('next ask');
+  messages.push({ role: 'assistant', text: 'unfinished', partial: true }); await save();
+  const ready = () => client.responseStates({ ids: [old, next] });
+  assert.deepEqual(await ready(), {});
+  messages.push({ role: 'assistant', traceId: `beat-${old}`, text: 'finished first' }); await save();
+  assert.deepEqual(await ready(), { [old]: "answered" });
+  await assert.rejects(client.showResponse({ id: next }), /No finished/);
+  c.status = 'running'; await save();
+  assert.deepEqual(await ready(), { [old]: 'answered', [next]: 'working' });
+  c.status = 'paused'; await save();
+  assert.deepEqual(await ready(), { [old]: 'answered', [next]: 'paused' });
+  const beforePause = store.beats.length;
+  assert.match((await client.showResponse({ id: next })).notice, /retry automatically/);
+  assert.equal(store.beats.length, beforePause);
+  c.status = 'failed'; await save();
+  assert.deepEqual(await ready(), { [old]: 'answered', [next]: 'failed' });
+  c.status = 'waiting_for_you';
+  messages.push({role:'assistant', text:'which one?', traceId:`beat-${next}`}); await save();
+  assert.deepEqual(await ready(), { [old]: 'answered', [next]: 'question' });
+  c.status = 'idle';
+  messages.push({ role: 'assistant', traceId: `beat-${next}`, text: 'finished second' }); await save();
+  assert.deepEqual(await ready(), { [old]: "answered", [next]: "answered" }); // no open card required
+  const other = await store.append('/unrelated ask');
+  await store.transact(() => Object.assign(store.metadata.beats[other], { kind: 'bubble', chatId: 'b', messageIndex: 0, bubble: {role:'user', text:'unrelated ask'} }));
+  const visible = [old, next, other];
+  const shown = await client.showResponse({ id: old, visible });
+  assert.equal(shown.first, shown.result);
+  assert.equal(store.metadata.beats[shown.result].bubble.text, 'finished first');
+  assert.equal(store.metadata.beats[shown.result].replyChatId, 'a');
+  assert.deepEqual(store.beats.slice(-3).map(b => b.id), [other, shown.result, shown.slot]);
+  assert.deepEqual(await client.showResponse({ id: old, visible }), {first:shown.result,result:shown.result,existing:true});
+  const recap = await client.recapResponse({ id: old, result: shown.result });
+  assert.deepEqual(store.beats.slice(-3).map(b => b.id), [recap, shown.result, shown.slot]);
+  assert.equal(store.metadata.beats[recap].bubble.text, 'thread recapped: you wrote: “first ask”');
+  assert.equal(await client.recapResponse({id:old, result:shown.result}), recap);
+  assert.equal(await client.recapResponse({id:next, result:shown.result}), null);
+  const card = {id:'alpha', chatId:'a', title:'thread a', state:'idle'};
+  await fs.writeFile(path.join(store.pi,'.runtime/open-threads.json'), JSON.stringify([card]));
+  const middle = await store.append(''), draft = await store.append('keep this draft');
+  const click = await client.showThread({threadId:card.id, visible, writingSlot:middle});
+  assert.notEqual(click.first, click.result); // an ask elsewhere on screen never suppresses the recap
+  const recalled = await client.showResponse({id:next, visible});
+  assert.equal(click.result, recalled.result);
+  assert.equal(recalled.existing, true);
+  assert.equal(store.beat(draft).text, 'keep this draft');
+  await store.redact(old); assert.deepEqual(await ready(), { [next]: "answered" });
+  await store.remove(next); assert.deepEqual(await ready(), {});
 });
