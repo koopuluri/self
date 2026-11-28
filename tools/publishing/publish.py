@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prepare an exact publication; execute only after the user approves its message."""
+"""Prepare a reviewed repo snapshot and publish it to private R2 and GitHub. Never deploy the site."""
 from __future__ import annotations
 import argparse
 import base64
@@ -196,7 +196,7 @@ def prepare(root, message, git_only=False):
     fp = hashlib.sha256((fingerprint(entries, config['site']['inputs']) +
         json.dumps(config['site'], sort_keys=True)).encode()).hexdigest()
     plan = {'version': 1, 'base': head(root), 'tree': tree, 'message': message,
-            'site_fingerprint': fp, 'assets': manifest, 'config': config, 'git_only': git_only}
+            'freeze_stream': True, 'site_fingerprint': fp, 'assets': manifest, 'config': config, 'git_only': git_only}
     plan['id'] = hashlib.sha256(json.dumps(plan, sort_keys=True).encode()).hexdigest()
     write_json(root / '.ghost/publish-plan.json', plan)
     previous = read_json(root / '.ghost/published-site.json', {})
@@ -213,6 +213,11 @@ def validate(root, plan):
     if not git_only and assets(root) != plan['assets']:
         raise RuntimeError('media changed since preparation; prepare and approve a new snapshot')
     tree, _ = snapshot(root, git_only=git_only)
+    if tree != plan['tree'] and plan.get('freeze_stream'):
+        # Stream autosaves. Publish only the exact reviewed versions; later edits stay unstaged.
+        delta = run('git','diff','--name-only','-z',plan['tree'],tree,cwd=root).stdout.split(b'\0')
+        if set(delta) <= {b'', b'<3/stream/index.md', b'<3/stream/metadata.json'}:
+            return
     if tree != plan['tree']:
         raise RuntimeError('files changed since preparation; prepare and approve a new snapshot')
 
@@ -400,21 +405,6 @@ def publish(root, approval):
         raise RuntimeError('configure your Git author name and email first')
     run('gh', 'auth', 'status', cwd=root)
     storage = None if git_only else Storage(config['assets'])
-    site = config['site']
-    scope = ['--scope', site['scope']] if site.get('scope') else []
-    previous = read_json(root / '.ghost/published-site.json', {})
-    site_changed = not git_only and previous.get('fingerprint') != plan['site_fingerprint']
-    site_path = inside(root, site['directory'])
-    if site_changed and not journal.get('site_url'):
-        # Link/pull configure local state; neither deploys nor changes the live site.
-        run('vercel', 'link', '--yes', '--project', site['project'], *scope, cwd=site_path)
-        linked = read_json(site_path / '.vercel/project.json', {})
-        if linked.get('projectId') != site['project_id']:
-            raise RuntimeError('linked Vercel project differs from the approved destination')
-        run('vercel', 'pull', '--yes', '--environment=production', *scope, cwd=site_path)
-        run('npm', 'ci', '--no-fund', '--no-audit', cwd=site_path)
-        run('vercel', 'build', '--prod', cwd=site_path)
-        validate(root, plan)
     journal['assets_uploaded'] = 0 if git_only else storage.upload(root, plan['assets'])
     write_json(state_path, journal)
     validate(root, plan)
@@ -423,11 +413,8 @@ def publish(root, approval):
         if plan['base'] and git('rev-parse', 'HEAD^{tree}', cwd=root) == plan['tree']:
             journal['commit'] = plan['base']
         else:
-            if git_only:
-                # Carry forward excluded assets exactly as they were in HEAD.
-                git('read-tree', plan['tree'], cwd=root)
-            else:
-                git('add', '-A', '.', cwd=root)
+            # Commit the reviewed tree, not later autosaves from the running editor.
+            git('read-tree', plan['tree'], cwd=root)
             if git('write-tree', cwd=root) != plan['tree']:
                 raise RuntimeError('staged snapshot changed; stopping before commit')
             git('commit', '-m', plan['message'], cwd=root)
@@ -438,20 +425,7 @@ def publish(root, approval):
     git('push', config['git']['remote'], f'{journal["commit"]}:refs/heads/{config["git"]["branch"]}', cwd=root)
     journal['pushed'] = True
     write_json(state_path, journal)
-    if site_changed and not journal.get('site_url'):
-        journal['deployment_started'] = True
-        write_json(state_path, journal)
-        result = run('vercel', 'deploy', '--prebuilt', '--prod', '--yes', *scope, cwd=site_path)
-        urls = re.findall(r'https://[^\s]+\.vercel\.app', result.stdout.decode())
-        if not urls:
-            raise RuntimeError('deployment result ambiguous; inspect Vercel before retrying')
-        journal['site_url'] = urls[-1]
-        write_json(state_path, journal)
-    if not git_only and journal.get('site_url'):
-        run('vercel', 'inspect', journal['site_url'], '--wait', *scope, cwd=site_path)
-        write_json(root / '.ghost/published-site.json', {'fingerprint': plan['site_fingerprint'],
-            'commit': journal['commit'], 'url': journal['site_url']})
-    journal['site_status'] = 'unchanged; git-only publication' if git_only else 'deployed' if journal.get('site_url') else 'unchanged; skipped'
+    journal['site_status'] = 'unchanged; git-only publication' if git_only else 'not deployed; use deploy site'
     journal['complete'] = True
     journal['finished_at'] = dt.datetime.now(dt.timezone.utc).isoformat()
     write_json(state_path, journal)

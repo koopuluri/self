@@ -67,7 +67,12 @@ const tools = [
 ];
 function toolActivity(name, args) {
   switch (name) {
-    case 'browser_use': return 'Using π’s local browser…';
+    case 'browser_use': return ({
+      login:'Opening Chrome for sign-in…', open:'Opening a tab in Chrome…', read:'Reading the Chrome tab…',
+      tabs:'Checking open tabs…', click:'Clicking in Chrome…', fill:'Filling a field in Chrome…',
+      select:'Selecting an option in Chrome…', press:'Pressing a key in Chrome…', screenshot:'Viewing the Chrome tab…',
+      handoff:'Giving you control of Chrome…', close:'Closing the task tab…',
+    })[args.action] ?? 'Using Chrome…';
     case 'view_image': return `Viewing image beat ${args.beat_id}…`;
     case 'read_beat': return `Reading beat ${args.id}…`;
     case 'read_previous_beats': return `Reading the previous ${args.count} writing beats…`;
@@ -558,6 +563,7 @@ export class Coordinator {
       if (pull || control !== null || page || redact || connect) chat.displaySourceId = sourceBeatId;
       else delete chat.displaySourceId;
     }
+    if (/^(?:done|ready|continue|resume)[.!]?$/i.test(text.trim())) this.browser.ready(thread.id);
     const jobInProgress = this.jobs.get(chat.id);
     const userMessage = { role: 'user', content: requestText, timestamp: Date.now() };
     chat.messages.push({ role: 'user', text, at: stamp(), traceId, sourceBeatId });
@@ -729,6 +735,7 @@ export class Coordinator {
     return 'π release ' + path.basename(folder) + ' is selected. It starts after current work finishes.';
   }
   async localControl(text, contextId) {
+    if (/^browser ready[.!]?$/i.test(text)) return this.browser.ready() ? 'Chrome is ready. Tell me what to do next.' : 'Chrome is ready for your next browser task.';
     const login = browserLoginCommand(text);
     if (login !== undefined) return login ? this.browser.login(login) : 'Give me a site to open for sign-in.';
     if (/^connect (?:my )?YouTube[.!]?$/i.test(text)) return this.plan('youtube-connect');
@@ -847,7 +854,7 @@ export class Coordinator {
       case 'attach_media': return attachMedia(this.store.root, path.resolve(this.store.root,args.path));
       case 'browser_use': return this.browser.run(thread.id, args, signal);
       case 'computer_use':
-        if (args.action !== 'status' && (this.browser.loginProcess || await this.browser.profileInUse())) throw new Error('Finish private browser setup before using the desktop.');
+        if (args.action !== 'status' && await this.browser.desktopBlocked()) throw new Error('Finish private browser setup before using the desktop.');
         return computerUse(args, signal, this.store.root);
       case 'view_image': return viewImage(this.store, args.beat_id);
       case 'recent_statuses': return recentStatuses(this.store, args.count);
@@ -951,7 +958,7 @@ export class Coordinator {
             const visual = (toolCall.name === 'browser_use' && args.action === 'screenshot') || toolCall.name === 'view_image' || (toolCall.name === 'computer_use' && args.action === 'screenshot' && !args.attach);
             if (visual && !model.input?.includes('image')) throw new Error('The selected model does not accept images.');
             output = await this.execute(toolCall.name, args, thread, signal);
-            if (visual) {
+            if (visual && !output?.waiting) {
               images.set(toolCall.id, output);
               output = toolCall.name === 'browser_use' ? 'Browser viewport captured for this turn.' : toolCall.name === 'computer_use' ? 'Main display captured for this turn.' : `Image beat ${args.beat_id}. Use view_image to inspect it again.`;
             }

@@ -1,22 +1,18 @@
 # publishing self
 
-One workflow publishes the complete source collection to GitHub, backs up media to private R2, and deploys the personal site only when its declared inputs change. The user first approves the exact proposed commit message: one or two short, informal, lowercase sentences describing how Ghost evolved.
-
-## everyday use
-
-For a coordinated release, the commands below prepare and execute a snapshot. See the [repository publication instructions](../../AGENTS.md#publishing-self). A changed source file, asset, destination, or publishing configuration invalidates the plan. No commit, GitHub push, asset upload, or site deployment precedes approval.
+[Publish repo](../../.agents/skills/publish-repo/SKILL.md) backs up new assets to private R2 and pushes the reviewed source to GitHub. It never deploys. [Deploy site](../../.agents/skills/deploy-site/SKILL.md) independently builds published `main` and deploys to the existing Vercel project. It never pushes or uploads archive media.
 
 The implementation lives here; configuration is in `../../ghost.publish.json`. `<3/stream/assets/manifest.json` records local filenames, sizes, checksums, and private immutable object keys. It contains no access credentials or public media URLs. The archive includes assets, completed lens taste screenshots/audio, and loose root-level media without moving or rewriting the originals. A missing local file retains its manifest entry for restoration; removing archived objects is a separate explicit operation.
 
 ```sh
 python3 tools/publishing/publish.py prepare --message 'bring the site and tools into ghost'
-# After the user approves that message and its exact prepared scope:
+# After reviewing the exact prepared scope and receiving a publish repo request:
 tools/publishing/.venv/bin/python tools/publishing/publish.py publish --approved-plan PLAN_ID
 # Restore missing private media without overwriting local edits:
 tools/publishing/.venv/bin/python tools/publishing/publish.py restore
 ```
 
-Preparation uses an isolated Git index, leaves the user's staging untouched, and never commits. The plan and resumable receipts live in ignored `.ghost/`. Publish validates the plan, builds changed site inputs, verifies bucket privacy, uploads missing immutable objects, commits and pushes, then deploys. Concurrent publishers on this machine are excluded. Pushes never force-update remote history. An ambiguous deployment stops for inspection instead of blindly retrying.
+Preparation uses an isolated Git index, leaves the user's staging untouched, and never commits. The plan and resumable receipts live in ignored `.ghost/`. Publish validates the plan, verifies bucket privacy, uploads missing immutable objects, then commits and pushes. Concurrent publishers on this machine are excluded. Pushes never force-update remote history. An ambiguous deployment stops for inspection instead of blindly retrying.
 
 For a source-only laptop handoff, add `--git-only` to `prepare`. This mode is part of the approved plan: it excludes changes under `<3/stream/assets/`, preserves already tracked asset metadata from HEAD, and skips asset scanning, manifest updates, R2 credentials/uploads, and all site deployment steps. Ordinary Git exclusions still apply to credentials, local runtime state, media bytes, dependencies, and builds. Execute the approved plan with the same `publish --approved-plan PLAN_ID` command.
 
@@ -39,9 +35,7 @@ Media is public by policy. The storage bucket stays private; the capped read-onl
 
 ## site inputs and recovery
 
-The fingerprint includes tracked file paths, modes, and Git object IDs matching `site.inputs`. It covers the README-driven site and the public workspace roots (`<3/`, `π/`, `$/`, `tools/`, and `.agents/skills/`). Notes, chats, browser records, essays and directory READMEs can all affect the site. Losing `.ghost/published-site.json` causes one conservative deployment, not a false skip. Vercel environment changes require a deliberate redeploy; file fingerprints cannot detect remote settings.
-
-If an upload or push fails, keep the approved plan and fix the external cause. A retry verifies uploaded objects and reuses an already-created commit. If source files or Git history change, prepare and approve a new plan. If a deployment's outcome is ambiguous, inspect Vercel and reconcile the receipt before retrying. Logs never need to contain access keys.
+Deploy from the repo root with `python3 tools/publishing/deploy_site.py` only on a deploy site request. It fetches `origin/main`, builds in an isolated checkout, and records the deployed commit and URL locally. If a production deployment has an uncertain outcome, inspect Vercel before retrying. For a failed repo publication, recheck the exact snapshot before retrying; already uploaded objects are verified and reused.
 
 ## verification
 
