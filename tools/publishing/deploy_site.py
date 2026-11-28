@@ -31,7 +31,7 @@ def deploy(root):
             run('npm','run',task,cwd=path)
         vc('build','--prod')
         print('production build passed:',commit,flush=True)
-        result = vc('deploy','--prebuilt','--prod','--yes')
+        result = vc('deploy','--prebuilt','--archive=tgz','--prod','--yes')
         urls = re.findall(r'https://[\w.-]+\.vercel\.app',result.stdout.decode())
         if not urls: raise RuntimeError('deployment submitted; inspect Vercel before retrying')
         vc('inspect',urls[-1],'--wait')
