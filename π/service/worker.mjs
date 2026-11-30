@@ -94,6 +94,8 @@ export async function startWorker(root, plan, shouldRetire = async () => false, 
             archiveThreads: () => agent.archiveThreads(request.args.ids, request.args.click),
             statusSnapshot: () => composeStatus(agent),
             xListenerStatus: () => plan('x-listener-status'),
+            xStatus: () => plan('x-status'),
+            xConnect: () => plan('x-connect'),
             continueThread: () => agent.continueThread(request.args),
             reveal: () => agent.reveal(),
           };

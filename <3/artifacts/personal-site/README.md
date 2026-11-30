@@ -4,7 +4,7 @@ The public reflection of [self](../../../README.md), built from its original fil
 
 ## content and routes
 
-- Root `README.md` is the shared introduction above the section navigation.
+- Root `README.md` is the shared introduction above the divider.
 - `<3/README.md`, `π/README.md`, and `$/README.md` supply the three sections. `/` opens personhood; `/<3` is also available.
 - Directory landing pages with a README render its content. Directories without a README list their immediate children.
 - `<3/artifacts/NAME.md` renders at `/NAME`. Other Markdown uses its repository path without `.md`; source files keep their extension.
@@ -36,4 +36,4 @@ Read [DESIGN_GUIDELINES.md](DESIGN_GUIDELINES.md) and [instructions.md](instruct
 
 See [Publishing self](../../../AGENTS.md#publishing-self). The R2 gateway and site deployment are separate from a GitHub push. Publication fingerprints cover workspace content, including all READMEs and media manifest changes. Preserve the existing Vercel project and domains.
 
-The homepage previews top-level Markdown artifacts and artifact directories whose README names a `video` in shared assets. `date` is recorded once when a post is created, not taken from filesystem timestamps. Posts have no title field: headings are ordinary Markdown and the feed shows just the opening. Partial dates stay partial; ties sort by source path, and undated works follow dated ones. Each feed link displays the complete first nonblank source line, without a date or separate action. Unavailable video is labeled rather than rendered as a broken player.
+The homepage lists only the posts linked in `<3/README.md`, in source order. Creating an artifact does not add it to the homepage. `date` is recorded once when a post is created, not taken from filesystem timestamps. Posts have no title field; headings are ordinary Markdown.

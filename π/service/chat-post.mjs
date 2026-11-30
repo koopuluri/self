@@ -26,7 +26,7 @@ export async function chatPost(agent,text,prior,sourceBeatId){
   const ref=/^post this to X[.!]?$/i.test(text)&&last?.bubble?.role==='assistant'&&!last.redacted&&/\[view draft\]\(http:\/\/localhost:\d+\/([a-z0-9-]+)\)\s*$/i.exec(last.bubble.text);
   if(cmd||ref){
     const d={target:'x',ids:[sourceBeatId],...await artifactDraft(agent.store.root,(cmd||ref)[1])};
-    return {post:d,text:`X · @koopuluri\n\n${d.text}${d.quote?'\n\nquote: '+d.quote:''}\n\nreply “publish it” below this preview to confirm.`};
+    return {post:d,text:`X · @koopuluri\n\n${d.text}${d.media?'\n\nattachments: '+d.media.join(', '):''}${d.quote?'\n\nquote: '+d.quote:''}\n\nreply “publish it” below this preview to confirm.`};
   }
   const match=/^(?:post|upload) (this|beat #?(\d+)) to (X|YouTube)(?:[.!]|\n([\s\S]+))?$/i.exec(text);
   if(!match)return null;

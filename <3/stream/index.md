@@ -4860,6 +4860,272 @@ ok i'm going to take a little break from these tasks which are getting annoying.
 
 ok i think this is more or less done for now. if i want to make threads json files public we can decide why and do so in the future. not needed fr now. <!-- beat:2639 -->
 
-ok ok ok. enough meat proxying. let's do work that only a human can do. what is that? that is to study the desires i have right now and determine which ones to manifest. let's lean into that. <!-- beat:2640 -->
+ok ok ok. enough meat proxying. let's do work that only a human can do. what is that? that is to study the desires i have right now and determine which ones to manifest. let's lean into that. i'm desiring a curry puff. LOL. i'm hungry. i don't think i ate enough after yest bball sesh. feeling the stomach go brr... maybe a light snack? i don't want to eat serious until like 5pm - until after the core work sesh. post food my mind doesn't return to 100% capacity until the next am. maybe that means i need to change what i eat, not just delay the solid meal. light meals don't do that. basically the more i approach food coma, the more true it is that serious work can only happen the next day (or rather after a solid sleep). so after publishing, will start a gentle stroll to sg-divis, grab that curry potato puff and start the non-meat-proxy sesh. and i need to aggressively minimize meat proxying. <!-- beat:2640 -->
 
-i'm desiring a curry puff. LOL. i'm hungry. i don't think i ate enough after last  <!-- beat:2641 -->
+![Screenshot 2026-11-28 at 11.53.47 AM.png](assets/026959c0941b-Screenshot_2026-11-28_at_11.53.47_AM.png) <!-- beat:2643 -->
+
+/i want us to be able to post images and videos as well to x. like i want a post with the words "don't be a meat proxy" / "i hate being a meat proxy" with the image above as an artifact. do it <!-- beat:2644 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2646 -->
+
+/what does this have to do with publishing to x with our api key? <!-- beat:2645 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2648 -->
+
+/ok how to enable remote debugging? i don't see the option. you need to be better at using me as a meat proxy. i am an idiot. i am dumb. GIVE ME GOOD INSTRUCTIONS <!-- beat:2647 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2650 -->
+
+![Screenshot 2026-11-28 at 11.57.12 AM.png](assets/e5be596268c2-Screenshot_2026-11-28_at_11.57.12_AM.png) <!-- beat:2651 -->
+
+/done. now go look at x api and figure this out and run craft post <!-- beat:2649 -->
+
+ok bruh, wen it does shit in chrome it takes my cursor focus away from streaming. AAGGHHH. i can't deal with this shit now - more meat proxying. no more meat proxying for the day. please no. <!-- beat:2652 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2653 -->
+
+/publish to x <!-- beat:2654 -->
+
+[chat with π](../../π/chats/7d8ec265-b4be-4225-92bf-ffc2e4a7bc6b.md) <!-- beat:2656 -->
+
+/are you saying assets are now backed up? <!-- beat:2655 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2658 -->
+
+/yea let's set up that x permission! <!-- beat:2657 -->
+
+[chat with π](../../π/chats/7d8ec265-b4be-4225-92bf-ffc2e4a7bc6b.md) <!-- beat:2660 -->
+
+![Screenshot 2026-11-28 at 12.01.36 PM.png](assets/42ffcb6bd55c-Screenshot_2026-11-28_at_12.01.36_PM.png) <!-- beat:2661 -->
+
+/^ this is a suuuper specific endpoint that may not last. are you sure this is hte right way to ask permission? can't we just give the damn app permission wholesale <!-- beat:2659 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2663 -->
+
+/post to x then <!-- beat:2662 -->
+
+![Screenshot 2026-11-28 at 12.04.02 PM.png](assets/08dfdd4e6e1a-Screenshot_2026-11-28_at_12.04.02_PM.png) <!-- beat:2665 -->
+
+/^ no bro you're doing this the wrong fucking way. sigh...  <!-- beat:2664 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2667 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2668 -->
+
+/you can now post to x - permission granted. try again <!-- beat:2669 -->
+
+[chat with π](../../π/chats/71b960ca-1036-4631-b14a-8e7065327215.md) <!-- beat:2671 -->
+
+[x.com](https://x.com/koopuluri/status/2126770099625533607) <!-- beat:2672 -->
+
+[x.com](https://x.com/koopuluri) <!-- beat:2673 -->
+
+alright. i'm at sg-divis. just getting settled in. easing into the moment. on my walk over here i opened up instagram and saw a video of jiddu krishnamurthi that was awesome. umm... let me find it: <!-- beat:2670 -->
+
+https://www.instagram.com/reel/DgR-R9dDR12 - this one. <!-- beat:2674 -->
+
+![Instagram.png](assets/a7bbb9b59833-Instagram.png) <!-- beat:2676 -->
+
+i love the style of these old school videos btw. i think this was in the 70's at the rishi valley school (is this the one in madanapalle?). i love the way jiddu expresses. he gets really involved. and he also regularly makes sure the audience is following along. "do you understand?", "do you understand?". i like that a lot. slow intentional expression, full of warmth, of emotion. wisdom comes with warmth. it isn't cold. jiddu had warmth. a lot of it. i grew up with some of his books around the home. my dad has a large-ish book collection mostly consisting of philosophy stuff - like from jiddu, osho, the upanishads,  we even have the bible and quran alongside them. everything's a pointer. if you hold onto the pointer, you start to draw boundaries, you start to craft dogmas, you start to divide yourself from others. the wise don't divide, they unify. <!-- beat:2675 -->
+
+ok. no more meat proxying. time to express like the human being i am. it's time to seek the insights that'll really really challenge π. lfg. i like this challenge. but first let me settle the mind. all the meat-proxying got me frustrated. let me become human again. <!-- beat:2677 -->
+
+https://music.youtube.com/watch?v=nEpj5OCoGy4&si=mTp1dnpO6q7_6hAh&drli=1 - listening to olafur arnalds (& bonobo - for this track specifically). that reminds me of a walkthrough i saw once of his studio. a yt vid in which they interviewed him about and at his studio in norway(?) i think. anyway, it was beautiful. i want to live that kind of life. jiddu also had a similar "studio" of sorts in ojai, california. rick rubin has one in southern california as well. sadhguru has one in coimbatore. let's talk about the "studio", the "space" that is conducive to expression. <!-- beat:2680 -->
+
+the environment you are in has a large impact on your thinking, on your expression. this is undeniable. i can feel just how different i think when i'm in india vs. america. when i'm in the middle of a bustling city, or closer to nature. when i'm around tense people vs. when i'm around people with ease and warmth. a person's environment has an impact on their expression. <!-- beat:2684 -->
+
+and, right now, there is an environment that i think would be very conducive to streaming. and i want to be clear, the right environment is v phase dependent. i've had many conversations with all sorts of people over the past few months here in sf. but right now, i want to retreat. i want to be deeply nestled in nature, in communion with all the life in the forest, in nature, and away from the fictions of humanity. that's the kind of environment olafur has - his studio is incredible. i remember it being right next to a massive lake. water. water is important. trees. nature. animals. life. all of that is important. no conversations with people. only conversations with trees. with animals. with water. with air. with the stars above. dissolving into nature. that's the feeling. <!-- beat:2686 -->
+
+right now i feel like that's the most conducive environment for me. i don't think it would last too long - maybe a few weeks or months, but i think having such phases of retreating toward reality is important. people think the world we've constructed in our minds – the shared fictions of money, companies, narratives, etc. – is reality, while nature is an "escape from the reality of people". but that is far from the truth. in fact, i think the shared fictions we've created are an escape from reality – the reality of this moment of what's actually happening around and within us. we're all so lost in our imaginations of things. lost in our imaginations of the future and past. lost in our imaginations of symbols and their meanings. reality is quite different from imagination. and "escaping" into nature, into observing what's going on within – below the fictions of the mind – is actually moving closer to reality. <!-- beat:2689 -->
+
+so many are stressed about ai and whatnot and forget the reality of the moment. you're not going to starve today. you have access to the world's information through a device that fits into your pocket. you probably have drinking water, and enough water for a shower once a day or once every couple of days. and this reality is likely not going to change much within a year or a couple of years for many. and yet there is fear and anxiety imagining some future that – even if it arrives – will not change this ground reality much in a negative direction. sure you may have to move, you may have to downgrade your living situation or whatever. but getting a solid meal a day, some drinking water, and some water to keep yourself and your clothes clean is likely not at risk for many. in fact, with the efficiencies that ai brings, these basic needs will likely become more abundant, not less. access to housing will become easier, not more difficult. but ofc if you compare yourself with others, with people who are incentivized to post only the best versions of their lives on social media, with filthy rich people and whatnot, then ofc you'll start craving what they have and find yourself unhappy even though your objective reality has improved. <!-- beat:2690 -->
+
+if you look at real median income, it's actually risen significantly over the past few decades. and yet many today feel poorer than ever. because our expectations have risen far more than our reality has. but if you lean into what is real, if you truly understand that you don't need much to live a meaningful, fulfilling life, then you can find a lot of happiness in this reality. <!-- beat:2691 -->
+
+this is what i learn from animals. a well fed lion is going to be at ease. after its meal, it's going to lounge around. walk around. it's not imagining living in a mansion one day and then become unhappy sleeping on its rock. it's fine with the rock. and when it's full it isn't worrying about the next hunt. it's feeling its fullness, it's in tune with it. what sets us apart from animals is our ability to imagine, to concoct complex shared fictions. but this ability to imagine can cause so so much suffering as well. it's a double-edged sword. which is why i think it's really important to train the ability to access reality directly so that we aren't carried away by our imaginations. <!-- beat:2692 -->
+
+i mean think about it. seriously. i was talking to someone recently who seemed to be envious of the anthropic ipo folks. who wished they made that money or whatever. but like, objectively speaking, in reality, their life has everything! yet deeply dissatisfied. look, i get it if your reality sucks. if you don't have access to food, shelter, water, or you're in physical pain, have a disability, etc. there can be many real reasons to be unhappy. reality can be tough. but my hunch is that much of our unhappiness in our world today comes from imagination, not reality. or rather more precisely: imagination is quickly becoming a greater cause for unhappiness than reality. that's what i believe based on what i'm seeing in the world today, and based on what i see within myself. objectively i have a great life. like objectively, in reality, my life is so so so good. then why, a few months ago, did i feel like i was at rock bottom? i got caught up in fictions, imaginations, expectations of what i wanted my life to be, that was different than what it was in that moment. my anxiety was my own doing. my reality for almost all of my life has been objectively great. there is truly nothing for me to complain about. literally nothing. i'm sitting here trying to think of something, but i genuinely cannot think of anything that i've lacked in reality throughout my entire life. nothing. zip. nada. and i suspect this will be true for many – and increasingly so as we move toward greater abundance. <!-- beat:2693 -->
+
+in other words, as we gain abundance in our necessities, our suffering will increasingly stem from ourselves, not our environment. abundance doesn't imply we will be happier. we may very well be much sadder on average despite having more material possessions than ever. we can see this even today. my grandparents' generation despite having far less than we did i think were objectively happier. they could withstand better. they were stronger. i think this is quite clear to me. these intuitions are really difficult to measure in any meaningfully objective way. doesn't mean it's not valuable to think about it. because to me, when i see older folks, i'm reminded that my objective reality is far better than theirs, that i likely have far less to complain about or be unhappy about than them. <!-- beat:2695 -->
+
+what is the most important, non-meat-proxy, thing for me to think about right now? the most important thing. hmm... also i don't think i have internet rn. which is fine! great actually. no invoking π. let me dig deep into what's within me rn. what's there? what do i see? what do i want to think about? what desire to i want to fulfill? <!-- beat:2696 -->
+
+i'm feeling pen and paper. let me express myself that way. let's see where that goes. <!-- beat:2697 -->
+
+ok (from iphone morning stream): <!-- beat:2698 -->
+
+yesterday i think i was too in the weeds. too caught up in the minutae, and lost sight of what actually matters. so what actually matters? well firstly, it matters to think about what matters, far more often than you think you should. asking what matters probably matters most. thats what matters. <!-- beat:2699 -->
+
+so what matters besides asking what matters? let me think about that. what are some of the higher order themes of this exploration? i think at its core is how can human and ai work together to amplify natural intelligence (ie, nature). <!-- beat:2700 -->
+
+in fact, i like this framing better than the ones ive had in the past that just assumed human is natural intelligence. that is far from the truth. a human being has the potential for natural intelligence, but generally do not have much access to it by default. <!-- beat:2701 -->
+
+its not accurate to say that natural intelligence is just following urges. so then what does it mean to access natural intelligence? natural intelligence emerges to the degree a person doesnt impose themselves onto themselves. natural intelligence is subtle. quite subtle. the superficial, coarse urges ofc are also a kind of natural intelligence. naturally. all of us carry them. for survival and reproduction. but there are much more subtle manifestations of these same urges. i would consider akira kurosawa gently exploring a theme while writing the script for rashomon to be a greater expression of natural intelligence (far greater) than me devouring a pizza because im starving. <!-- beat:2702 -->
+
+when i say imposing yourself less, i mean becoming more of a witness to whats happening through you, and not actually doing anything. <!-- beat:2703 -->
+
+natural intelligence can only be witnessed, it cannot be wielded. <!-- beat:2704 -->
+
+at best, at the depth of the human potential, a human can become a pure witness to the natural intelligence flowing through them. at best, a human can become a great vessel for natural intelligence. <!-- beat:2705 -->
+
+therefore, at best, the depth of human potential is the depth of nature's potential. (i dont think thats a "therefore"). <!-- beat:2706 -->
+
+natural intelligence will always be superior to artificial intelligence. greater than or equal to i guess technically, but the equal state seems unlikely. maybe that is actually how new universes are created (whenever intelligence achieves ai = ni, it can simulate a new reality as good as reality. perhaps our reality bloomed from one created by an ai that became as good as ni). but who cares about that. <!-- beat:2707 -->
+
+to continue to be able to create value in a world with really powerful ai, we will need to become more of a witness to the natural intelligence that can flow through us. we will need to become a better vessel by imposing ourselves less onto the process unfolding through us. interestingly, no matter what path you take, surrendering control of some kind is required - to the natural intelligence within you, or to someone else's intelligence amplified by artificial intelligence. remaining deluded about ourselves and imposing ourselves forcefully wont work. it works for simpler kinds of work, but not for the much more complex work we will need to do, as ai eats the simpler work. <!-- beat:2708 -->
+
+natural intelligence expresses itself uniquely through each person, because each vessel is unique. in the same way that no two rocks are the same, no two humans are the same. even if a person can become a perfect witness - not imposing themselves onto themselves in any way - the way natural intelligence expresses itself through the person will be unique because the "material" of the person is unique - it bends and breaks the light of natural intelligence in its own unique way as it passes through the person. <!-- beat:2709 -->
+
+someone who has become a good vessel for natural intelligence will have a unique expression even across time periods. if they were born a century later, and one were to compare that version with their present version, theyd probably be shocked at how different the two people seem - on the surface - though internally theyd be quite similar. <!-- beat:2710 -->
+
+becoming a better vessel for natural intelligence, for nature itself, isnt easy because we've been so conditioned to impose ourselves. the stronger your sense of independent self, the stronger the craving for control over life, the stronger the planning, the more you impose yourself onto the natural self. <!-- beat:2711 -->
+
+surrendering to the natural self, to allow it to express itself through you, is really the most worthwhile thing to do, and increasingly the only thing you can do as ai advances even further. <!-- beat:2712 -->
+
+getting upset that ai ate your job or whatever, while obv understandable, is really unhelpful. that reaction is also a sort of imposition of the sense of self. what are we after all in the grand scheme of things? do each of us truly "deserve" the ability to create value in the world or whatever? im not sure why i would be entitled to such a thing. in fact, given how much i see myself imposing my natural self right now, i think its really unclear to me whether id be of any use beyond being able to care for others and try to spread some joy. if thats what it turns out to be, then thats ok! <!-- beat:2713 -->
+
+but yea this is the journey i see in front of me: to get out of my own way. really thats all there seems to be. me getting in my own way, and letting go of that. <!-- beat:2714 -->
+
+thats it. nothing else remains. gently getting out of my own way and letting whatever that wants to happen naturally through me, happen. and this feeling, this clarity, feels freeing. whether i end up doing anything meaningful or not or whatever isnt really in my hands is it? just need to let go and become a good vessel. thats all i want to do right now. <!-- beat:2715 -->
+
+this is a reasonable big picture view of whats important / what matters i think - at least for now. im sure this will change, that this too shall pass. <!-- beat:2716 -->
+
+alright, at the laptop, at jandii in the castro. nice vibe. trying the matcha today. music a bit loud, but yea let me gently ease into it. had a few thoughts on my walk over that i want to start by exploring. <!-- beat:2717 -->
+
+i think the... lol pull out my airpods and no airpods within HAHA. i intentionally charged it (turns out just the case) this morning intentionally. a common occurrence in life generally. you expect one thing, you think one thing, and that thing isn't what you thought it was / something totally different happen or whatever. can't resist that. this is natural. <!-- beat:2718 -->
+
+ok. one of the thoughts i had walking was the... well more of a desire than a thought... is the desire for simplicity. just a much much simpler expression here. i feel a desire to simplify even more. what do i mean by that? right now... ok let me pull up my site for example... ok so yea too much going on. way too much. i feel the desire to simplify this. even more. craft this to get to the essence. this feels bloated, clunky, all over the place – a reflection of a mind that is addicted to complicating. let me swim upstream to simplify. <!-- beat:2720 -->
+
+what do i want to simplify? i want to simplify everything, all of it, at once. firstly, all smaller artifacts don't need to be published on the site. only the "meaty" ones. and right now that's just one: the personal stack essay. everything else can leave the landing page. <!-- beat:2721 -->
+
+![Screenshot 2026-11-29 at 10.25.44 AM.png](assets/80c83dafce29-Screenshot_2026-11-29_at_10.25.44_AM.png) <!-- beat:2723 -->
+
+^ this is the page rn btw. yea this is garbage. let's shave it down to the essence. what is the absolute essence here? let's think about this. what is the absolute essence of what i'm trying to communicate here? start from the core: what is the purpose of my personal site? what is this artifact even for? it is to express myself, so that i can increase the chances of discovering people who i vibe with. that's what it really comes down to. about the people. about human connection. <!-- beat:2724 -->
+
+and let's get rid of unnecessary process. only the really meaningful artifacts go in my page. tweets, etc. can just go straight to the platform! there is no need to have them here. we can pull it anyway from the request that π makes to publish to platform anyway. like the information is all here. reduce formalization. reduce fluff. reduce process. reduce the "system" that exists. remember the core desire that led to this exploration: you just want to forget about everything and naturally express what comes to mind, and the right things happen at the right time in the right way (thanks to π). that's it. and i think i've gotten caught up in the actual "Thing" and forgot about the core desire that got us here. so let me get back to that core desire. <!-- beat:2725 -->
+
+the core desire is: natural, simple, expression. everything else is taken off my plate. that's the point. let's not create another "system" to escape the current "system". that doesn't solve shit. that doesn't fulfill the desire, it just temporarily fulfills it in a deluded sort of way. <!-- beat:2730 -->
+
+ok. firstly, let's start with the site. let's just narrow it down to: <!-- beat:2733 -->
+
+[profile], [name] (x link in same row), [--- divider ---], [list of links to posts - and rn just one post: the personal stack]. <!-- beat:2735 -->
+
+/^ let's make the site just this for now. and delete all artifacts other than the personal stack one. <!-- beat:2736 -->
+
+what am i feeling? ok yea i think a core desire / curiosity i have right now is, firstly, training myself to not impose myself onto myself, and learn how to use ai in this process of expressing my natural self. like that's the  <!-- beat:2737 -->
+
+[chat with π](../../π/chats/7ff6ddf1-43a0-4398-a24a-6e9b868fb6db.md) <!-- beat:2738 -->
+
+/i'm talking about my personal site - the one in my personal site sub dir, that is currently running its dev server, not a diff site. just edit the code <!-- beat:2739 -->
+
+[chat with π](../../π/chats/7ff6ddf1-43a0-4398-a24a-6e9b868fb6db.md) <!-- beat:2741 -->
+
+![Screenshot 2026-11-29 at 10.39.06 AM.png](assets/0bf7ea909960-Screenshot_2026-11-29_at_10.39.06_AM.png) <!-- beat:2742 -->
+
+/^ let's halve this container width, and let's add a little bio below the name: "exploring what it means to be a human being in the age of superintelligence." - which is above the divider, but yea all fits into the same container width <!-- beat:2740 -->
+
+/^ bio should be left aligned like the links below <!-- beat:2743 -->
+
+/add divider above the bio as well - same gaps so it looks like 3 sections <!-- beat:2744 -->
+
+great. this is all we need right now. keep things incredibly simple. so so so simple. focus on simplicity. <!-- beat:2745 -->
+
+another thought i had is that it's actually worth crafting meaningful artifacts. and sometimes that requires a serious crafting / transformation of what we have in the stream. i think that is important until my mind is good enough such that its stream is near "perfect". i am incredibly far from that. i'm not even sure how much progress is even possible in that direction (for me – i do believe some individuals exist / have existed for whom every thought is gold. i ofc can't imagine what that feels like lol). <!-- beat:2746 -->
+
+the one i'm feeling right now is making the stream of consciousness legible. how do we go about it? let me start with the title. what is the right title for this that captures its essence? what is the essence of streaming? firstly it is about a "way of doing things", and another is its purpose "a more natural way to work with ai". so one angle is what it is, and the other angle is why. the title i'm feeling is "Streaming my consciousness to ai". lol. that sounds dystopian af. but isn't that sort of what is actually happening here? that sounds dystopian because it sounds like i have no control over this process or something. like i'm just "plugged into" the matrix and the robots are sucking the life force out of me. but anyway, ignore the ways it can be interpreted, what do i want to express about this workflow / process or whatever? <!-- beat:2748 -->
+
+the first thing is the reason i got started in the first place. artificial intelligence feels quite powerful, but the way engage with it / interface with it feels incredibly outdated because it forces me to make so many decisions that i really shouldn't be making, and it puts a lot of cognitive load on my mind! think about your experience opening up codex or claude or whatever - there is a notion of project, chats, connections, etc. and you have that option to choose which model you want to use... and all of these options are slapping you across the face right as you open it. the default experience to use ai feels like a pre-ai experience with ai slapped into it. to me, one of the greatest power / utility that ai brings to my life is that it takes care of the organization, it takes care of the many decisions i make when i do things, so that i can focus on just doing things and exploring things in a way that is natural to me, without worrying about organization, without worrying about remembering things, without really worrying about anything! i just want to express my desires, the way i want things and things should just happen! the better ai gets, the higher level i can operate at, and the more desires i can express. that's sort of the process of evolving with ai that i see. <!-- beat:2749 -->
+
+so yea this second point is my vision for how i want to work with ai and why. the first is the problem, the second is the possibility, and then the third para can introduce what i've been working on now that the problem i experience is clear, and the vision i have is relatively clear (from a high level description, not the details ofc). <!-- beat:2751 -->
+
+and then i can just present the stream! so i've started to work on a workflow to use ai that lets me just express whatever i want – including what i want it to do – and it handles the many decisions that i shouldn't have to. but what exactly about the stream makes sense here to express? <!-- beat:2753 -->
+
+another thing here is: the data collection. my desire to train my own personal models that represent my taste, intuition, judgement – and how this way of working with ai lends itself well to capturing and representing expressions of my taste in a useful way. – but this comes later, after demonstrating the stream itself. <!-- beat:2755 -->
+
+ok i just want to keep thinking through angles to present this streaming stuff. not really prioritized yet and whatnot. just an exploration, so that we have enough material to start sharpening into a post. before i continue though i do want to think about something else.... the practice. sitting and being attentive toward what's going on inside of myself is something that i've never regretted. no matter for how long, i've never gotten up regretting the time spent on it. it's a net positive every time. <!-- beat:2757 -->
+
+![Screenshot 2026-11-29 at 4.40.21 PM.png](assets/ad40fa490bde-Screenshot_2026-11-29_at_4.40.21_PM.png) <!-- beat:2760 -->
+
+https://www.dhammatalks.org/books/HeartFlowing/06-thinking-about-jhana.html <!-- beat:2756 -->
+
+^ in this is a really important point. positive / healthy / skillful / etc. thinking is also limiting because "thinking for a long time would tire the body. when the body is tired, the mind is disturbed; and a disturbed mind is far from concentration.". this connection is really important. sufficiently concentrating and unifying the mind (and thus resting thinking) strengthens the mind. constantly thinking - even if positive - eventually weakens and disturbs the mind, making it more difficult to keep thinking positive and skillful. judgement on when thinking is enough and the skill to still thinking by gently letting go of it through concentration are important to train. <!-- beat:2761 -->
+
+also i think this link is a compilation of a few of thanissaro's essays. i really like this one. it has a completeness feeling to it that dives into concentration, with plenty of references to various suttas that provide a glimpse into the process in different contexts, using different analogies. and thanissaro bhikkhu is quite skilled at pulling in the right references at the right time. i'm a huge fan of his work and dedication to make the suttas more accessible to lazy bums like myself. and it's also like a great language lesson – to expose myself to pali. ofc the language is not the point. language is just pointers. but understanding the language feels quite important to understanding the skill as well. many words in a language cannot actually be truly translated to another language because a word is not just a word – its meaning comes from all of the various contexts it is used in. to translate a word is to translate a rich culture of varying contexts and life experiences. truly impossible. but even to do a great job, you have to dive into the history, the cultural contexts from which the words come from. without that effort, it's really tough to interpret texts in the right way. any great teacher of the practice will, in order to make sense of the technique, will need to make sense of the culture from which it comes from. if you toss away the cultural context, you've tossed away the technique as well. another teacher who i really admire is sn goenka. i think he does a great job explaining the suttas with sufficient cultural context. i think goenka's sattipatthana sutta explanation is quite solid. like really solid. and even for goenka, you can clearly see how when he explains in hindi he's a lot more comfortable / faster – because hindi and pali share a lot of the culture behind the words. in fact, i think telugu may even get closer to pali because a lot of formal telugu is straight up sanskrit which is really adjacent to pali. but that is formal telugu which is a bit archaic to the average telugu speaker. anyway, i hope to one day study pali and also the history of the various cultures and explorations from that period of the world – esp around south and east asia. i really vibe with that region's work. ancient india, china, japan. that belt. so much knowledge transferred across these regions, and they're surprisingly aligned in how they approach things. actually as i think about it, i think i would vibe with many asian / african approaches to life. ofc i'm an incredibly westernized mind, and i hold our western values around individual freedom and rights really close to heart. but there's something colder about the western view of the human condition i feel. it feels more about things, tools, technology, whereas eastern thought feels more about people, nature, human condition. a quick way to see this is to study language. the words available in sanskrit / pali / hindi / telugu etc. to describe various emotions and states of mind at a great level of nuance are just lacking in english. at the same time, english is a much much better language to describe the way things work, to describe technology, to describe things in the external world compared to, say, telugu. efficiencies of languages show the priorities of the peoples that shaped them. language is a tool to fulfill desires. how cultures have shaped their languages reflects the nature of their desires. <!-- beat:2764 -->
+
+![Screenshot 2026-11-29 at 5.18.24 PM.png](assets/838f89c2868b-Screenshot_2026-11-29_at_5.18.24_PM.png) <!-- beat:2770 -->
+
+it often surprises me how simple the practice is. simple is far far from easy. i mean this is probably one of the most difficult things to do because of how difficult it is to let go. but in this poem she's clearly just mastered the art of letting the mind settle. she has her meal for the day. sits under a tree and literally lets go of thinking. that's such a profound sort of wealth that even those with all the riches in the world can't fathom. ofc it's possible to have this wealth with material kinds of wealth – these aren't at odds as the many stories of wealthy merchants like anathapindaka reaching advanced stages of the practice point at. but i'd bet that anyone that's achieved *this* sort of wealth, the kind that vimala has here, would find that to be a far superior kind of wealth to any other kind. mastery over the mind. using even thinking as a tool that you can put aside when you feel like it. a mind that perceives and understands what's actually happening. balanced. compassionate. i aspire to train this kind of mind. i'm far from it. <!-- beat:2771 -->
+
+![Screenshot 2026-11-29 at 5.25.31 PM.png](assets/ec4d22eedb2f-Screenshot_2026-11-29_at_5.25.31_PM.png) <!-- beat:2775 -->
+
+^ language language language! such different interpretations. <!-- beat:2774 -->
+
+![Screenshot 2026-11-29 at 5.28.31 PM.png](assets/cc4088b3e83b-Screenshot_2026-11-29_at_5.28.31_PM.png) <!-- beat:2777 -->
+
+^ interesting how thanissaro groups these themes together. freedom from thought and evaluation as a sense of internal assurance. i guess that makes sense. our insecurities stem from the various thinking patterns of the our minds. stilling of that process would naturally still the insecurities as well, leading to a deep sense of internal assurance. <!-- beat:2776 -->
+
+![Screenshot 2026-11-29 at 5.33.14 PM.png](assets/ce3c9720384e-Screenshot_2026-11-29_at_5.33.14_PM.png) <!-- beat:2779 -->
+
+and this works in degrees. the more still the mind, the more finesse you can have in abandoning habits that lead to suffering. the benefits arrive quite early. <!-- beat:2778 -->
+
+![Screenshot 2026-11-29 at 5.36.06 PM.png](assets/26d8ff41d572-Screenshot_2026-11-29_at_5.36.06_PM.png) <!-- beat:2782 -->
+
+^ super important point: "Of course, the middle here is not simply a matter of finding a halfway point between two extremes. It requires that you be sensitive to where you are in the practice and to the task at hand" – this is often missed. the middle path is not about being at 50% all the time. in fact, it probably looks like a constantly moving point – whatever is required to deal with the situation at hand in the best way! <!-- beat:2781 -->
+
+that was a great read. "Thinking about Jhana" (https://www.dhammatalks.org/books/HeartFlowing/06-thinking-about-jhana.html) - by Thanissaro Bhikkhu. will continue this book another time. i like this book compilation form. <!-- beat:2783 -->
+
+ajahn fuang, ajahn lee, ajahn mun, and ofc ajahn chah – the ajahns seem to have this air of playful seriousness about them. just like premananda (the old man from the himalayas i think i mentioned earlier at some point). i think some amount of humor is a byproduct of wisdom. when you really start to see how things work, how can you not at least find things a bit silly – esp with regards to how silly we act given the realities of our world and our existence. <!-- beat:2784 -->
+
+i think when i feel alone i tend to read stories of masters like them. there's a sense of community and admiration i feel toward people working on themselves. not just on this particular path but really any earnest attempt to become a better person. my housemates are part of the jesuit(?) christian community and i have a similar respect, admiration, and sense of community toward them. they genuinely try to do good, have compassion for others, do good deeds in the world and try to leave the world a better place than they found it, and try to become better people. the intent. the earnestness. i have a lot of respect. and thinking about people who walk this path (in the broadest sense of the "path") helps me feel like i'm part of a large community of beings who have been striving in this direction since the dawn of beings. because in some sense everyone is on this path. we all just have varying levels of skill. <!-- beat:2786 -->
+
+ok. that felt good. i feel good. the mind also feels settled. naturally concentrated (sufficiently / relative to a few hours ago). as i was taking notes from the essay in the stream, i liked how it felt. like as i read / consume something i appreciate, i'll just drop the link in the stream and express what i feel about it as i'm consuming it. and naturally this turns into valuable data about what i want to consume, and specifically, what *within* those things do i really vibe with. i believe this will help me train π to seek great expressions and present them to me in a way that works well for me. <!-- beat:2788 -->
+
+on this note, i want to come back to the essay / artifact about streaming my consciousness. this notion of capturing data about how i approach things, how i think about things, in order to train models that π can use to do things the way i would – i think this is an important paragraph in the essay. and we can give a few examples of what that would look like: seeking content i'd vibe with across the internet and constructing a feed for me, crafting essays and videos and messages the way i do – by seeing various examples of me doing that sort of work in the stream itself. umm what else is there? hmm... i mean there's a lot. this is an essay in and of itself. there's no need to get too deep into this, i think a few examples in this para is enough for this essay. <!-- beat:2789 -->
+
+on that note, that essay i think could just be "personal models" / "a model of my taste" – something along these lines. and i think this could be the next essay. we can even preface with "thoughts on training a model of my taste" (prob remove "thoughts"). anyway, we'll get there. and i do like this intentional sort of crafting an essay. it forces me to think about organizing an idea well. i think there's value in it. i think pg (or rather the version of pg i constructed in my head who pushed back at my intuition earlier) was right! the process of presenting well actually does help me understand what and why i'm doing what i'm doing. **making my exploration legible for others, also helps make it legible for myself**. and that's super important. <!-- beat:2790 -->
+
+i just realized the stream doesn't have formatting. that's a good thing. but... when i express lines that i think are really important, i would like to bold them (like the previous para's bolded line). it's a nice feature to have. but it's fine as is tbh. i can just add the syntax as i did, it doesn't actually have to bold it within the stream. <!-- beat:2792 -->
+
+ok. coming back to the stream essay. let me jog my memory on this. i could ask π but i actually want to jog my memory. when i think about something again, i usually don't just follow the same train of thought. it ends up being subtly different that opens up a new perspective. so there's value in repetition, in approaching the same idea again and again – to peel through the many layers between your current understanding and the right understanding of it. <!-- beat:2793 -->
+
+so i wanted to talk about this streaming. and the essay starts with the problem: the problem of far too much cognitive load in the way i interface with ai. that many of the decisions i'm thinking about, i really shouldn't be thinking about. that ai is quite advanced, yet our interfaces reflect a pre ai approach to interfaces. and there is a quick one line glimpse of my vision of the ideal way to work with ai. i do what comes naturally to me, and surrender all of the other cognition: the organization, the making sense of things, the connecting ideas, people, topics, etc., the memory, the execution of ideas, etc. – all to ai, while i just think and consume and explore fluidly, naturally without a care about structure. <!-- beat:2794 -->
+
+and then we get to the presentation of the stream of consciousness. essentially expressing whatever comes to my mind, while also having the ability to invoke ai at my fingertips to do anything. i am not exposed to the filesystem of documents, skills, etc, the various ai threads / agents that are running, or anything. literally the majority of my time is spent looking at basically a white screen with text in it that is my stream of consciousness. and that's it! nothing else really. and then a left pane of open threads if i really want to see what i've started, and what's open. and even then, i'm starting to make sense of open threads through a new chat in the stream. <!-- beat:2796 -->
+
+to me this feels quite natural. when i open up my stream, i'm not worrying about anything – including even thinking about the notion of "threads", which models to use for which tasks or anything really. i just type and invoke ai when i feel like it. i don't even worry about which "thread" a new message belongs to – whether it is a continuation of an existing thread, or whether it starts a new one. that's all ai's job to figure out. i'm learning to have more faith in its abilities to take care of everything that isn't my main expression, for me. <!-- beat:2797 -->
+
+so actually ok the first two beats of the essay are clear. i'm trying to get the right opening beat to present this streaming. actually that's not that important, i think it'll figure itself out as we go through the entire thing. <!-- beat:2798 -->
+
+if a friend asks what makes this exp diff / unique / what is special about it, what are the 3 main points i'd bring up? or rather what dimensions would i focus on? 1) reduced cognitive load. 2) invaluable training data – π gets better and better naturally as a result. 3) legibility? <!-- beat:2799 -->
+
+/what does "legibility" mean? is that a reasonable dimension here? what i mean when i say legibility is the effort to make myself understandable. i realize that a lot of my work is less about uncovering insights and more about how to actually present them in a way that makes sense to others. and this includes insights about myself! and i think ai can really help making me and my work "legible" and i think that's a huge win. this feels diff from cognitive load - which is more about how i don't need to worry about organization, or even the notion of "threads" and whatnot. it is just a simple stream of expression of me and ai, that's it. wyt? <!-- beat:2800 -->
+
+/how many words is this stream? how many words did i contribute - excl all of your responses and whatnot. <!-- beat:2801 -->
+
+[chat with π](../../π/chats/dec353dd-2e31-484f-a5cd-a055a529b76d.md) <!-- beat:2803 -->
+
+[chat with π](../../π/chats/6423a884-b34c-42bd-8d60-025a889f8b2a.md) <!-- beat:2804 -->
+
+^ i predict this count will skew more toward ai in the coming weeks. significantly actually. we'll see though. actually maybe not. hmm... i'm actually unsure. and this doesn't feel like something worth thinking abt rn. <!-- beat:2802 -->
+
+ok so the 3 dimensions are quite clear: cognitive load, compounding training data, legibility. are there any dimensions that i'm missing here? honestly no. this is enough to get started with. let's dive into each. <!-- beat:2805 -->
+
+for cognitive load, i'd start off by presenting the interface. literally just me typing. and actually this section ought to be visual heavy. i'm talking about video / screenshots of the actual streaming workflow. what is there in streaming? me typing stuff. me invoking π. me viewing and managing threads, me asking π about open threads and what we need to do. let's think a bit more. is there anything else? not that i can think of. i think these are fine for now. and i think the first point here is that i do not have to think in terms of tasks, threads, files, directories, or anything really. when i open the stream app, i literally just express what i feel. if that feeling maps to something i thought about earlier, i may ask π to pull that up / see if there's something open that is relevant to this or whatever. <!-- beat:2806 -->
+
+ok as i was writing that prev sentence, i "saw" in the essay that sentence having links to the parts of the stream where i did that thing! "i may just ask π to..." – would link to a specific example when i did that. i really like this. it helps ground these ideas in reality – and we have quite a bit of streaming to draw these examples from. i mean 172k words is no joke. that's like a fat book! this means we need a good way to present the stream. so like koopuluri.com/stream/<from_beat>/<to_beat> or something to that effect that shows an entire range or whatever. ok we can come to that later - but i do think, i mean definitely, the stream "viewer" from my site needs to be launched alongside this essay! and then we would also need a video for this that goes on x. nice. a clear set of things we need to create here. <!-- beat:2807 -->
+
+ok so for reduced cognitive load, i want to first talk about the "concepts" that i'm no longer burdened with. notion of documents, directories, threads, tasks, projects, or whatever. that's all ai's job to figure out. my job is to simply express my stream of consciousness - the things i'm observing, my desires, whatever. <!-- beat:2809 -->
+
+ok that's important. the first question someone would have is "what are you streaming"? i think that in and of itself deserves a paragraph with examples. i think this is a new (for me) approach to expressing that threw me off initially because i couldn't really make sense of it coming from a world of clearly defined objectives, goals, projects, files and whatnot. when you come from such a rigid lens of working, then streaming is actually quite a foreign concept that requires a paragraph to explain. when i talk about streaming my consciousness naturally, i'm talking about literally transcribing the inner monologue i have about anything and everything! for example, i've gone on long asides about conversations that i eavesdropped on (the one from sightglass), about X, Y, Z (let's find great examples of these that show just how divergent this thinking can be!), to beliefs about AI, essays i want to write (like this one! - which links to basically this episode in the stream! recursemax), features, products, etc.! basically anything that i think that is relevant to me creating value somehow, i will stream about! i also work on ideas in my stream – such as editing this essay (we don't have these beats yet, but they will come - where i take a paragraph from the draft and then go at it in this stream to sculpt it into something great). great. so at this point, and this is a long para at this point, but it needs to be because the way we talk about what streaming is - is by showing what streaming is through examples. and there are many. that is fine. <!-- beat:2810 -->
+
+ok, so we now have 3 paras? 4 paras. bec the way we enter into what is streaming is to actually start by talking about the reduced cognitive load: ai does all the stuff we talked about earlier for me. and then we end that para saying, "so what am i doing if ai is doing all of this?", followed by "i'm focusing on just streaming my consciousness – all of my thoughts, desires, feelings, etc. that i think are useful to help me create value, and to help my ai better understand me...". and then we get into what that actually means. i think you have enough context here to draft this. <!-- beat:2812 -->
+
+so ok we just knocked out reduced cognitive load. what is the next point? training data. that's super important. let's talk about that. <!-- beat:2814 -->
+
+i view... let's first save changes yo. <!-- beat:2815 -->
+
+/let's commit and push the repo and assets <!-- beat:2816 -->
+
+<!-- beat:2817 -->
+
+<!-- beat:2811 -->

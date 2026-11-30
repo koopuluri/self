@@ -9,11 +9,14 @@ import { atomicWrite } from './io.mjs';
 const run = promisify(execFile);
 const port = 48372, pathname = '/x/callback';
 export const xCallback = `http://127.0.0.1:${port}${pathname}`;
-const scopes = 'tweet.read tweet.write users.read offline.access';
+const scopes = 'tweet.read tweet.write media.write users.read offline.access';
 export const listenerScopes = 'tweet.read users.read offline.access follows.read dm.read';
 const supported = new Set((scopes + ' ' + listenerScopes).split(' '));
 export function hasXWrite(record) {
   return (record?.scopes ?? '').split(/\s+/).includes('tweet.write');
+}
+export function hasXMediaWrite(record) {
+  return (record?.scopes ?? '').split(/\s+/).includes('media.write');
 }
 export const missingXWrite = 'X posting needs tweet.write. Use /connect X to authorize posting as @koopuluri.';
 const instructions = `in the X console, select Native App (OAuth 2.0) and register ${xCallback} as the callback. if the client ID is not already configured on this Mac, enter it in the Mac dialog.`;
@@ -40,7 +43,8 @@ export class XConnection {
         if (this.problem) return this.problem;
         const saved = await this.saved();
         if (!saved) return 'X is not connected.';
-        return `X authorization saved for @${saved.handle}. ${hasXWrite(saved) ? 'Posting permission granted.' : missingXWrite}`;
+        const media = hasXMediaWrite(saved) ? 'Media upload permission granted.' : 'Use /connect X to grant media.write for uploads.';
+        return `X authorization saved for @${saved.handle}. ${hasXWrite(saved) ? 'Posting permission granted.' : missingXWrite} ${media}`;
       }
       if (action !== 'x-connect') throw new Error();
       if (this.pending) return 'X sign-in is already in progress.';
@@ -60,7 +64,7 @@ export class XConnection {
     const clientId = (local || previous?.clientId || await this.promptId()).trim();
     if (!/^[a-zA-Z0-9_=-]{5,256}$/.test(clientId)) throw new SetupError('invalid client ID. use the OAuth 2.0 client ID for a Native App.');
     const verifier = randomBytes(48).toString('base64url'), state = randomBytes(32).toString('base64url');
-    const signal = AbortSignal.timeout(180000);
+    const signal = AbortSignal.timeout(15 * 60_000);
     const returned = await this.callback(state, signal, async redirect_uri => {
       const params = new URLSearchParams({ client_id: clientId, redirect_uri, response_type: 'code', state, scope: requestedScopes,
         code_challenge_method: 'S256', code_challenge: createHash('sha256').update(verifier).digest('base64url') });

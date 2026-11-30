@@ -31,11 +31,13 @@ test('native OAuth uses a fixed loopback callback, S256, and returns only safe s
     async callback(state,signal,authorize,{port,pathname}) { assert.equal(xCallback,`http://127.0.0.1:${port}${pathname}`); await authorize(xCallback); return new URL(xCallback+(denied?'?error=access_denied':'?code=fixture')); },
     async openBrowser(url) {const u=new URL(url);assert.equal(u.origin,'https://x.com');assert.equal(u.searchParams.get('code_challenge_method'),'S256');challenge=u.searchParams.get('code_challenge'); scope=u.searchParams.get('scope');assert.ok(!scope.includes('dm.write'));assert.equal(u.searchParams.get('redirect_uri'),xCallback);},
     async request(url,opts){if(url.endsWith('/token')){assert.equal(createHash('sha256').update(opts.body.get('code_verifier')).digest('base64url'),challenge);return Response.json({access_token:'test-access',refresh_token:'test-refresh',scope,expires_in:7200});}assert.ok(url.endsWith('/users/me'));return Response.json({data:person});}});
-  await x.handle('x-connect');await x.pending;assert.equal(await x.handle('x-status'),'X authorization saved for @Example. Posting permission granted.');
+  await x.handle('x-connect');await x.pending;assert.equal(await x.handle('x-status'),'X authorization saved for @Example. Posting permission granted. Media upload permission granted.');
   const prior = await x.saved();
+  await fs.writeFile(x.file, JSON.stringify({...prior, scopes:'tweet.read tweet.write users.read offline.access'}));
+  assert.match(await x.handle('x-status'), /Posting permission granted\. Use \/connect X to grant media\.write/);
   await fs.writeFile(x.file, JSON.stringify({...prior, scopes:'tweet.read users.read dm.read follows.read offline.access'}));
   assert.match(await x.handle('x-status'), /posting needs tweet.write/);
   await x.connect();
-  assert.deepEqual(new Set(scope.split(' ')), new Set(['tweet.read','tweet.write','users.read','dm.read','follows.read','offline.access']));
+  assert.deepEqual(new Set(scope.split(' ')), new Set(['tweet.read','tweet.write','media.write','users.read','dm.read','follows.read','offline.access']));
   denied=true;await x.handle('x-connect');await x.pending;assert.match(await x.handle('x-status'),/declined/);assert.equal((await x.saved()).handle,'Example');
 });

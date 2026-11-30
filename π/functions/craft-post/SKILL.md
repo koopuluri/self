@@ -14,3 +14,5 @@ Save new work as `<3/artifacts>/<generated UUID>.md`, with quoted local `date: "
 Return the full post, then `quote: <verified X permalink>` on a separate paragraph for a continuation with an X target, then the clickable `[view draft](http://localhost:<port>/<id>)` last. Reuse the personal-site dev server; if none is running, start `npm run dev -- --hostname 127.0.0.1 --port 3100` in `<3/artifacts/personal-site` (use a free port if necessary). Verify the artifact URL serves the draft, not just that the port is open. Do not publish, commit, deploy, or solicit X signals.
 
 On an explicit request to publish, use `π/functions/publish-post/SKILL.md`.
+
+When media is part of the post, embed the selected original on its own line after the caption: `![description](../stream/assets/<filename>)`. Verify the preview shows the intended attachment. Do not substitute another screenshot merely because it is more recent.

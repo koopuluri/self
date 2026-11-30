@@ -1,5 +1,5 @@
 .shell {
-  max-width: var(--page-width);
+  max-width: calc(var(--page-width) / 2);
   margin: 0 auto;
   padding: var(--page-top) var(--page-gutter) var(--page-bottom);
 }
@@ -61,4 +61,13 @@
 .intro { display: flex; flex-direction: column; align-items: center; gap: var(--space-related); }
 .intro > * { margin: 0; }
 .intro img { display: block; width: 48px; height: 48px; border-radius: 50%; object-fit: cover; }
-.intro > p { font-weight: 500; }
+.intro > p:nth-child(2) { font-weight: 500; }
+
+.intro > p:nth-child(n + 3) { align-self: stretch; text-align: left; }
+
+.intro > hr {
+  align-self: stretch;
+  margin-block: calc(var(--space-section) - var(--space-related));
+  border: 0;
+  border-top: 1px solid var(--hairline);
+}

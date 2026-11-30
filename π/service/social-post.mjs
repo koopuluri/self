@@ -1,4 +1,5 @@
-import {hasXWrite, missingXWrite} from './x-connection.mjs';
+import {uploadXMedia} from './x-media.mjs';
+import {hasXWrite, hasXMediaWrite, missingXWrite} from './x-connection.mjs';
 import {recordArtifactLink,verifyDraft,verifyReply} from './artifact-post.mjs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -23,6 +24,7 @@ export class SocialPost {
     if(target==='x'&&(typeof d.text!=='string'||!d.text.trim()||d.text.length>4000))throw Error('Choose a short nonempty X post.');
     if(d.artifact){if(target!=='x')throw Error('Artifact preview requires X.');if(d.replyTo){if(d.quote)throw Error('Choose reply or quote.');payload.reply={in_reply_to_tweet_id:await verifyReply(this.root,d)};}else await verifyDraft(this.root,d);}
     if(d.quote){if(!d.artifact)throw Error('Quote target requires an artifact.');payload.quote_tweet_id=d.quote.split('/').at(-1);}
+    if(d.media&&(!d.artifact||d.replyTo||target!=='x'))throw Error('Choose a media artifact.');
     let fd,stat,mime;
     try{
       if(target==='youtube'){
@@ -35,7 +37,7 @@ export class SocialPost {
         payload.bytes=stat.size;payload.modified=stat.mtimeMs;
       }
       const artifactId=digest(JSON.stringify(d.ids)).slice(0,20), folder=path.join(this.root,'<3/artifacts','stream-'+artifactId);
-      const key=digest(JSON.stringify([record.userId,target,payload]));
+      const key=digest(JSON.stringify([record.userId,target,payload,...(d.media??[])]));
       const ledger=path.join(this.directory,'publish-receipts',key+'.json');
       const prior=await readJSON(ledger,null);
       const saveReceipt=async result=>{
@@ -48,11 +50,13 @@ export class SocialPost {
       if(prior?.url){await saveReceipt(prior);return `Already published: ${prior.url}`;}
       if(prior) return 'Outcome unknown. Check the account before doing anything else; Stream has not sent it again.';
       if (target === 'x' && !hasXWrite(record)) return missingXWrite;
-      const preview=target==='x'?d.text+(d.quote?'\n\nquote: '+d.quote:''):`${path.basename(d.video)} (${stat.size} bytes)\n\n${d.title}\n\n${d.description}\n\nVisibility: private\nMade for kids: ${d.madeForKids?'yes':'no'}\nThumbnail: YouTube default`;
+      if(d.media&&!hasXMediaWrite(record))return 'X needs media.write for attachments. Reconnect X before publishing; no post was sent.';
+      const preview=target==='x'?d.text+(d.media?'\n\n'+d.media.join('\n'):'')+(d.quote?'\n\nquote: '+d.quote:''):`${path.basename(d.video)} (${stat.size} bytes)\n\n${d.title}\n\n${d.description}\n\nVisibility: private\nMade for kids: ${d.madeForKids?'yes':'no'}\nThumbnail: YouTube default`;
       if(!await this.confirm({target,handle,preview}))return 'Cancelled. Nothing was sent.';
       if(c.pending)throw Error('Account connection changed. Open a fresh preview.');
       if(fd){const now=await fd.stat();if(now.mtimeMs!==stat.mtimeMs||now.size!==stat.size)throw Error('The video changed. Preview it again.');}
       const headers={Authorization:'Bearer '+await this.access(c,record,target)};
+      if(d.media){const media_ids=[];for(const name of d.media)media_ids.push(await uploadXMedia(this.root,name,headers,this.request));payload.media={media_ids};}
       const metadata={sourceBeats:d.ids.map(i=>'https://koopuluri.com/stream/'+i),destination:labels[target],account:handle,...payload};
       // Record a content version independently from its remote receipt. The
       // source IDs identify the work; edits create a new immutable version.
