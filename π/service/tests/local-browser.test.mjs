@@ -4,7 +4,6 @@ import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import http from 'node:http';
-import { spawn } from 'node:child_process';
 import { setTimeout as delay } from 'node:timers/promises';
 import { once } from 'node:events';
 import { LocalBrowser, browserLoginCommand } from '../local-browser.mjs';
@@ -30,7 +29,7 @@ test('login and open validate website addresses before launching a browser', asy
   await assert.rejects(browser.run('one', {action:'read', tab:1}), /No such/);
 });
 
-test('an existing manual Chrome profile can be connected without quitting', async t => {
+test('manual login keeps the writer in control; cancellation leaves the open profile alone', async t => {
   const runtime = await fs.mkdtemp(path.join(os.tmpdir(),'pi-chrome-setup-'));
   t.after(() => fs.rm(runtime, {recursive:true, force:true}));
   const browser = new LocalBrowser(runtime);
@@ -43,10 +42,31 @@ test('an existing manual Chrome profile can be connected without quitting', asyn
   assert.equal((await browser.run('task', {action:'open',url:site})).waiting, true);
   assert.deepEqual(opened, [site]);
   assert.equal(browser.ready(), true);
-  const result = await browser.run('task', {action:'open',url:site});
-  assert.equal(result.waiting, true);
-  assert.match(result.question, /Allow remote debugging/);
-  assert.deepEqual(opened, [site, 'chrome://inspect/#remote-debugging']);
+  await assert.rejects(browser.run('task', {action:'open',url:site}, AbortSignal.timeout(100)), /abort/i);
+  assert.deepEqual(opened, [site]);
+});
+
+test('discovery rejects stale, incomplete and mismatched browser endpoints', async t => {
+  const runtime = await fs.mkdtemp(path.join(os.tmpdir(),'pi-chrome-endpoint-'));
+  t.after(() => fs.rm(runtime, {recursive:true, force:true}));
+  const browser = new LocalBrowser(runtime);
+  await fs.mkdir(browser.profile);
+  const file = path.join(browser.profile, 'DevToolsActivePort');
+  const live = 'ws://127.0.0.1:12345/devtools/browser/live';
+  const probe = t.mock.method(globalThis, 'fetch', async (url, options) => {
+    assert.equal(url, 'http://127.0.0.1:12345/json/version');
+    assert.equal(options.redirect, 'error');
+    return Response.json({webSocketDebuggerUrl:live});
+  });
+  for (const contents of ['', '12345', '0\n/devtools/browser/live', '12345\n/devtools/browser']) {
+    await fs.writeFile(file, contents);
+    assert.equal(await browser.endpoint(), undefined);
+  }
+  assert.equal(probe.mock.callCount(), 0);
+  await fs.writeFile(file,'12345\n/devtools/browser/stale');
+  assert.equal(await browser.endpoint(), undefined);
+  await fs.writeFile(file,'12345\n/devtools/browser/live');
+  assert.equal(await browser.endpoint(), live);
 });
 
 test('visible task tabs share the open Chrome session and leave human tabs alone',
@@ -62,23 +82,24 @@ test('visible task tabs share the open Chrome session and leave human tabs alone
     server.listen(0,'127.0.0.1');
     await once(server, 'listening');
     const base = 'http://127.0.0.1:' + server.address().port;
-    // Only the isolated fixture supplies a port at launch in lieu of clicking Chrome's consent dialog.
-    const executable = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
-    const child = spawn(executable, ['--user-data-dir=' + browser.profile, '--remote-debugging-port=0',
-      '--no-first-run', '--no-default-browser-check', '--disable-background-mode', base + '/signin'], {stdio:'ignore'});
-    const closed = once(child, 'exit');
+    const quitFixture = async () => {
+      if (!await browser.profileInUse()) return;
+      const lock = await fs.readlink(path.join(browser.profile,'SingletonLock'));
+      process.kill(Number(lock.split('-').at(-1)), 'SIGTERM');
+      for (let i = 0; i < 200 && await browser.profileInUse(); i++) await delay(50);
+      assert.equal(await browser.profileInUse(), false);
+    };
     t.after(async () => {
-      child.kill();
-      await closed;
+      await quitFixture();
       server.closeAllConnections();
       await new Promise(resolve => server.close(resolve));
       await fs.rm(runtime, {recursive:true, force:true});
     });
-    await once(child, 'spawn');
-    for (let attempt = 0; attempt < 100; attempt++) {
-      if (await fs.stat(path.join(browser.profile,'DevToolsActivePort')).catch(() => false)) break;
-      await delay(100);
-    }
+    await fs.mkdir(browser.profile);
+    // Profiles from the previous setup can still have UI debugging enabled.
+    await fs.writeFile(path.join(browser.profile,'Local State'), JSON.stringify({devtools:{remote_debugging:{'user-enabled':true}}}));
+    await browser.login(base + '/signin');
+    browser.ready();
     assert.equal(await browser.connect(), undefined);
     const human = browser.context.pages().find(page => page.url() === base + '/signin') ?? browser.context.pages()[0];
     await human.waitForURL(base + '/signin');
@@ -115,8 +136,22 @@ test('visible task tabs share the open Chrome session and leave human tabs alone
     await browser.finish('write');
     assert.match((await browser.run('read',{action:'read'})).page,/Signed in/);
     await browser.finish('read');
-    assert.deepEqual(browser.context.pages(), [human]);
+    const remainingPages = browser.context.pages();
+    assert.equal(remainingPages.length, 1);
+    assert.equal(remainingPages[0], human);
     assert.equal(await browser.profileInUse(), true);
+    const restartedService = new LocalBrowser(runtime);
+    assert.equal(await restartedService.connect(), undefined);
+    assert.equal(restartedService.context.pages().length, 1);
+    const stale = await fs.readFile(path.join(browser.profile,'DevToolsActivePort'));
+    const connected = restartedService.context.browser();
+    const disconnected = once(connected, 'disconnected');
+    const closed = once(browser.launchProcess, 'exit');
+    const cdp = await connected.newBrowserCDPSession();
+    await cdp.send('Browser.close');
+    await Promise.all([disconnected, closed]);
+    await fs.writeFile(path.join(browser.profile,'DevToolsActivePort'), stale);
+    assert.match((await restartedService.run('next', {action:'open',url:base})).page, /Signed in/);
   });
 
 test('private console pages cannot return a DOM snapshot, screenshot or callback URL', async () => {

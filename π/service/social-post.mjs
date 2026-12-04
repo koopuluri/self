@@ -42,6 +42,7 @@ export class SocialPost {
       const prior=await readJSON(ledger,null);
       const saveReceipt=async result=>{
         if(d.artifact){if(!d.replyTo)await recordArtifactLink(this.root,d.artifact,result.url);return;}
+        if(target==='x')return; // Direct tweets keep only the private submission receipt.
         await atomicWrite(path.join(folder,`${target}-${key.slice(0,16)}.json`),JSON.stringify(result,null,2)+'\n');
         const index=path.join(folder,'README.md'), previous=await fs.readFile(index,'utf8').catch(e=>{if(e.code==='ENOENT')return '';throw e;});
         const link=`[view on ${labels[target]}](${result.url})`;
@@ -60,13 +61,15 @@ export class SocialPost {
       const metadata={sourceBeats:d.ids.map(i=>'https://koopuluri.com/stream/'+i),destination:labels[target],account:handle,...payload};
       // Record a content version independently from its remote receipt. The
       // source IDs identify the work; edits create a new immutable version.
-      const work=target==='x'?d.text+'\n':`${d.title}\n\n${d.description}\n\n[${path.basename(d.video)}](../../stream/assets/${encodeURIComponent(path.basename(d.video))})\n`;
-      const receiptFolder=d.artifact?path.join(this.directory,'artifact-versions',d.artifact):folder;
-      const version=path.join(receiptFolder,'work-'+digest(work).slice(0,16)+'.md');
-      try{await fs.mkdir(receiptFolder,{recursive:true});await fs.writeFile(version,work,{flag:'wx',mode:0o600});}catch(e){if(e.code!=='EEXIST'||await fs.readFile(version,'utf8')!==work)throw e;}
-      metadata.artifactVersion=path.basename(version);
-      const prepared=path.join(receiptFolder,`${target}-${key.slice(0,16)}.json`);
-      await atomicWrite(prepared,JSON.stringify({...metadata,status:'approved'},null,2)+'\n');
+      if(d.artifact||target!=='x'){
+        const work=target==='x'?d.text+'\n':`${d.title}\n\n${d.description}\n\n[${path.basename(d.video)}](../../stream/assets/${encodeURIComponent(path.basename(d.video))})\n`;
+        const receiptFolder=d.artifact?path.join(this.directory,'artifact-versions',d.artifact):folder;
+        const version=path.join(receiptFolder,'work-'+digest(work).slice(0,16)+'.md');
+        try{await fs.mkdir(receiptFolder,{recursive:true});await fs.writeFile(version,work,{flag:'wx',mode:0o600});}catch(e){if(e.code!=='EEXIST'||await fs.readFile(version,'utf8')!==work)throw e;}
+        metadata.artifactVersion=path.basename(version);
+        const prepared=path.join(receiptFolder,`${target}-${key.slice(0,16)}.json`);
+        await atomicWrite(prepared,JSON.stringify({...metadata,status:'approved'},null,2)+'\n');
+      }
       // Persist intent before the first externally visible write. Never assume
       // that a timeout, invalid response, or service restart means failure.
       await atomicWrite(ledger,JSON.stringify({status:'submitting'}));

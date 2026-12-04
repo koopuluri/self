@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { composeStatus, eventLog, refreshStatusRanking } from './functions.mjs';
+import { composeStatus } from './functions.mjs';
 import { Coordinator } from './agent.mjs';
 import { isStatusCheck } from './status.mjs';
 import { StreamStore } from './store.mjs';
@@ -64,17 +64,8 @@ export async function startWorker(root, plan, shouldRetire = async () => false, 
     }
     await fs.unlink(path.join(box,'running',file));
   }
-  let statusDirty = true, marginDirty = true, ranking = false;
-  store.on('thread-changed', () => { statusDirty = marginDirty = true; });
-  function refreshIfNeeded() {
-    if (!statusDirty || ranking) return;
-    statusDirty = false;
-    ranking = true;
-    void refreshStatusRanking(agent)
-      .catch(error => eventLog(agent, { function: 'compose-status', error: error.message }))
-      .catch(error => console.error(error.message))
-      .finally(() => { ranking = false; marginDirty = true; });
-  }
+  let marginDirty = true;
+  store.on('thread-changed', () => { marginDirty = true; });
   const busy = new Set();
   async function handle(file, request) {
     const input = path.join(box,'in',file), claim = path.join(box,'running',file);
@@ -142,7 +133,6 @@ export async function startWorker(root, plan, shouldRetire = async () => false, 
         if (!busy.size && !agent.running.size && !agent.displays.size && !agent.connecting && !agent.submissions.size) retire();
         return;
       }
-      refreshIfNeeded();
       const requests = [];
       for (const file of await fs.readdir(path.join(box,'in'))) {
         if (/^[\w-]+\.json$/.test(file)) requests.push({ file, request: await readJSON(path.join(box,'in',file)) });

@@ -4,7 +4,7 @@ import fs from 'node:fs/promises';
 import os from 'node:os';
 import http from 'node:http';
 import path from 'node:path';
-import { refreshStatusRanking } from '../functions.mjs';
+import { composeStatus } from '../functions.mjs';
 import { Coordinator, archiveScope } from '../agent.mjs';
 import { StreamStore } from '../store.mjs';
 import { hydrate, serializeThread, taskContext } from '../thread-session.mjs';
@@ -237,10 +237,6 @@ test('natural language references use the delivered order across new tasks, draf
         return route(d, 'new');
       }
       if (context.systemPrompt.includes('name: update-thread')) return organize(JSON.parse(context.messages[0].content));
-      if (context.systemPrompt.includes('name: compose-status')) {
-        const { open } = JSON.parse(context.messages[0].content);
-        return answer({ open: open.sort((a,b) => a.title.localeCompare(b.title)).map(t => ({ id: t.id, action: 'read the lesson' })) });
-      }
       return answer('lesson for ' + context.messages.at(-1).content);
     });
   };
@@ -249,12 +245,10 @@ test('natural language references use the delivered order across new tasks, draf
   await send(agent, store, 'astronomy'); await idle(agent);
   await store.append('still writing');
   assert.equal(store.snapshot().beats.filter(b => b.bubble?.role === 'assistant').length, 0);
-  await refreshStatusRanking(agent);
   await send(agent, store, 'where are we at?');
   const status = store.snapshot().beats.at(-2).bubble.text;
-  assert.equal(status, '1. astronomy (read the lesson)\n2. botany (read the lesson)');
+  assert.equal(status, '1. astronomy (read the result)\n2. botany (read the result)');
   await send(agent, store, 'algebra'); await idle(agent);
-  await refreshStatusRanking(agent);
   const source = await store.append('/'), slot = store.beats.at(-1).id;
   const draft = await agent.prompt({ bubble: true, text: '', sourceText: '/', sourceBeatId: source, slot });
   await Promise.all(agent.displays);
@@ -269,7 +263,7 @@ test('natural language references use the delivered order across new tasks, draf
   await send(reopened, store, '');
   assert.match(store.snapshot().beats.at(-2).bubble.text, /2\. astronomy/);
   await send(reopened, store, '');
-  assert.equal(store.snapshot().beats.at(-2).bubble.text, '1. algebra (read the lesson)\n2. astronomy (read the lesson)\n3. botany (read the lesson)');
+  assert.equal(store.snapshot().beats.at(-2).bubble.text, '1. algebra (read the result)\n2. astronomy (read the result)\n3. botany (read the result)');
   await send(reopened, store, 'what did the last two updates say?');
   assert.equal(store.snapshot().beats.at(-2).bubble.text, store.metadata.statusHistory.slice(-2).reverse().map(r => r.text).join('\n\n—\n\n'));
   assert.ok(routed.every(d => d.message !== ''));
@@ -438,22 +432,32 @@ test('a large tool result triggers SDK compaction mid-run; restart resumes witho
   assert.equal(raw.session.filter(e => e.message?.toolName === 'read_file').length, 1);
 });
 
-test('a check-in reads live cards while model routing and ranking are blocked', async t => {
+test('margin order follows last edit even with a stale ranking and previously delivered status', async t => {
+  const { agent, store } = await fixture(t);
+  const older = { id: 'a', title: 'answer needed', status: 'waiting_for_you', messages: [] };
+  const newer = { id: 'z', title: 'finished', status: 'idle', messages: [] };
+  for (const thread of [older, newer]) await agent.saveThread(thread);
+  older.updatedAt = '2026-01-01T00:00:00.000Z';
+  newer.updatedAt = '2026-01-02T00:00:00.000Z';
+  const stale = [{ id: older.id }, { id: newer.id }];
+  await fs.writeFile(path.join(store.pi, '.runtime/status-ranking.json'), JSON.stringify({ ranking: stale }));
+  store.metadata.statusHistory = [{ open: stale }];
+  const ids = async () => (await composeStatus(agent)).open.map(row => row.id);
+  assert.deepEqual(await ids(), ['z', 'a']);
+  older.title = 'revised question';
+  await agent.saveThread(older);
+  assert.deepEqual(await ids(), ['a', 'z']);
+});
+
+test('a check-in reads live cards without a model call while intake is blocked', async t => {
   const { agent, store } = await fixture(t);
   const thread = { id: 'example', title: 'one task', status: 'idle', lifecycle: 'open', messages: [] };
   const chat = agent.newChat(thread);
   await agent.saveChat(chat);
   await agent.saveThread(thread);
-  const started = Promise.withResolvers(), release = Promise.withResolvers();
+  const release = Promise.withResolvers();
   let calls = 0;
-  useMock(agent, async () => {
-    calls++;
-    started.resolve();
-    await release.promise;
-    return answer({open:[{id:thread.id,action:'read the result'}]});
-  });
-  const ranking = refreshStatusRanking(agent);
-  await started.promise;
+  useMock(agent, () => { calls++; throw new Error('unexpected model call'); });
   agent.intake = release.promise;
   try {
     thread.status = 'waiting_for_you';
@@ -461,8 +465,8 @@ test('a check-in reads live cards while model routing and ranking are blocked', 
     await agent.saveThread(thread);
     const check = await send(agent, store, '');
     assert.equal(check.messages.at(-1).text, '1. one task (which day?)');
-    assert.equal(calls, 1);
-  } finally { release.resolve(); await ranking; }
+    assert.equal(calls, 0);
+  } finally { release.resolve(); }
   assert.equal((await send(agent, store, 'status')).messages.at(-1).text, '1. one task (which day?)');
   const click = { at: '2026-11-25T00:45:02.769Z', runStateAtClick: 'waiting_for_you', focusedBeatId: 0 };
   assert.deepEqual(await agent.archiveThreads([thread.id], click), [thread.id]);
@@ -473,7 +477,7 @@ test('a check-in reads live cards while model routing and ranking are blocked', 
     [{ ...click, threadId: thread.id, actor: 'writer', source: 'left-pane', action: 'archive', stoppedRun: false }]);
   assert.equal((await send(agent, store, '')).messages.at(-1).text, 'nothing open or newly closed.');
   assert.equal((await agent.chat(chat.id)).id, chat.id);
-  assert.equal(calls, 1);
+  assert.equal(calls, 0);
 });
 
 test('a close command archives the referenced chat and confirms it inline without routing or creating a thread', async t => {

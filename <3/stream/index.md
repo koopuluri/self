@@ -5126,6 +5126,882 @@ i view... let's first save changes yo. <!-- beat:2815 -->
 
 /let's commit and push the repo and assets <!-- beat:2816 -->
 
-<!-- beat:2817 -->
+[chat with π](../../π/chats/7d8ec265-b4be-4225-92bf-ffc2e4a7bc6b.md) <!-- beat:2818 -->
 
-<!-- beat:2811 -->
+ok.  <!-- beat:2817 -->
+
+exploring what we have in the mind. today is going to be a bit more intentional i think. it's time to ship the stream - essay and the viewer. <!-- beat:2819 -->
+
+but before we get there, let me ease into the moment here. ease into what i have available here to play with. i'm going to try to find the sense of play. playfulness. ease. openness. no constraints. unconfined thinking. what do i have? <!-- beat:2820 -->
+
+i find that the best way to do this is to engage with a person. right after i wrote that prev beat, i looked to the right and saw this dude typing away on a keyboard to his phone as well! like how i'm doing it. so i pulled him out of it shamelessly (he had his headphones on and everything), and ended up having a nice hcat with him. turns out he's a sailor! went through the indian ocean recently, makes music (and studied music before dropping out during covid), performs and everything. really nice positive energy about him. and he's writing a story right now that he hopes to publish at some point. i'm really glad i ran into N. we connected on ig. and hope to check out his work soon. great vibe. <!-- beat:2821 -->
+
+i've become much better at just pulling people out of whatever they're doing for a conversation. if you're working in a public place, i will take that as an invitation to bother you. if you react negatively i'll ofc not push further, but i will not feel bad about bothering you and pulling you out of your zone. i have never had a single bad reaction from this that i can remember. not one. i think we overestimate how in the zone and disconnected people actually want to be. i think there is an art to bothering people that's actually really important to pick up. it just makes life better. i learned this from my ammamma – she'd do whatever it took to make you come over. entice you with all sorts of food. call you at any time of the day. come by saying she was on her way to someplace and ask you to come along (she'd do this with my mom). there's a sort of aggressive, unapologetic "i want to spend time with you and we're going to figure out how and i'm not leaving until we do" vibe. it's incredible. and she had a massive circle of people she was connected with. i mean, she'd like almost always be on the phone or her phone would be ringing. and i think this sort of "bothering" is deeply embedded in indian culture. you could be "locked in" on a laptop or whatever and if somebody is curious about what you're working on or whatever, they're just going to come tap you on the shoulder and just straight up ask you. there is no notion of an apology for pulling you out of the zone. and tbh i love it. look, if you truly want to be in the zone, get your ass in a room and lock the fucking door. if you truly want privacy and not be bothered, there is always a way. if you're in a public place trying to "work", and if i find you somewhat interesting, i will bother you. that's that. <!-- beat:2822 -->
+
+alright. where am i? i'm still at sightglass, sipping on my americano with some half and half in it. gently working through it. gently streaming. the cafe is super empty today. was talking to K about it - one of the baristas - who said this is one of the slowest seasons - holidays and whatnot, and until the middle of jan ish when things pick back up again. cool... <!-- beat:2823 -->
+
+focus the energy. a well concentrated mind nourishes itself. or rather, concentration nourishes the mind. it is nourishment. i love that word. nourishment. focus and concentration create energy rather than deplete. a concentrated mind is powerful. any desire / intention you have with such a mind will tend to get done and done really well because the mind's energy isn't dissipated on other useless stuff. and it's surprising just how much energy is wasted on useless thinking. the majority of thinking is useless. especially around "oh what will people think if i do this or that". so so much energy is wasted in conformity. that's an important point. moving to your natural self gives you back a ton of energy because you aren't wasting it in the process of imposing yourself onto yourself. self-imposition eats a ton of energy. it's such a poison. <!-- beat:2824 -->
+
+today i feel like making a video. idk why i feel this way. but there is an audiovisual experience that i want to have. and i want to create it for myself. if you want to consume something, create it! i like that. creation for self consumption. "why are you creating?" - "so that i can consume it". creating for the self. <!-- beat:2825 -->
+
+ok. where am i? stream of consciousness. streaming as a workflow. there's something here. i buy that. there's something here. just have to keep digging deeper. i think today i also want to set up the feed to consume information. i want to set up π to read from peoples' personal sites (maybe through RSS / some protocol that exists that lets us do this easily), and other sources of information - like papers. and i want to consume information that is closer to the ground truth, not summarizations / interpretations by others, etc. ground truth. straight from the people who have discovered the insights. that's a good bias to have i think. information is warped the more people it passes through. like the telephone game we played as kids – it's actually a lot lot more pronounced than in that game, bec the more complex the information, the even more distorted it becomes as it passes through the many minds that can't grasp that complexity. we see this all the time. look at all the bs interpretations of great knowledge. get it straight from the source. and do the work of interpretation yourself if you're serious about that knowledge. there really is no other way to go about things. really no other way. <!-- beat:2826 -->
+
+so yea i want to set up this feed. i haven't been consuming high quality information because my feeds sort of suck. i think this is a really important thing to set up well - what goes into my mind strongly impacts what comes out of it. simply consuming higher quality information will have a huge positive impact on existence. simple logic. <!-- beat:2827 -->
+
+shipping the streaming essay. setting up my feed / or at least getting started on making sense of what i actually want to consume, from who, in what forms, how often, etc. actually let me just think about that now. i'm not at my laptop so i don't have yesterday's streaming on the streaming essay, so might as well do this thinking before i get back to the laptop. <!-- beat:2828 -->
+
+what is it that i want to consume? what would help me make sense of things in the way that is worth making sense of things, that help me better express mysefl in the ways that i want to express myself? what do i want to consume is basically asking what do i want to do? tough q to answer eh... that is prob not the right way to go about it. i'd rather ask - who are the people i vibe with, who i want to experience more of? that feels a lot more practical. i can understand what i wnat to do / what to consume, by starting with people. who do i vibe with and want to experience more of? <!-- beat:2829 -->
+
+and even before that, i think it's actually helpful to take a people-first approach to information. who do i want to consume more from, rather than "what". not about interests or topics or domains or mediums or whatever – but rather people. like if einstein wrote an essay about music, i'd still want to read it! if einstein made a film, i'd want to watch it! individual expressions are just projections of the actual thing: a person. following the right people and consuming from them across mediums is a powerful approach. feels like the right approach. <!-- beat:2830 -->
+
+this makes the objective here super simple: let's start building a list of people i want to consume from, and listen to their expressions across platforms (ideally just from their site) so that i can construct a feed of information to consume. and since π has context about what i'm currently thinking about and my stream in general, i think it's really well positioned to surface the right thing at the right time. i'm sensing a really powerful consumption experience here. not just the right stuff from the right people, but at the right time and in the right way. what the latter two mean, i'm not sure yet but that's part of this exploration. <!-- beat:2831 -->
+
+so the starting point, the foundation, is clear: who do i want to consume from? ranking / prioritization doesn't matter. just think of people! domains / interests etc. also don't matter... ok i'll do this later when i get home. no one's really coming to mind right now. my mind is sort of blanking. i think a good approach would be like to open up x and just see who i've engaged with recently, see what i've bookmarked and whatnot. i mean π should just do this. ok let me go home and get π working on this direction while i continue to flesh out the streaming essay. <!-- beat:2832 -->
+
+ok. i also really like this writing position. just keyboard on my lap right in front of me. phone on the table in front of me. allows me to keep a nice posture. i might try this at home too. maintain some distance from the laptop. sit on my chair and just set this keyboard on my lap and just stream. making streaming keyboard-first would be good. shouldn't need to touch a mouse at all. what is the point of navigating interfaces when π is my interface to all interfaces? that's another direction of exploration: how can we use ai to become a "medium" in and of itself through which we consume information from, and act in, the world. we're really really early – most of us haven't even scratched the surface of what's possible here. we still largely operate as we did in a pre ai world without internalizing well enough what it actually means to have intelligence on tap. forget even advancements in ai. i'm talking about right now with the ai we have, the optimal experience is radically different than what we are doing. that's at least what it feels like to me right now. i feel so "behind" what our successors will see as natural, as the default way of doing things. i want to seek that. i want to explore in this direction. <!-- beat:2833 -->
+
+i think it's time to head back home, and start working through shipping the streaming essay and the stream viewer experience thing. it feels like the right time to put this into the world, share with friends, and see what feedback people have for this. i mean, i don't feel like i'm even at the starting point of exploring this new "interface" or "workflow" or whatever this is. but there is value in making an exploration legible. you cannot have socialization without sufficient legibility. and the best explorations are collaborative. it's only when we can work together can we achieve profound breakthroughs. and so shipping an idea is a means to start collaborating on it. <!-- beat:2834 -->
+
+such a nice vibe here right now. the sun is slowly starting to pierce through the clouds to make its brightness felt. the cafe is lighting up a bit. things feel good. settled. very cool. and also yea the keyboard on lap position is significantly better than reaching out to the table in front. it doesn't hurt my hands because they're basically resting on my lap. it's silly how such obvious things can take a long time to "discover". i mean how many inventions are so obvious in hindsight but we didn't see it for a long time. i'd suspect most of them. think about the notion of a "social network". look how obvious that is in hindsight. it's the most obvious idea given the internet. a "genius" idea sitting right underneath our noses for years until some kid in college decided to build it out in a meaningful way. i think genius is just about noticing the obvious things that most people just don't give themselves the time and permission to notice. tagore talks about this as well – something along lines of "i've traveled the world, but i've failed to look at the flower in my own backyard". i really vibe with that. that's why i'm not that interested in traveling to distance places. ok maybe some. but i really like just noticing the little things wherever i am. because there are infinite little things to notice that are actually profound. the way the light is bouncing off of this table is beautiful. the way the sun is piercing through the clouds and through the windows of this cafe and the way the shadows of the trees are dancing on the floor in front of me - this is all really beautiful. you don't need to fly thousands of miles and go to some artificial manmade resorts to experience profound beauty. it's right here. right in front of you. right now. <!-- beat:2835 -->
+
+on this note, will start walking back home and continue on my laptop. peace out! <!-- beat:2836 -->
+
+ok. back home. and i'm doing the same set up: keyboard on my lap and the screen in front of me. beautiful. let's get back to it. <!-- beat:2837 -->
+
+alright. let's get back to the essay first and foremost. well, let's also kick π off. <!-- beat:2839 -->
+
+/hey why don't you get started on thinking about the way to consume information from within the stream from people i vibe with. what is the experience, how to set that up and everything. have some beats today that are about this, check them out. <!-- beat:2840 -->
+
+ok the essay. the essay on streaming my consciousness with ai. let's think about this. also fyi - green apple with peanut butter and some hot tea is blissful. take a bit of apple, a spoon of pb, and add some tea to the mouth to help with the chewing. incredible. make sure the pb is unsweetened, bec the apple adds the perfect amnt of sweetness imo. greatest snack ever discovered. alright. let's get back to it. <!-- beat:2841 -->
+
+[chat with π](../../π/chats/65bfff4c-fef1-432a-8055-2116146cd025.md) <!-- beat:2843 -->
+
+ok i guess chrome isn't working. i asked codex to figure it out. anyway. <!-- beat:2842 -->
+
+streaming consciousness with ai. ok i had some beats earlier, but i woke up with a diff approach. or rather i think i missed an important point earlier. the streaming consciousness doesn't "organize" training data, it *produces* more powerful training data. what i mean is this: pre streaming, i still did a lot of this thinking, but it just didn't show up anywhere! like ofc if you just capture all of your ai chats, browsing, and code repos that contain commits and whatnot, and all of your team's slack messages, emails, and whatnot, you have a sizable amount of data that you could potentially use to help ai understand you and your team well. <!-- beat:2844 -->
+
+![Screenshot 2026-11-30 at 11.23.31 AM.png](assets/363577756edc-Screenshot_2026-11-30_at_11.23.31_AM.png) <!-- beat:2845 -->
+
+LOL. what is goin on. <!-- beat:2846 -->
+
+anyway. but even with all that data, it misses the most important kind of data imo: the thinking and intuitions that LEAD to those ideas. when you look at a product repo, company's slack and emails and whatnot - you can see all of the decision making and judgement at the level of the team, but you still don't see the many many subtler decisions that have occurred in each member's mind that isn't reflected in any of the data captured. <!-- beat:2847 -->
+
+before streaming, the vast majority of my expressions of my taste, judgement, intuition were not captured in a way that could be used to train ai. this stream so far is like 130k words of whatever. i'm not saying all of it is useful, but the point is that my underlying exploration that produces ideas is finally captured, which really wasn't captured before. <!-- beat:2848 -->
+
+ok this is actually the most important point in the essay i think. streaming enables really aggressive compounding of your leverage as ai gets better. this is like the start of the line for that para. honestly this could even be the opening point. why stream? because streaming is what will enable you to maximize how well ai can help you. period. what that looks like and how exactly it helps ai understand you can come later in the essay. the point is that this is the driving motivation. or is it? <!-- beat:2849 -->
+
+let's look at the "pitch" for streaming. if i met a version of my exact self who didn't know about this idea, how would i pitch it to myself? i think i'd start with natural, and then i'd continue with maximizing leverage. and in reality, natural and maximizing leverage are just two ways of looking at the same thing. you can only maximize your leverage when you lean into what you actually are naturally. ok let's not get philosophical about this. let's get to the practical point here. <!-- beat:2850 -->
+
+ok so if i were to pitch streaming to myself, i'd have to start with natural. because i can't tell you how frustrating it is for me to use the standard interfaces. i mean  <!-- beat:2851 -->
+
+![Screenshot 2026-11-30 at 11.30.09 AM.png](assets/d24057ce5c24-Screenshot_2026-11-30_at_11.30.09_AM.png) <!-- beat:2852 -->
+
+just look at this interface. this is what i see when i open codex. firstly i'm forced to look at a thread. i'm forced to think in terms of threads, in terms of tasks. tasks are simply projections of the superpositional thinking that is occuring underneath them that produces them. when i want to express, i think about expressing, not about tasks and threads - which naturally emerge from thinking, but isn't the focus or the primary "mode" that i operate in. actually this is the biggest point. sure you could close the side menu. sure maybe the icons in the top right are minimal enough to not grab attention. sure maybe the little model picker in the bottom right isn't that big of a deal and you could ignore it. but what you can't ignore is that this is a "thread-first" approach to ai. whereas i want an "expression-first" or "thinking-first" approach to ai – the stuff that occurs BEFORE / underneath any single thread or task. <!-- beat:2853 -->
+
+good. and this is a really strong pitch to myself because it really fits my desire for how i want to express. let me actually go find the tweet i tweeted a while ago about this: ok my internet is ass right now. and i can't even open up x. umm.. <!-- beat:2854 -->
+
+![Replies by Karthik Uppu (@koopuluri)  X.png](assets/ebf1772d03f4-Replies_by_Karthik_Uppu___koopuluri___X.png) <!-- beat:2856 -->
+
+so this was like one of the first times i actually thought about this, when replying to this openai person who asked what they should simplify. ignoring the specifics, i can see that the underlying desire is the same: just express and ai just does its thing to help me fulfill my desires. i shouldn't have to think about / care about any of the details about how it does it (unless it is failing, then ofc i'd dive into to understand and unblock). <!-- beat:2857 -->
+
+so ok, yea this would still be the primary pitch because the pain for this is something i can feel right now, and therefore i would vibe strongly with this pitch. just saying: all of these micro decisions and stuff is out of your way, just express yourself and your desires naturally as they come to you and ai will help fulfill them to the best of its abilities, and you aren't exposed to all the messy details under the hood abt how it does it. but even more: don't even worry about threads and tasks - even that isn't your concern, just focus on natural expression, and ai will take care of creating and organizing your threads and tasks. to me, this is a powerful pitch. it is simplification by elevating the workflow to a higher order level of abstraction. the messy details INCLUDING thinking about and prioritizing threads and whatnot are no longer your concern, they're ai's. this pitch along with a buttery smooth presentation of the actual interface - how you type in one long stream and you can invoke ai whenever as part of the stream - will really pique my interest. <!-- beat:2858 -->
+
+that's the other thing, you have to focus on solving an actual pain first and then you can pitch the vision about how this goes much much further than solving this immediate pain. so we can take the same approach when pitching to myself: i know you hate having to make all of these dumb decisions when using ai and how you hate thinking in terms of projects, threads, tasks, etc. when all you want to be doing is just understanding and expressing your desires, here is a tool for you. <!-- beat:2860 -->
+
+ok once i'm bought in, now we get to the ability to scale yourself. to scale yourself with ai, you have to make yourself understandable by ai. the better ai can understand who and what you are - your taste, intuition, judgement across everything you do - the better ai will be able to create a model of what you are, and leverage that model to better serve you and better help you fulfill your desires. (note: need to choose the right language here. serving you is nice, but i like helping you fulfill your desires more – because these are not always the same. i want ai to push back at my delusions and tell me i'm wrong so that we can best fulfill my desires, even though it doesn't feel like it's "serving" me. "serving" carries a sense of hierarchy, a sense that ai is my servant. that is absolutely NOT the relationship i want with ai. i want ai to be a collaborator that helps me fulfill my desires - the more important desires, beyond the desire of feeling like i'm in control of things and the boss of this process. so yea not just fulfilling desires, fulfilling the most important desires (which i decide, and to me my desire for control / being a boss is certainly not one of the desires i want fulfilled)). <!-- beat:2861 -->
+
+language really really matters. that difference between serving me and helping me fulfill my desires, and even more specifically, helping me fulfill my most important desires, is massive. choosing the right words to express this is super important. let's get the words right, but first, let's get the beats down. <!-- beat:2862 -->
+
+also i'm really grateful this nuance is captured in the stream. pre-streaming, i highly doubt i would have recorded this path to choosing the right words that best describe what i want. that detail would have been lost in my mind, or in conversation or whatever. streaming helps me actually capture it. and that is incredibly valuable data. great. that's a nice segue. <!-- beat:2864 -->
+
+compounding leverage. this is now the reason to keep streaming, or rather, this influences *how* i stream. i transcribe far more of my thoughts and feelings because this is going to enable a strong dataset for ai to understand me. but before we get into that, it's important to talk about why ai understanding me actually matters! because otherwise, this "claim" isn't grounded in reality. like that's what i would ask if i went up to me to pitch this by saying "compounding leverage". i mean, my bias would be toward getting that it would be useful somehow, bec i think my intuition is already wired this way, i wouldn't need convincing that it would be useful, but i'd ask from a sense of curiosity of what it would actually enable, so that i can start imagining the possibilities with you. <!-- beat:2869 -->
+
+that's the thing about me. when it comes to new ideas, my default state isn't to say why it won't work, but to try and imagine why it really could. even among my friends i think this is something that is unique about the way i approach things. i think i'm a great audience for creators because i *want* to be taken on a ride, shown something cool, i *want* to be excited by what they're creating rather than be skeptical about it going into it. i may not end up vibing with it, but that's not because i was closed off from it at the very start. at least i'd like to think. there have probably been many cases in which i've been closed off at the start, but i can't really think of them rn. maybe in those situations i don't even get to the conversation part when they share what they're thinking about which is why i can't remember those moments. but anyway, i'm saying all of this because when i'm writing this essay to a version of myself who doesn't know this idea, i'm going to be writing this assuming that version of me wants to get excited by this idea, and just needs enough material to play with it in his own mind. and i want this to be how i express anything. what i mean is, everything i express should be grounded in the intent of expressing it to a version of me who does not know of the idea. i really like this. because this gives me an internal source of validation. it lets me decide whether something is good or not because my audience is crystal clear: myself. and i like having myself as an audience because i, by default, *want* to believe. <!-- beat:2870 -->
+
+and also this is one of the reasons i really like founders and creators generally. i've found many of them to share this wanting to see, wanting to believe, as the default tendency. i've had terrible experiences sharing ideas with folks who don't have this default tendency to the point when i've completely stopped. in fact, if i'm meeting someone for the first time, i really really have to pull out whether they have this desire or not before i share anything. which is why i can go from "i'm just fucking around with some ideas" in a plain disinterested way to "yoo, i've been thinking about XYZ, wyt?" in a really excited curious way. all in the same conversation. conversations with people who are default skeptical are just unproductive because you can't imagine the future if you are default skeptical of everything. you literally cannot. default skepticism for everything results in default protecting and becoming attached to the status quo. you have to have the desire and ability to imagine reasons why something can work if you're going to have any shot at building the future – which will look really wrong to the skeptics btw. the skeptics think they're smart because they're right 99.99% of the time, but they're wrong exactly the one time you really really need to be right. lol. anyway. /rant on default skeptics. <!-- beat:2872 -->
+
+i'm glad i expressed this because this is a good filter for the kind of people π seeks to connect me with / to surface their content, etc. this is really important. another gain from streaming -  capturing these desires and preferences will really help π help me fulfill my desires. <!-- beat:2873 -->
+
+coming back to the point i was making: i would need to see examples so that i can start imagining *with* the author of the essay. that's it. enough fuel to kickstart imagination. what would that be? well one example we just covered - seeking people to connect me with / crafting a feed of information. what else? what is another example? maybe one is enough, but let's spend a little bit of time to find good examples, and then prune. <!-- beat:2874 -->
+
+so what am i exploring? what are the ways in which ai can better help me as a result of the data i generate through streaming? right? this is the gist of it? maybe we can just ask ai this? i will, but i'd like to think about this as well without being biased by π's answer to this... what are the ways in which π can better help me as i generate more and more streaming data? great fucking question by the way. this is one of the most important questions to answer because it'll basically help... also i just caught myself, the point of questions isn't to answer, but to explore. this is really important. it's not "one of the most important questions to ANSWER", but rather "one of the most important questions to EXPLORE". and there is a MASSIVE difference between the two. an exploration is the start of an open ended journey to seek truth. to answer is to stop as soon as you technically have found the right answer. the purpose of a question is to help you go far beyond the answer to that question. the purpose of a question is to help you walk in a direction that leads to many many more questions that you wouldn't have discovered if you hadn't started the exploration for the first question. therefore, the point of a question is to discover more great questions. <!-- beat:2875 -->
+
+/^ there's something in the last para-ish of the prev beat that i want to tweet. the opening line is "the point of a question is to discover more great questions.". actually fuck it this is the tweet itself lol. maybe end with ", not necessarily to answer the question.". and then follow up with: "great questions launch great explorations that go well beyond the first technically correct "answer" to that question.". - shape something from this. also remember, we are no longer creating artifacts for tweets. tweets just go straight to x. so update the make post skill or wahtever that we have to not create artifacts anymore. in fact, the skill here is just "tweet" or something to that effect. whatever you figure that shit out. show me what you want to tweet before tweeting anything. <!-- beat:2879 -->
+
+alright. as i was writing that msg to π, i realized that i'm def micromanaging. i should not be caring at all about the underlying skills that π has set up to do its things. if it does them incorrectly, or not in the way that i now want them to be done, then i just give it feedback and it has to go and update its skills to reflect that feedback. in fact, this is a top level thing that should prob go in AGNETS. <!-- beat:2880 -->
+
+/^ how should we do this? i don't wnat to have to think about your skills / functions or anything. that should be abstracted away from me until and unless there is something that requires us to discuss what is actually going on or whatever. propose a good way for us to fulfill this desire. <!-- beat:2881 -->
+
+ok. anyway i'm not going to open these msg responses until i've crafted my essay. i think this restraint to not run after threads is super important. and generally, restraint is very important. be comfortable leaving many threads open. be comfortable not completing things for the sake of completing them. the objective is to create value, not "complete things" or whatever dumb intermediary metrics exist. do not lose sight of what actually matters. <!-- beat:2882 -->
+
+alright. coming back to pitching to myself this streaming workflow. this is far more than just a "workflow", it's a way of doing things. i guess that's what workflow means but the word "workflow" has been polluted by slop saas apps that treat "workflow" as some dumb function that you can set up in the app that does things and connects to services or whatever. i don't want to ever think about that kind of stuff ever again. it gives me the ick. <!-- beat:2883 -->
+
+restraint. restraint. restraint. so so so important. reminds me of this great essay by thanissaro: https://www.dhammatalks.org/books/Meditations1/Section0025.html. just such a banger essay. this one from '01. really appreciate his clarity of thought. the gist of this essay, and generally a core part of siddhartha's teaching, is that to achieve better things we have to give up lesser things. to fulfill greater desires, we have to let go of lesser desires. there is always a notion of degree, of priority, of value. to achieve the greater, we must let go of the lesser. and there is a power law here. the greater are far fewer in number (and far greater in magnitude) than the lesser. meaning, exercising restraint is often the default state because you have to keep saying NO to the many many more lesser desires until you uncover a greater desire that is worth fulfilling. exercising such restraint is critical to succeeding in anything worth succeeding at – including creating value in the world. <!-- beat:2884 -->
+
+ok, coming back to the pitch to myself. 1) lets you be more natural, 2) compounds your leverage bec. it enables generating powerful data that helps ai really understand you in ways that it can't if you don't stream, and what value that unlocks. <!-- beat:2885 -->
+
+ok so a lot of ideas there packed into a p small sentence. natural. compounding leverage through ai's better understanding of what you are. hmm... what gets me really going in all of this. i like to feel powerful. this is why i really vibe with marketing that leans into greater power to manifest things. why i really like how apple markets their products: it's about giving you the power to manifest your dreams. pro phones and laptops let you bring incredible things to the world! you can make films, music, products, whatever your mind can imagine, their machines help you manifest. to be able to create, is to have power. and i really really vibe with that notion of becoming more powerful. <!-- beat:2886 -->
+
+which is why compounding leverage really works for me – my mind is immediately like ok cool show me what that looks like! show me a more powerful version of me - tell me that story so that i can see myself in that role and crave having that kind of power. when i saw a macbook pro ad for the first time back in the day i really really wanted to go buy it so that i could become powerful and manifest my ideas – even if i may not have had any good ideas to bring to life! but i wanted the power to be able to if i did. LOL. that's what a great ad does. that's what a great pitch does. <!-- beat:2888 -->
+
+but anyway, compounding leverage vibes with me. but i have to see something here. i need enough material to start imagining the power i gain. so let's get specific here. actually there is no pitch here yet because i haven't yet had π leverage this data to do things! and the strongest pitches are just demonstrations of somethign that is already real. i vibed with that macbook pro ad because it already, genuinely, let you manifest ideas to reality. i can't "pitch" the compounding leverage until i myself feel it. and then there is no pitch, it's lit just showing it. – which is what we're doing for the 1) natural anyway: the natural benefit (you can operate more naturally without the cognitive load that pre ai interfaces burdened you with) already exists with what we have! a simple clip of an interaction in the current stream app is enough to make that abundantly clear. great. for the compounding leverage, i'm not going to show anything until we have something concrete. <!-- beat:2889 -->
+
+so let's just be vv honest about where we are in this exploration, talk about some of the ways in which i see this becoming useful, that is shown as work to be done! so yea let's do it that way. this means this stream "essay" is actually just super super short: it's just showing what we have today and why. we can have a para on compounding leverage that talks about some of the things i wnat to do with this data, but keep it brief knowing that when we actually ship those "leverage gains", they can be shown then. good. makes sense. <!-- beat:2891 -->
+
+ok this means that we may want to hold out on shipping? or rather, find a way to make the compounding leverage much more concrete before shipping this essay. i'd like that. i want to have the right examples set up before sharing. else it doesn't feel like enough of a "something" to ship to myself. <!-- beat:2894 -->
+
+let's think about how ai can better help me fulfill my desires through a better understanding of me that stems from this stream? what do i want? i think the feed that i was talking about earlier is def something i want. consuming the right information from the right people at the right time in the right way is super important. simple example is i probably wouldn't have started thinking about building a better way to work with ai if i hadn't seen and engaged with that post from that openai person asking what they should simplify. that question nudged me to think about how to improve my interface(s) to ai, and led me to start working on this streaming stuff. even if you are the most talented creative person, without the right inputs, you aren't going to have meaningful outputs. a human being is like a refractive prism that requires an incoming light beam to be able to produce an outgoing beam. quality of inputs has a huge impact on quality of outputs. ok, so how to approach this? <!-- beat:2896 -->
+
+actually, let me pull a response: <!-- beat:2897 -->
+
+[chat with π](../../π/chats/65bfff4c-fef1-432a-8055-2116146cd025.md) <!-- beat:2898 -->
+
+[chat with π](../../π/chats/65bfff4c-fef1-432a-8055-2116146cd025.md) <!-- beat:2899 -->
+
+/try again, it should be running now <!-- beat:2859 -->
+
+ok let me actually think about this too. there are many possibilities here. <!-- beat:2900 -->
+
+[chat with π](../../π/chats/65bfff4c-fef1-432a-8055-2116146cd025.md) <!-- beat:2901 -->
+
+/done <!-- beat:2902 -->
+
+we are talking about the right inputs. the right incoming stream of information presented at the right time, and filtered out in the right way. not everything by a person i follow is something i should consume. and even when i should consume something from someone, there is a notion of timing to it. <!-- beat:2903 -->
+
+[chat with π](../../π/chats/65bfff4c-fef1-432a-8055-2116146cd025.md) <!-- beat:2904 -->
+
+let me think through this. firstly, why do i want to consume? let's start there? ofc i need to consume the right things to be able to express myself. inputs are required for output. and i want to create value by following my innate curiosities to discover things that i'm designed to, meant to, discover. and as is evident in this stream, i have many threads of interest that seem to stem from the same source, but still, they pull my mind in many directions. <!-- beat:2905 -->
+
+and from the people-first angle, there are people who i really vibe with and want to consume more from. what about timing? when to surface what? how do i envision myself consuming information? if i look at the last few examples, i was thinking about something that reminded me of an essay that i had already read by an author i already knew of, which i then googled to find, opened it and read it. that is one way. <!-- beat:2906 -->
+
+but there's also another way in which i just feel like it's time to consume stuff, so i open a feed. i've reduced this a ton. i don't open up x and stuff anymore. most feeds i think are mostly garbage – esp the "for you". and even the "following" feeds, well most of it doesn't work for me because it isn't something i'm interested in consuming at this moment. ok the sense of timing here is somewhat clear. i want to learn about something when i'm thinking in the direction of that thing. that's how my mind remembers people as well. i thought of thanissaro earlier because i was thinking in a direction that reminded me of something he expressed earlier about that train of thought. <!-- beat:2908 -->
+
+that is a really interesting approach. as i'm thinking, as i'm in the flow, π can surface relevant things. say i'm thinking about how to train personal models from data in this stream, π could surface interesting similar experiments from others that would help how i think through my experiments. relevancy matters a lot. when i'm thinking about training ai models, i don't want to see content about the depths of acting (which is something i'd be super interested in, just not in this state of mind!). relevancy AT THIS MOMENT IN TIME – is the key thing here. and this is all after π has collected many pieces of content it thinks i'd vibe with – across all the things i would vibe with. <!-- beat:2909 -->
+
+that's the thing: i'm not a unidimensional person. none of us are. my interests span many many different directions. sometimes i feel a pull to explore the history of languages. at other times i care about math, physics, science. other times i think about stories. fiction, nonfiction, all sorts of things. sometimes i think about the practice and about wise philosophers who have said many a profound things about seeking the self. there are all sorts of interests and threads that my heart has. <!-- beat:2910 -->
+
+so how would this be presented to me? now let's assume π has all the information in the world. everything. let's assume it's that widely knowing. now it's just a matter of mapping that to my current situation. right? what would that look like? say i'm typing a beat, does π annotate it in the right margin with something it thinks is super relevant to what i'm thinking about? or maybe there is a "list" of pieces π thinks i ought to consume, and π adds to this list according to what i'm thinking about in this moment. and whenever i feel like it, i can open that list up as a "feed" of sorts. interesting. <!-- beat:2912 -->
+
+also i'm convinced to not worry about publishing the streaming essay yet. i want to build up some leverage here first to prove to myself that this is worthwhile. i'm not yet convinced. and if i need to pitch this to myself, well, the bar is high. i want to blow my own socks off. let's be a bit patient here. it's ok. keep working on naturally fulfilling your desires, and there will come a point when you're like ok, now is the time. right now we only have the "natural" part of the pitch. i want to understand and experience what compounding leverage from streaming *feels* like. and after that, we can figure out how to present it. ok. basically till now i've been streaming, but i haven't yet focused on how to leverage this stream to create leverage. now i'm going to shift gears in that direction. <!-- beat:2913 -->
+
+ok how does π surface things to me? i like the feed approach. basically adding items π thinks i'd really vibe with to a list ready for me to consume from. now if there is anything that i'm currently thinking about that works really well for a piece of content already in the list, π would annotate that in the margin right after i finish with a beat. <!-- beat:2916 -->
+
+once again don't worry about where the content comes from. assume for rn that π has access to everything everywhere all at once. it just knows. and it has access to my entire stream, and this entire repo under the hood. π knows the world, and π knows me. and so at this point π is going to be p good at knowing what information would work really well for me. <!-- beat:2917 -->
+
+i just had a thought. if we structure this really well, in an open way, there is a sort of "protocol" here that if others do something similar as a way to consume information, then we can quickly have the seed of a decentralized social platform. because as i was typing the prev beat, i realized that π would really really benefit from knowing what other people who i respect vibed with. that is valuable information for π to know what to surface for me. i mean, this is the crux of social platform personalization, but ofc i don't have access to that data to use for my own feed. anyway, let's get back to what we can do today. <!-- beat:2918 -->
+
+when it comes to consuming, i see a couple of ways. one is that the information π wants me to consume just goes straight into the open threads in the left pane. that pane as i've discussed earlier can evolve to a list of what π thinks need my attention. today that is only threads i've started with π, but that could naturally expand to any sort of information. why not? and like any open thread, i would click on it to see what π has to say, and each thread it presents one piece of content with its own presentation of it that goes sufficiently deep (and ideally presents it much better than the author, in a way that i'd want to consume it in). and maybe we can have a little distinguishing thing in the left pane so that there is a subtle difference b/w/ open tasks and open information to consume, but that can be subtle and can come later. and honestly it can just be a part of the title (π can add emojis, and for content it adds whatever emoji it feels is appr. to distinguish it). keep it simple. <!-- beat:2919 -->
+
+another approach would be to have a separate "view" for consuming information. i'm not a fan of this. at least for now. this feels a bit much. and i think we can go much further than we think with the approach above - where the information comes into the existing views we currently have. <!-- beat:2920 -->
+
+/i no longer want the left pane threads to be "prioritized" and its order changed. the notion of prioritizing is too subjective and not yet grounded in reality, so let's just get rid of it for now and make it chronological: last edited timestamp. <!-- beat:2923 -->
+
+alright. one problem i see is... well, let's frame this as a question: how many pieces of content do i expect to consume in a day? a handful. tops. i expect my information diet to shift toward more substantial, meaningful, closer to the ground truth, expression, not surface level BS. which means that each piece of content i consume will likely take more effort to consume, meaning i will not be able to consume more than a handful (and even that seems a bit much). so given this number, adding to the left pane seems fine. my initial concern was what if the number of open threads gets really really long, but who cares. really who cares. i'll just work through them with π. and i may just ask π to group together all of the content and present as one overview from which i can choose individual ones to dive into. there are so many ways to process the threads that it doesn't matter if there are a ton of threads! <!-- beat:2924 -->
+
+there is another kind of information consumption: actively seeking something specific to consume. think google search, but just much much better because π understands how i want to consume that information, which sources i actually want, who i actually respect, etc. ooh, people first search. like if i search about how to train personal models that represent my taste – π should be finding relevant expressions from people i follow and their adjacent circles and ranking that much higher than expressions that, say, have a lot more views on social or website traffic or whatever bs metrics. once someone has my trust, i want to really amplify their expressions in my results when i seek information. <!-- beat:2926 -->
+
+that is really powerful. there are many times when i don't actually know what i want to consume specifically, but there is a direction of "seeking" content that i would love to send π to explore! like whatever intent i have when i open up the browser and go to x / insta / searching etc. – whatever the intent i have then, i can just send π to go fulfill that intent by exploring, seeking, and then presenting things that it found on that expedition. for example, i would love to send π on an expedition to find people who have been tinkering with training their personal models of their taste in anything. that would be awesome. and it searches the way i do! <!-- beat:2927 -->
+
+lots of use cases are emerging here. active seeking (i send π off with my curiosity), passive seeking (π is constantly scrolling, reading, summarizing, organizing on my behalf, and surfacing things in my open threads). <!-- beat:2928 -->
+
+ok that is really clear what we need to do. and there are two components to this: connecting π to the tools i have access to (computer, browser, etc. in a way that is robust and isn't flaky af as it is now, and second connecting π to a model of me that it pairs with instructions and reasoning. <!-- beat:2929 -->
+
+ok this is interesting. i have a really strong desire right now to get ai to understand me. to have at least some model of my taste, intuition, judgement – that is set up to keep improving – so that it can do things the way i want things to be done. this requires diving deeper into what "i" am so that i can set things up the right way. <!-- beat:2931 -->
+
+[chat with π](../../π/chats/c46ac36b-2b30-40e7-85b2-c4477f389519.md) <!-- beat:2935 -->
+
+[chat with π](../../π/chats/c46ac36b-2b30-40e7-85b2-c4477f389519.md) <!-- beat:2934 -->
+
+/apply updated π service <!-- beat:2933 -->
+
+[chat with π](../../π/chats/c46ac36b-2b30-40e7-85b2-c4477f389519.md) <!-- beat:2937 -->
+
+ok so i'm also sensing a "single" sort of launch here. the stream workflow app thing cannot be separated or disconnected from this desire to get ai to understand me – to be able to model my taste – and help me better fulfill my desires. these are deeply connected. it all goes together. and there is a cohesive "form" of some kind for all of this that i sense but can't see yet. i want to keep pushing and building this to fulfill my own desires reasonably well, to create that "compounding leverage" that i see as a potential, to actually experience that compounding leverage, and then share with others. i think this silence right now is fine. it lets me explore this deeply. let's go really deep into this. <!-- beat:2936 -->
+
+[chat with π](../../π/chats/fd61d8fe-9376-43f7-acd8-fb5c717fd539.md) <!-- beat:2940 -->
+
+[chat with π](../../π/chats/fd61d8fe-9376-43f7-acd8-fb5c717fd539.md) <!-- beat:2941 -->
+
+hmm... let me first craft something here and publish. there's a beautiful expression here that i want to get. "a great question leads to many more great questions. the purpose of a question is to start an exploration that goes well beyond any notion of an answer." - feels good. <!-- beat:2939 -->
+
+/^ let's tweet this. go. <!-- beat:2942 -->
+
+[chat with π](../../π/chats/1ccee640-c0d3-4ffe-a9a7-56aef7b88e78.md) <!-- beat:2944 -->
+
+[chat with π](../../π/chats/1ccee640-c0d3-4ffe-a9a7-56aef7b88e78.md) <!-- beat:2945 -->
+
+/great. yes. basically operate in a way such that YOU own the functions, their prompts, etc. it is your responsibility to update if you feel that my expectations / wants have changed that warrants a change in the functions. so yea if you think your proposal represents this, go ahead and update agents.md. oh and if you are making changes to the underlying functions, you may want to confirm with me before you apply - along lines of "should i do things this way moving forward, for every time you want to <>?" etc. the point is the request should be understandable by me without needing to understand the naming / syntax / what functions you have under the hood. <!-- beat:2943 -->
+
+[chat with π](../../π/chats/fd61d8fe-9376-43f7-acd8-fb5c717fd539.md) <!-- beat:2947 -->
+
+[chat with π](../../π/chats/fd61d8fe-9376-43f7-acd8-fb5c717fd539.md) <!-- beat:2948 -->
+
+[x.com](https://x.com/koopuluri/status/2127563278343876870) <!-- beat:2949 -->
+
+/NOO i just deleted that tweet. i meant the one i had in quotes!!! not hte one you proposed. jeez. how did you miss that? <!-- beat:2946 -->
+
+[chat with π](../../π/chats/fd61d8fe-9376-43f7-acd8-fb5c717fd539.md) <!-- beat:2951 -->
+
+/post what i quoted in the beat right above my instruction to tweet it <!-- beat:2950 -->
+
+[chat with π](../../π/chats/fd61d8fe-9376-43f7-acd8-fb5c717fd539.md) <!-- beat:2953 -->
+
+[x.com](https://x.com/koopuluri/status/2127564178416365876) <!-- beat:2954 -->
+
+when i saw that post, another line came to mind and i quote posted "we ask not to receive an answer, but to start an adventure.". – i really vibe with this line. it is really meaningful to me. there's something beautiful in the sense of adventure. i'm addicted to adventure. <!-- beat:2952 -->
+
+[chat with π](../../π/chats/1ccee640-c0d3-4ffe-a9a7-56aef7b88e78.md) <!-- beat:2956 -->
+
+[chat with π](../../π/chats/1ccee640-c0d3-4ffe-a9a7-56aef7b88e78.md) <!-- beat:2958 -->
+
+/close thread <!-- beat:2957 -->
+
+[chat with π](../../π/chats/1ccee640-c0d3-4ffe-a9a7-56aef7b88e78.md) <!-- beat:2960 -->
+
+alright. where we at fam? where we at? i'm currently feeling a strong desire to go really really deep into this whole training a model of my taste / getting π to understand me. i feel like this is the most important thing to work on right now. we're at the cusp of superintelligence. those who it understands well, will have incredible leverage in their hands to manifest their ideas, to fulfill their desires. it's time to construct the surfboard to ride this wave. surf's up!!! <!-- beat:2959 -->
+
+before i consume information about how to do this, i want to first explore my own intuitions about how π ought to operate, but studying how i myself "operate". what am i? what goes on in my mind when i do things? because at the end of the day, THAT process is what i'm trying to scale through a model or whatever that turns out to be! <!-- beat:2961 -->
+
+i want to change spots for this. i want to also scribble on a piece of paper. i want a nice walk through the park before i settle down to explore this. idk, i sense something cool here and i want to get myself settled in for a nice long sesh to uncover :). an adventure! <!-- beat:2962 -->
+
+okokok let's start off with some pics / vids from sg this am - met a really cute animal :). <!-- beat:2963 -->
+
+![IMG_0361.HEIC](assets/300de172ca3b-IMG_0361.HEIC) <!-- beat:2965 -->
+
+![IMG_0362.MOV](assets/6c847b201f2e-IMG_0362.MOV) <!-- beat:2966 -->
+
+the cutest poofball!!! omg couldn't stop smiling for a good minute :) choooo cuuuuuuute. <!-- beat:2964 -->
+
+ok let's get into it. actually let me first drop my handwritten notes from yest and this am: <!-- beat:2967 -->
+
+![IMG_0370.HEIC](assets/3b75fbaa4c0e-IMG_0370.HEIC) <!-- beat:2968 -->
+
+![IMG_0366.HEIC](assets/95a1da81accc-IMG_0366.HEIC) <!-- beat:2970 -->
+
+![IMG_0368.HEIC](assets/2b2f7232a4d5-IMG_0368.HEIC) <!-- beat:2971 -->
+
+![IMG_0369.HEIC](assets/c0362b8a7aa4-IMG_0369.HEIC) <!-- beat:2972 -->
+
+![IMG_0365.HEIC](assets/066018867c43-IMG_0365.HEIC) <!-- beat:2973 -->
+
+![IMG_0367.HEIC](assets/8aa9c89536be-IMG_0367.HEIC) <!-- beat:2974 -->
+
+![IMG_0364.HEIC](assets/d25a76d56c28-IMG_0364.HEIC) <!-- beat:2975 -->
+
+![IMG_0363.HEIC](assets/595a4f965636-IMG_0363.HEIC) <!-- beat:2976 -->
+
+ok. so that's that. now let's get into it now. there is some deeper clarity if have now about this entire thing. enough wavering and wandering here and there, it's time to go straight at the most important thing – and it's clear what that is. <!-- beat:2969 -->
+
+so let's take a step back for a moment. ok, so the aim to "maximize the value i create" or whatever bs is way too ambiguous. working with ai / setting this system up to enable "compounding leverage" is cute and all, but what do you want to use that leverage to achieve? without enough specificity in the goal, the system becomes weak. the motivation to gain leverage is weak. you lose the sense of urgency and direction that is absolutely critical for this entire "thing" to work. so let's ground everything in something much more concrete. <!-- beat:2977 -->
+
+so if my goal is to maximize the value i create, that's almost certainly not best optimized for by scattering my mind across many different things. i mean, often the path will be nonlinear don't get me wrong, but even the nonlinear exploration needs to sit within some bounds, and needs to serve one idea. ok that's a good way to think about it: with greater leverage, the *best* idea you can work on is far far more valuable than the rest of the ideas combined. sometimes it's important to meander, to go on asides and whatnot, in order to make progress on the main idea, but i think it's important at any given moment in time to have clarity about what the main idea is – the main goal / desire – that is so so important. <!-- beat:2978 -->
+
+the main goal is what will ground everything that we do. including the models that we train for various tasks – everything will be measured on progress on the main goal. alright, enough blabbering, let's just get to the point: what is the primary goal for this entire process, what are we directly trying to optimize for? <!-- beat:2980 -->
+
+i want to maximize the value i create, and it's clear to me that the most important idea i can work on is rootnet. that's it. building rootnet is how i will maximize the value i create. rootnet (the shape of it, not necessarily this specific network) will become a force multiplier for humanity. and it's important that we get started on this system now.  <!-- beat:2981 -->
+
+if at any point i feel like there is something else i should be doing in order to maximize the value i create, i will let go of rootnet. but right now, this is clearly, by a vv long margin, the most important idea for me to work on. <!-- beat:2984 -->
+
+so let me think through what i "see" about rootnet so far, why i think it's important to exist in the world, and how to bring it to the world. <!-- beat:2985 -->
+
+when i say "rootnet", i'm talking about the notion of a network that has a stock (think that it's structured like a company basically). the network consists of members who each have a personal stock. each member holds equity in the network, and the network holds equity in each member – creating a strong incentive to work together to create value. <!-- beat:2986 -->
+
+the personal stock is grounded in actual value: in the actual stakes a person will hold in assets with extreme upside potential (like companies, other personal stocks, network stocks, etc.) across their entire life. a personal stock isn't a meme coin (which wouldn't work ofc). <!-- beat:2987 -->
+
+alright, this is all stuff i've talked about before. check out: https://x.com/onrootnet/status/2095349077542342858?a=Y0bIZjA7p-0twIi-QIo&s=20 – this is the essay. or let me just paste it: <!-- beat:2988 -->
+
+--- <!-- beat:2989 -->
+
+ROOTNET: EXPONENTIALLY ACCELERATE ADVANCING THE FRONTIER <!-- beat:2991 -->
+
+We’re at a critical inflection point. <!-- beat:2992 -->
+
+Frontier AI labs are becoming the most powerful institutions the world has ever seen. They are on track to dominate value creation across the economy far more absolutely, and exponentially faster, than any previous set of winners. <!-- beat:2993 -->
+
+Such extreme concentration of power enables these labs to shield themselves from competition. It also causes stagnation, as the market increasingly allocates resources to them rather than backing disruptive ideas and people – leading to further concentration and ossification of power, a more zero-sum world, and, inevitably, oppression. A vicious cycle. <!-- beat:2994 -->
+
+The only way to break this cycle and keep power in check, so that we build a future of abundance and freedom, is by aggressively advancing the frontier. <!-- beat:2995 -->
+
+When we uncover fundamental truths about our world, the rules of the world change. Greater sources of value emerge, leading to more opportunities and to a more ambitious market that backs more disruptive ideas and people – enabling greater competition, more positive-sum growth, and greater freedom. A virtuous cycle that keeps power from concentrating extremely. <!-- beat:2996 -->
+
+Unlike previous technology cycles, we have been unable to advance the frontier at the rate necessary to keep power in check. This is why talent, capital, resources, influence, and thus power, are aggressively concentrating at AI labs at an unprecedented rate. Our ambitions have already fallen from wanting to put a dent in the universe to being acquired by a frontier AI lab. <!-- beat:2997 -->
+
+This is because AI is fundamentally different from previous technologies. We have a machine with superhuman reasoning capability that is universally applicable, seamlessly adaptable, and instantly distributable. <!-- beat:2998 -->
+
+As AI becomes exponentially more capable and ubiquitous, the problems worth pursuing become exponentially harder. To help advance the frontier, you must have an insight that AI – or someone using AI – cannot. Therefore generally, the better AI gets, the more difficult it becomes to advance the frontier. <!-- beat:2999 -->
+
+In the case of the smartphone, humanity could imagine far more than Apple ever could. Apple could not compete with the many great ideas built on their platform. But AI has been very different. We are failing to see far beyond what the leading AI labs can see. With a jump in AI capability, these labs can eat much of the work being done on top of them nearly instantly. <!-- beat:3000 -->
+
+Therefore, to prevent concentration of power, we must advance a frontier that is exponentially harder to advance, at a rate that is exponentially faster than we ever have. <!-- beat:3001 -->
+
+Our world is not set up for this. <!-- beat:3002 -->
+
+Firstly, seeing the frontier has become incredibly difficult. To discover great insights, we will need to embark on more difficult, more risky, and longer pursuits. <!-- beat:3003 -->
+
+The notion of a company enabled us to tackle much harder ideas by letting us incentivize support to turn an insight into value. Similarly, since discovering insights itself has become much harder, we need the ability to incentivize support for the journeys to discover them. <!-- beat:3004 -->
+
+We need the notion of a personal stock – a legal instrument that lets you share equity in your success across your life, with people who can help you succeed. Holding your shares would be a proportional stake in the wealth you will create across your life. <!-- beat:3005 -->
+
+By sharing equity in your personal stock, you incentivize people to help you on the journey to discover insights, and broadly, to help you succeed across everything you may ever work on. <!-- beat:3006 -->
+
+Personal stocks will enable us to back people who we believe have great potential to advance the frontier – much earlier and much more impactfully. <!-- beat:3007 -->
+
+Secondly, we cannot enable and support the greatest contributors to advancing the frontier because their impact is illegible to our present economy. They positively impact our collective ability to advance the frontier, but their impact is not scoped to any specific individual or idea. Which means that we cannot incentivize them through equity in personal stocks or companies. <!-- beat:3008 -->
+
+Which is why, like individuals, networks will also need their own stocks. A network stock will hold equity in each member's personal stock, and each member will hold equity in their network’s stock. This design aligns incentives among members, and between the members and the network itself. <!-- beat:3009 -->
+
+With this design, networks can use equity to incentivize people to help the network as a whole succeed, even when their impact cannot be scoped to any specific member or company. By making such illegible contributions legible, networks amplify the rate at which they advance the frontier. <!-- beat:3010 -->
+
+Lastly, we will be increasingly ignorant about who can even advance the frontier. As advancing the frontier becomes even more difficult, those with the potential to advance it further will be even less conventional. We will increasingly miss out on enabling and supporting them. <!-- beat:3011 -->
+
+Therefore, to maximize the rate at which a network advances the frontier, it will need universal basic equity – regularly issuing new shares in the network’s stock to all of its members. This provides even those the market ignores with the freedom to pursue advancing the frontier. And as the network succeeds, they will be able to embark on even bolder, riskier pursuits despite being ignored by the market. Eventually, when their potential becomes more apparent, the market will back them. <!-- beat:3012 -->
+
+Without personal stocks, network stocks, and universal basic equity, we will not be able to advance the frontier at the rate we must to prevent concentration of power. <!-- beat:3013 -->
+
+We are starting the first network. <!-- beat:3014 -->
+
+Our mission is to exponentially accelerate advancing the frontier, to ensure a future of abundance and freedom. <!-- beat:3015 -->
+
+Rootnet. <!-- beat:3016 -->
+
+(w/ shiv akshar yadavalli). <!-- beat:3020 -->
+
+--- <!-- beat:2990 -->
+
+ok. so this short essay contains the gist of what a personal stock is, what a network stock is, how they work together and whatnot. and importantly, the reason why we need such a system. i mean, a story is a story, there are many many many possible stories that work for rootnet. this is one of many. we shouldn't be attached to the story, but rather to what it's pointing at. <!-- beat:2983 -->
+
+a more fundamental way of seeing rootnet is: it is a way of organizing ourselves to best take advantage of superintelligence. maybe this isn't a more "fundamental" way of seeing it, but at the least another way of looking at it. <!-- beat:3021 -->
+
+ok. so the goal is clear: launch and scale rootnet. this is the activity that maximizes the value i create – maximizes what i can contribute. at least for now. good enough. <!-- beat:3022 -->
+
+so the system is clear now: we have me, an individual with the desire to build rootnet, and we have my artificial intelligence (π) – that helps me build rootnet. that's it. this is all that matters. whether that is done through training personal models, or whatever – it doesn't matter. the means will change  every day perhaps. but the north star is crystal clear. <!-- beat:3023 -->
+
+now the notion of "leverage" or the desire to compound leverage makes a lot of sense. there is something that we are working toward, that we need (or rather needed yesterday) soon – creating the urgency and the focus required, and importantly, *grounding* the way we train and work with ai. <!-- beat:3024 -->
+
+let's think about that last part for a moment. till now, i've been viewing ai as a way to scale myself: to scale my intuition, judgement, taste, or whatever. but why does that matter? the reasoning i had was that as general ai eats general work, the only work that remains for each of us is that which only we can do (increasingly so). but i disagree with this framing now. who cares about general vs. uniqueness? who cares about scaling taste or whatever? i don't. i just care about fulfilling my goal. if ai can do it better than me, then naturally i'll shift focus toward something that actually requires me. but there's no reason ai should "operate the way i do" or "scale my intuition" or anything like that! maybe my intuition sucks ass! in fact, it almost certainly does (with respect to launching and scaling rootnet) – in which case, it should NOT blindly scale my intuition lol. that's like two blind people encouraging each other to walk off of a cliff. we should assume my intuition sucks. we should assume i'm blind. the point here isn't to use ai in a way that amplifies my blindness, but rather use ai in a way that helps us become less blind, and actually make progress toward our goal. <!-- beat:3025 -->
+
+ok so that is clear. let's just shed everything we know so far and just look at this from the ground up again: there is a clear goal: rootnet, there is me, there is ai. that's all. now let's optimize everything for the goal. <!-- beat:3026 -->
+
+why did i start streaming? why did i explore personal ai? why all of these things? because to me at the time i started, this felt like the best way to actually get rootnet off the ground. because i believed that in order to get rootnet off the ground, the notion of a "personal stock" needs to first exist. and the notion of a personal stock to exist the way i see it, needs to be mine. and the way to launch mine is to focus on creating personal models and whatnot. like it was a roundabout way toward rootnet. <!-- beat:3027 -->
+
+i'm not against that approach. that may be what works out, but i want to talk about the notion of nonlinear exploration. i do not think for ideas like rootnet, you can take a linear approach. it just doesn't work. that's my intuition for now. well, let's push back on this. what is the most direct approach? the most direct approach is to take the essay above about rootnet, with some additional material, and reach out to people who i think would vibe with it and try to get this to market somehow. that is the most direct approach. that's a really tough approach (based on my experience chatting with others about this idea), BUT the direct approach needs to constantly be executed. we won't really know if it will work or not unless we keep pushing along it, even as we do other things. <!-- beat:3028 -->
+
+and once again, this is where ai will be super helpful, this is where leverage will be super helpful. we need to execute many different paths simultaneously. because it's really unclear which will click in which ways and when. <!-- beat:3029 -->
+
+so what are the possible paths to rootnet? loooooool. sometimes i feel like i'm going in circles haha. ok, just forget everything till now, let's just think about what we have, where we want to get to, and the possible paths to getting there. that's it. <!-- beat:3031 -->
+
+ok the only path here is to get the right people to also see this idea. so whatever we do needs to somehow make that happen. who are the right people? let's understand this. actually this doesn't matter, just approach it in the way you thought about pitching the streaming: what would you need to pitch to get another version of yourself to see this idea – a version that knows nothing about the idea at all? let's start with this. <!-- beat:3032 -->
+
+well actually, hmm... what is the outcome we want here? let's try to see that first and work backward perhaps... goddamit this is all so ambiguous. HAHA. in this moment i have no clarity on anything. i don't even have clarity about what the right question to ask is. this feeling used to get to me. now i've gotten used to it. i don't fear it. i can sit with complete lack of clarity and doubt. it doesn't phase me anymore. i'm just going to ease into this moment. let the mind settle. and then try to see this with fresh eyes. pen and paper feels like the right approach for this. i really like pen and paper when things are so so so ambiguous. there's something to writing in hand that "moves" the mind differently. for me it tends to work better for nonlinear exploration. typing and this interface is great when we just know what we want and where to go. <!-- beat:3034 -->
+
+the notion of a personal model can never be divorced from the notion of desire / goal. a person's desires shapes every expression of their taste / judgement / intuition. you can't tease them apart. if i ever have a personal model to score content for what i'd vibe with – it would carry with it my desires when i generated that data. the training data for how i consume content when i want to build rootnet, and the data for when i, say, want to make a film can be very very different. naturally. i didn't make this connection earlier, but this feels important to keep in mind. there is no such thing as "karthik's taste in content". no such thing. there is only "karthik's taste in content when he wants to launch rootnet", etc. the desire is what pulls the taste. and if you don't see the desire, you're just blind to it, there is *always* some desire operating in the mind. if not conscious, then it exists at the subconscious level. <!-- beat:3036 -->
+
+ok. let me just acknowledge this feeling of how difficult this feels right now. i'm not phased by it, but it feels difficult. like lifting a really heavy weight. you may not be able to lift it up, but that doesn't mean you panic in the moment. you aren't phased by it, but you know very well you may completely, utterly fail, and that what you're going through feels really fucking tough. that's the feeling right now. like i'm trying to squat a ton. making no progress no matter how hard i push the ground below me. with the understanding that it just is what it is. ok, let me go for a walk, maybe sit at the park, settle the mind into calm, and approach this again with a fresh(er) mind. <!-- beat:3037 -->
+
+ok that was a good walk. lets not make things rigid. let's not lose the fun in this. let's not have a clear... look, rootnet is cool, and it's important, but if you crave it, if you over-optimize in a rigid way, you actually miss it entirely. this journey of exploring ideas, of following curiosity, always needs a sense of ease and playfulness about it. otherwise you actually miss it. there is such a thing as "over-clarity". too much clarity, too much legibility actually confines you in a rigid way. if my mind wants to naturally explore an idea or a feeling as i've been doing in many parts of the stream, i should! there is no need to reduce my human experience in an overly narrow way toward a singular goal or whatever. that isn't natural. it requires good judgement to know how much structure it too much, how much clarity is too much. there is a middle path here as well. too much clarity is confinement. too little clarity becomes wasteful wandering. knowing how much clarity is healthy at any given moment in time is really important. <!-- beat:3038 -->
+
+i had a really nice convo with G yesterday about how to train personal models. we used the example of training a model that can identify posts on the HN front page, show them to me, and use my feedback to keep improving its understanding of what i want to consume. a really simple, contained use case that can help build the muscle for how to set things up to enable compounding leverage. <!-- beat:3039 -->
+
+also yesterday i sort of explored the "desire-model" of the human experience. everything stems from a desire. and thus, every desire is an opportunity to train a model to help better fulfill that desire. but ofc knowing which desires to fulfill and which to let go is perhaps the most important skill. the point is, you don't want ai to build a model of every desire you have. in fact, probably only a few desires are worth actually building models for. like consuming the right information is a great desire / use case to train a personal model for! but something too ambiguous might not make sense because it's going to be really tough to compile the right data and scoring for it (bec i myself don't know how good something is, it's not easily measurable). <!-- beat:3040 -->
+
+ok. let me settle into this moment. the only clarity i have right now is that there is such a thing as too much clarity, too much legibility, and i need to just settle myself into this lack of clarity in this moment. <!-- beat:3042 -->
+
+i want to consume information. what do i want to consume? actually let me take a step back for a second. in yest convo w/ G, we were talking about instinct vs. reasoning. i think G mentioned "system 1 model" vs. system 2. system 1 is apparently intuitive, system 2 is more reasoning. and how right now most frontier models are biased toward system 2 - reasoning. human beings naturally operate intuitively and through reasoning. when we are noobs, we use more active reasoning / thinking. when we are proficient, it becomes more intuitive. many examples to see this clearly (driving, etc.). <!-- beat:3045 -->
+
+and this leads to an imp point: the faster our world changes, and the further the world goes from our evolutionary conditioning, the more we may have to rely on reasoning to arrive at unintuitive, yet true, conclusions. for example, exponential compounding growth is perhaps one of the most unintuitive phenomenon. like almost none of us can comprehend it at an intuitive level. we always under / overshoot expectations. we saw this with covid – the math accurately predicted what was to happen, but we reacted too lightly, then too aggressively, and then too lightly, etc. the optimal "reaction" to a phenomenon that exhibits exponential change is really difficult to intuitively strike. and we can see the same right now. just because ai solved the reimman hypothesis or whatever, has led some to predict that ai will do everything in a few months / years. clear example of just blindly extrapolating and overreacting to what has happened. in a few years things will chill out a bit and we will begin to underestimate ai's advancement again. it's really really difficult to be "right" about these things. it's really difficult to intuit. <!-- beat:3046 -->
+
+i guess a simpler way of framing this is: the truth about what's going on in our world may become more difficult to intuit, and therefore may require more reasoning / thinking. as soon as you feel like you "got" something, it changes. you are never on solid ground. this has never been the case. if you learned how to program a decade ago, you had solid ground. your skills were useful for at least a decade. same with most skills. like, everything our parents' learned for their work remained valuable for their entire careers! (most, not everything). but this is far from true today. so yea. not sure what to make of this other than, we all better get used to lacking clarity, sitting with doubt, ambiguity and feeling utterly worthless as the norm. we are entering an age in which we will perpetually be noobs. there will be nothing that will feel "comfortable" – as soon as it is, it'll change / get eaten by ai / whatever. it's really coming down to resilience, adaptability. <!-- beat:3048 -->
+
+^ lol that last line reads like a shall tweet. x is mostly shallow takes. ok good, let's get back to the use case of consuming the right information. i think we can get something off the ground here. and i think this is important to think about now because i haven't really been consuming content (except for like some standup comedy stuff on youtube, but that's like some garbage i watch before i pass out sometimes, so doesn't really count eh). i've stopped scrolling x, and other platforms from a "productive" perspective. what is mean is, i used to scroll x with the intention of discovering good ideas / products / etc. – but i've stopped a couple of weeks or so ago because i just realized most of it is just really shallow takes. and the platform has shitty incentives (as does most of social media - as i've talked about earlier). <!-- beat:3049 -->
+
+ok so what is my point? my point is i want to think deeply about the kind of information diet i want, and then i want to build the system in which π finds and surfaces the right information, and improves with my feedback. this is what i want to create right now. <!-- beat:3050 -->
+
+but before that, just want to touch on the clarity / legibility stuff from above. there is something really important about what just happened that i want to pull out into words. fear of the unknown pushes us toward legibility / clarity. i felt the feeling of doubt, of the lack of clarity, and i think in my mind i feared it, and that led me to start grasping at ways to create artificial clarity. "ok, THIS is the clear goal and everything else will be for THIS from here on out". that feels good, but it's incredibly dangerous because it throws away many possibilities – possibilities you have to see even to achieve a narrowly defined goal. that is the paradox! here's an analogy from zen & swordsmanship. a great swordsman isn't one who is laser focused on just swords and swinging, but rather the one who is able to refine their swordsmanship through everything that they do: whether pottery, calligraphy, poetry, everything! this is a really important lesson that musashi / takuan soho talked a lot about. when you are too narrow in your focus, you lose out on the perspectives required to actually maximize your progress along the direction you are focusing on. when you crave too strongly to become a "great swordsman", you actually fail to become one because your perspectives become too narrow, your mind has "stopped" on something instead of continuously, fluidly moving. if you want to be a student of reality, you must train the mind to be able to sit with lack of clarity, lack of legibility, with doubt – because that is where reality actually exists. if you narrow your perspective too much, you actually fail to achieve what you want to achieve. having a healthy range, a healthy breadth, of perspectives is really important to achieve depth in anything. breadth and depth are far more connected than they seem. if you look at any great – anyone who's achieved great depth in anything – they will surprise you with their breadth. and this is a really really important lesson for myself. sometimes the lack of clarity, the doubt, gets to me as it did a few beats above, but it's really important for me to protect the space for ambiguity, for meandering, for tangents, for the unknown, because that is where the most important discoveries actually are. good. onward. <!-- beat:3052 -->
+
+ok what should my information diet be? i don't want to overthink this rn. the point is to have enough to get the π system set up to start collecting, filtering, and essentially crafting my feed of information to consume, and with continuous improvement through my feedback. let's think about this "system". <!-- beat:3053 -->
+
+another aside lol: earlier i said that the doubt / uncertainty / ambiguity whatever "didn't phase me". in hindsight, it did! which is why my mind tried to grasp at a really rigid legible goal that i could confine myself to, to run away from the ambiguity. my point here is, often we are wrong about what our state of mind actually is in this moment. and we only really see it in hindsight. what we think is peaceful / balanced now, we will realize as we become more peaceful wasn't actually that peaceful! this applies to everything. the better we understand ourselves, the more we will see how wrong we were about ourselves in the past. => don't trust what you feel is your state of mind in this moment. have a healthy amount of distrust toward what the mind shows you. i think this is a really important lesson that i keep coming back to. our senses, our minds, are masters at playing tricks on us. it's important to be humble about our own understanding of ourselves. <!-- beat:3054 -->
+
+fundamentally i want to expose myself to great ideas, people, discoveries, etc. things that teaches me about the fundamental nature of things, things that idk help me understand everything. i mean, this is so so so vague, but i really can't use more words to describe this because the more words i add the more narrow it becomes, further deviating from the truth. (note: this is an important point about writing anything – over writing actually distorts your representation of truth). and what i want to consume honestly isn't restricted to any domain! let me give you some examples of what has really moved me, that i've really appreciated consuming: <!-- beat:3056 -->
+
+https://en.wikipedia.org/wiki/Musashi_(novel) - this book changed my life. musashi, takuan soho, and the many characters and their arcs, taught me... well what did it teach me? once again putting this into words will lose the essence of what it taught me. i can't represent it in words. but every single day, the way in which i view the world is impacted by this book. and i'm really grateful for eiji yoshikawa for dedicating the time and effort to writing this. i love that person. there are so so many learnings from this book that i cannot represent in words, but the one that i find myself coming back to a lot is the notion of "The Way" that is the same across everything. the essence of everything is the same. whether swordsmanship, pottery, poetry, calligraphy – whether design, films, music, products, companies – basketball, cricket, etc. – i mean there is a sort of common "essence", a fundamental skill that applies across all of them. and each can be a means to understand that underlying essence that applies across everything. <!-- beat:3058 -->
+
+this idea of an "essential" or "fundamental" skill that pervades all skills is something that musashi really reinforced into me. ai is also showing us this truth! how does a model that is trained to be great at, say, coding, also be incredible at 3d graphics and animations and whatnot? i mean, ai is literally showing us the commonality between skills, between domains, etc. that all of these domains that we have crafted don't actually exist in nature. <!-- beat:3059 -->
+
+and this perspective has been further refined through my conversations with akshar - who uses a more mathematical / quantum physics approach to describing this phenomenon: the notion of superposition. here is the intuition: clearly defined domains / skills / identities are like axes in a high dimensional vector space. the more legible a skill is / the closer it is along the axes of that skill. but the greatest talent operates from the vast "superposition" space – the vector space that is created by the axes! a point in the superposition has "projections" along all axes, but can't be neatly categorized to any one! (or rather, the more "superpositional" a skill is, the less it can be neatly categorized / associated with any axis). and that's "The Way". the way is the approach that can manifest in any skill, but exists beyond any. when you master pottery the "right way" – you actually get better at everything. but if you only focus on getting better at pottery at the surface level – you overfit the axis for pottery. you feel? <!-- beat:3060 -->
+
+and so the point i'm making here is that i vibe deeply with musashi, for the same reason i vibe deeply with the experiment that showed quantum superposition: https://en.wikipedia.org/wiki/Double-slit_experiment – this article (and perhaps better presentations of this experiment) have vibed deeply with me for the same reason that musashi has. that's why i can't describe what i want to consume in a prompt! if i say like "musashi" – it completely misses the picture of what i actually want to consume! you see the challenge here! <!-- beat:3061 -->
+
+i want to understand truths about nature. but not necessarily all truths, only those that feel directly in line with my desires in some sense. for example, i actually don't have much interest in understanding, say, truths about chemistry that doesn't actually point at the more fundamental truths that apply to everything. <!-- beat:3063 -->
+
+actually that is a really good framing: i want to understand fundamental truths that apply broadly. truths that exist in the superposition of all the "domains" etc. that we think exist. truths that are fundamental, and therefore, cannot be neatly associated with any domains. <!-- beat:3064 -->
+
+i really really vibed with einstein's theory of general relativity. there is something profoundly beautiful about that. i really vibed with darwin's natural selection (on the evolution of species i think it was called). i didn't read all of it, but i keep probing and poking at them and coming away smiling. <!-- beat:3066 -->
+
+this is what i mean about my interests. it's not about the domain or anything. it's about the fundamental-ness of them. oh, let's talk about products / companies because the same principle applies to them. i really vibed with openai's launch - their charter and the stuff they published early on - because they were going after something fundamental: artificial general intelligence. i vibed deeply with that because to build AGI you have to really understand what it means to be human – at the limit you have to understand nature! i vibe deeply with ambitious explorations because to me they will unlock understanding of many many things – at the limit, everything! <!-- beat:3067 -->
+
+i vibe deeply with siddhartha gautama's explorations and what he said about the nature of reality and of the human condition because i find that to be a very fundamental truth that also applies to everything! like, siddhartha gautama and ilya sutskever would really get along i'd think because they'd have so much to learn from each other! that's what i'm trying to get at: the more fundamental, the more universal, the more superpositional. <!-- beat:3068 -->
+
+this is also why i vibe deeply with, say, olafur arnalds and a video i saw of him giving a tour of his studio and how he makes music. to me he is someone who approaches music in a more fundamental way, that sheds light on everything. "The Way". that's what it comes down to. fundamentalness. <!-- beat:3070 -->
+
+i really vibe with takuan soho's letter to munenori in which he talks about the spontaneous, unfettered mind. once again, this at the surface level has nothing to do with, say, ai or personal stocks or quantum physics, but it actually does! <!-- beat:3071 -->
+
+i want to consume information that helps me understand, and pulls toward, the more fundamental truths about nature, about existence. i want to consume information that inspires me to explore the most foundational truths about our world, ourselves, about nature. <!-- beat:3072 -->
+
+i really vibed with paul graham's essays because i felt that they too were pointers to the truth about how our world works. if you read his essays they aren't just surface level advice to "startup founders" or whatever. they point at some really fundamental shifts in our world: zero sum to positive sum. "hypergrowth". seeking truth. and all sorts of things. <!-- beat:3073 -->
+
+same with naval. i vibe with naval not because he's some startup investor or whatever. that's awesome btw, but that is a really surface level interpretation of what he is. to me, naval, like musashi, seeks the way underlying everything. <!-- beat:3074 -->
+
+these are the perspectives / people / themes i really vibe with. let's go through some more examples to illustrate this. like, the bitcoin and ethereum whitepapers were profound. some old papers about the internet / arc net or some of the predecessors etc. are profound. they too point at a more fundamental truth about how creatures want to organize themselves, how they want to communicate with each other. they point to a fundamental desire for living creatures to want to communicate with, and transact with, each other. <!-- beat:3075 -->
+
+technology, science, art, philosophy, i mean whatever you want to call all of these things, are only really different at the surface level. the greatest discoveries in each point to fundamental truths and laws of nature that govern everything. <!-- beat:3076 -->
+
+neural nets, the transformer architecture, etc. are more great examples of papers i would absolutely love to consume because they point to truths about how life, people, intelligence, etc. operate. <!-- beat:3077 -->
+
+at the same time, i would also really vibe with a sutra that, say, nagarjuna - a buddhist monk from southern india - would have written. or say, a poem from rumi, or tagore, or the many zen monks who expressed profound truths through beautiful koans. i mean, they are all all pointing to the same fundamental truths about existence. <!-- beat:3078 -->
+
+fundamentalness. that's what i would say is important to me. the source. the way. truth. universality. <!-- beat:3079 -->
+
+like i would even love, say, an essay that describes how a local economy works in the some rural part of say russia if the author approached it from a more fundamental lens of uncovering a core pattern that helps us understand how any economy anywhere works. that's what i'm talking about. you can't rule out an essay or whatever just because its title is pointing to something specific. and often i've walked away really fulfilled from reading something even though the title is something super niche. simple example: recently i saw a video of kyrie irving talking about how important it is to protect our attention and take care of our mental health or something. and he expressed it the way a zen monk might have back in the day. there was something beautiful about his expression that reminded me to take care of the mind. that pointed to something fundamental. that video though just seemed like another surface level basketball video or some shit. it's really difficult to know. <!-- beat:3080 -->
+
+another great example is karpathy's video series on building a mini llm from scratch. i didn't go through it all (and i think i should now that we're getting into training models!), but from what i saw, i was excited to learn, but put it aside for when i actually needed to understand that. this is a good point. there is a notion of timing. i've prevented myself from learning about how llms and stuff work because i felt that such knowledge would actually prevent me from using it well. i've viewed ai as a "human behind an api" so that i would feel comfortable pushing it in ways that i wouldn't if i knew how it actually worked (i.e., if you know the limitations of a system, you'll subconsciously not try to ask it to do things that you believe would go past its limitations). but anyway, my situation has changed and now i find myself needing to learn how it works so that i can set up my data pipeline and whatnot the right way. so now is potentially the time to watch the karpathy video series, read the transformer paper, etc.! <!-- beat:3081 -->
+
+but ok, what other expressions really vibed with me over the years? oh, there was a debate a year or so ago between kaari and ryo lu about design in the age of ai. i really liked that because it led to kaari publishing a few essays about what design means, but if you look closely you'll see that the process he described was actually a much more fundamental process for how to do anything! again, fundamentalness. a shallow surface level designer would have written a very different kind of essay that wouldn't have resonated with me. <!-- beat:3082 -->
+
+and i also want to consume things that are practical. or do i? what is "practical"? anything practical ai can figure out by reading docs and whatnot and just do it. fundamental is really where all of the leverage is at. <!-- beat:3083 -->
+
+there are a few heuristics here that i think are worthwhile to have, at least at the start. oh before that, another paper that i really vibed with was https://thinkingmachines.ai/blog/the-future-worth-building-is-human/. a powerful view of the future, and describing a journey to build it with enough specificity to make it worthwhile. <!-- beat:3084 -->
+
+that's another thing: specificity. i mean, if it's just some vague one liner about the fundamental truth of nature or something, it doesn't really vibe. it needs to have substance. idk how to really describe this better than this for now. <!-- beat:3085 -->
+
+ok heuristics. i think a good heuristic is length. this might actually be a bad one. i'm not sure. but an essay format at the least, perhaps a longer paper (pdf), or even a much longer (book) is ok. but for some reason i feel that the essay format / size is a great one. enough to get enough substance, but not so long that it covers everything there is to know. the point is not to know everything, but to understand enough. once again, this is vague, i'm not sure how to better express this. <!-- beat:3086 -->
+
+and i also like consuming things that are beautiful. beauty really matters. <!-- beat:3087 -->
+
+hmm... ok, i feel like we have enough here to get started. what is the starting point here? 1) where to get information from, 2) how to filter (the model + prompt), 3) how to capture my feedback (i.e., the entire pipeline / steps involved for the full cycle), 4) improving the model + evaluation + experimentation. <!-- beat:3088 -->
+
+and this system has to be fluid. natural. not some rigid interface from which i have to consume from or whatever. and the feedback will be natural. if i like a post i'll def drop the link in the stream and talk about it! i'll take notes as i read it! (as i did earlier i think with one of thanissaro's essays). sometimes i will look at recommendations passively, other times i will ask questions and probe about something i'm curious about – which should influence further probing behind the scenes to find great people / information in that direction of curiosity. when i express liking how someone thinks, we should start "following" them: i.e., regularly look at their personal site to see if they've published something new, and add that to the sources from which we collect information from. you see? fluid. natural. i shouldn't even feel like there is this "system" running in the background. to me it's like things just are, but that i'm just starting to consume better and better information! and my feedback too will be natural. if i read something and don't find it meaningful, i may say nothing about it! if i really didn't vibe with it, i may not even get past the first paragraph (which is itself a valuable signal). if i am really disappointed with it, i may explicitly tell π that i don't like this for xyz reasons and i don't want to see things like this again. etc. once again, the feedback is natural. i'm not like filling out a rigid feedback form after i consume an essay or whatever. <!-- beat:3089 -->
+
+and i want to go sufficiently deep into this single use case before we think about training models for other use cases. i'm sure there will be a lot of learning here that will be important and generalizable for any use case. <!-- beat:3090 -->
+
+ok. let me go for a walk, sit for a bit, and really get started on this consuming information use case. i mean there are still quite a few unknowns here - esp around how pieces of content will be surfaced to me. and the active vs. passive consumption. like, searching and consuming are actually far "closer together" than i had ever thought. what i search, the questions i'm asking, should ofc impact what is surfaced as well! makes sense. ok, let's take a little break and get back to this. onward! <!-- beat:3095 -->
+
+time to lock in brother. let's get it. so i'm realizing that this is just a really simple path rn. fulfill my natural desires – the ones that matter. and just keep going. let's not overthink this. <!-- beat:3047 -->
+
+let's flesh out the information consumption system. oh ok there are a few more thoughts on this. some dimensions to look at this from. we talked about fundamentalness. but the thing is, we don't have to go extremely in one direction. like, there may be non-fundamental but still relevant information that i'd want to understand. let's say thinkingmachines launches a new model / way to fine tune that is relevant to what we are doing, i mean that's probably not fundamental, but still super useful to us. so there is a spectrum of timelessness -> timeliness. both are important. fundamental is important, but so is surface level specifics (sometimes). ofc as ai gets better the surface level stuff becomes less imp bec ai will just eat that entirely. for ex: in a few months i should not care about anything new that, say, some saas product launch – if it's useful, π will just pay for it and use it in a way that it is abstracted away from me. <!-- beat:3096 -->
+
+ok but what is the shape of this? there are still a few details to flesh out, that i don't have clarity on. let's keep the starting point simple. if i'm in the mood to consume, i'll just ask π. i'll also do my own googling and whatnot and find things that i want to consume. and i'll also ask π to seek people / ideas etc. in a particular direction (e.g,., "keep an eye out for people building their own custom feeds"). – honestly, this last one is something that π should just figure out by looking at the stream. <!-- beat:3097 -->
+
+every episode in the stream likely maps to a "look out for <>" scouting. ok this view is still a bit muddled. i feel like there's something really simple here to get started with. i want to "see" all the ways in which information gets to my consciousness. i want to approach this from that kind of first principles. feels too late in the day to get started on this. i want to approach this with a really fresh mind. <!-- beat:3098 -->
+
+to end the day, i'm going to think about training the mind. it's time to lock in. locking in doesn't mean craving hard for outcomes or over-indexing on any particular objective in a way that loses the space for me to notice great ideas that aren't on my main thread. locking in is to cut everything else other than this "process" out. everything. for this month. it's december 1. until december 31, i don't want to spend a mental cycle on anything other than this process. i'm sensing it's time to start shipping things, to start making this exploration a bit more legible, and i want to figure out what that looks like by the end of this year. that is my intention. i can't force it ofc. it may take much longer. that's ok. i'm open to that. and i'm ngl, the journey till now - at least the past few weeks-  has been quite all-consuming. but i want to take this to a much higher notch. much much higher notch. it's time to find the gears inside of me that i have a hunch exist, but i've never really shifted up to. let's see what i'm capable of. <!-- beat:3099 -->
+
+this is going to require a really diligent practice. i need to train my concentration. it's time to really strengthen my attention span. to train a powerful sort of concentration so that i can increase the *quality* of streaming, and therefore the quality of this exploration. going to be sitting a lot more. a lot more. i should be sitting as long as i'm streaming. every min of streaming -> every min of sitting. at the least. quality is all that really matters for breakthroughs. training a much subtler, more powerful, sort of intuition, attention, taste – that only arises from a much more concentrated mind that is more in tune with the subtler realities within. ok quality is not "all that matters". the point i'm making is that a mind that is distracted also wastes an incredible amount of energy. thinking uses energy. i want more thoughts to be "on target". that's what leads to breakthroughs. so that's what i mean by concentration / focus -> quality -> breakthrough. and sitting more to train such a mind will be worthwhile. damn i'm tired lol. streaming when tired is useless. thinking when tired is useless. it's a false sense of productivity. doesn't lead to much. kk goodnight. i don't think today was that productive. went round and round a bit too much. i want to approach tomorrow much more sharply. we have a clear use case. i want to flesh it out. i want to design the system and actually get it off the ground. lfg. <!-- beat:3100 -->
+
+ok. <!-- beat:3101 -->
+
+the information consumption experience: active vs passive. active is a research expedition. passive is information surfaced to me by pi. and actually, there is also background: pi is constantly consuming information, getting ready to present to me. <!-- beat:3102 -->
+
+and then my feedback is used to update the prompt, and the examples used to fine tune (or send as context to) the model. <!-- beat:3103 -->
+
+nature of my feedback: if the content is a "success" it means ive talked about it in the stream. if i consume anything meaningful, i will take notes on it in the stream. that is abundantly clear. so all feedback signals will be from the stream and my browsing data. i may click on a post suggested by pi, read it, but not scroll past first para, or may read it but not talk about it in stream - these are all signals. really valuable signals used to continuously improve the model. <!-- beat:3104 -->
+
+also, need to stop calling this "streaming". just call it thinking. "thinkinghuman" lol. well streaming is nice. stream of consciousness. the river analogy. fuck it lets stick with stream. it also has more of an eastern view on consciousness as a stream, a continuous flow, not discrete - another sort of cultural contrast between west and east. east is about cohesive flow. west is about discrete, often disconnected, individual things. <!-- beat:3105 -->
+
+great. so we have what we need. there is a schema of sorts for this training data and "score" from my feedback and whatnot. ai can figure that out. and pi needs to keep listening to the stream to see if it contains more feedback / examples, etc. to update the model with. <!-- beat:3106 -->
+
+when there are multiple models, itll get really fun to basically process each beat as it comes in and see if any / which models it impacts. creating a continuously learning system based on my stream. <!-- beat:3107 -->
+
+that is powerful. let me take a moment to appreciate what i see this becoming. i just keep streaming naturally and pi keeps improving its understanding of me. that is not something i worry about. and just like we have skills, we will also have many models that pi owns and manages to better fulfill my desires. <!-- beat:3108 -->
+
+a continuously updating system. that i dont have to worry about how its doing it. i just do things naturally, keep giving feedback naturally, etc. thats beautiful. <!-- beat:3109 -->
+
+every important desire (that will help me create value), that has space for my uniqueness, will have a model trained for it. <!-- beat:3110 -->
+
+ok lets think about this higher level architecture. look, i think training models for a specific desire is def the way to go. desire is the primitive here. absolutely. having the desire to just consume interesting content is diff from the desire to discover a certain kind of person is different from the desire to seek a specific question - these all have diff models. they may be within a larger model of "i desire consuming information" perhaps, but the sub desire / the nuance about what kind of information and why to me feels like its own model with its own feedback / improvement loop. ofc! <!-- beat:3111 -->
+
+there is never even the base desire of "i want to consume information" on its own. it always comes with its own flavor of what and why and its own context. when i want to consume interesting content, and ive been streaming about xyz things, i prob want to consume stuff in the same "zone" as what i was just streaming about! right? ofc! <!-- beat:3112 -->
+
+what are some other desires that i would want models for? there are many!!! wow. mind was just flooded with desires haha. ideas and people id want to invest in. turning rough ideas into short films. i mean literally everything i desire, that ai hasnt already eaten (which means it had no room for my uniqueness), will require a model. we are at the start of the journey to train all kinds of models for all kinds of desires. how we do this first one, how we set it up, can generalize to all of them - because the shape of all desires is the same at their core. <!-- beat:3113 -->
+
+this is going to really impact how i stream. from here on out i am going to be a lot more explicit about what i actually desire. like i will literally speak in terms of desires. i desire xyz, i desire... so that we can start to build a map of my desires and what it takes to fulfill them. each loop of desire and pis attempt to fulfill them and my feedback on how well it did - improves pis model for that desire. <!-- beat:3114 -->
+
+ok great. this all makes sense. a lot of sense. ok what more information should i capture? browsing data is one - both my and pis browsing (which it will constantly be doing). what else? biomarkers will be super important. even if we dont leverage this data in the near term, superintelligence will figure out over time what to use it for, im sure. <!-- beat:3115 -->
+
+im also for some reason leaning toward making all of this public - and literally live streaming the streaming basically. koopuluri.com/stream will literally open the stream. koopuluri.com will show the current active state im in: "karthik is thinking about", karthik is currently experiencing xyz desire, etc. <!-- beat:3116 -->
+
+we can worry about the public / private stuff later. there may be reason to have stuff private, but i havent found it yet! when it does arise, we can do it then. i think right now i just have a lot lot more to gain from transparency and openness than i have to lose. and we can set up the boundary carefully. anything personal / truly private can happen from a diff device - the other laptop / phone, and you know things can be set up appropriately to make live streaming not accidentally share stuff i dont want it to share. but yea, can figure that out. <!-- beat:3117 -->
+
+ok. lets get back on this track. had a nice social session at sg - mission. met a regular and his son who he's started to homeschool and i thought thats really cool. barista fam are all having a good time, bit stressed with num of orders, but they hanging in there with a positive attitude. time for me to ease myself back into this stream. with a cap by my side. <!-- beat:3118 -->
+
+"live streaming". makes sense. im going to start doing this. koopuluri.com/streaming. clear. works. homepage will just be an overview of the current streaming + any published artifacts. and thats it. simple. <!-- beat:3119 -->
+
+would the repo be public too? perhaps. why not? except maybe the browsing data? the stream will show every url i go to and the time i spent on it (in the same way its shown for a beat). basically every time the url changes - it logs to the stream itself. and the "active label" changes to "karthik is browsing <>". <!-- beat:3120 -->
+
+the exact contents of what i see and do on that site - can be private in the browsing data repo. yea ok, p cool. makes sense.  <!-- beat:3121 -->
+
+so what do we have rn? training models for worthwhile desires. live streaming. the practice - a well concentrated, unified, grounded mind is key. <!-- beat:3122 -->
+
+and the way to consume information will just be through expressing a desire to pi. thats it! right? <!-- beat:3123 -->
+
+many strong desires, weakly held. that is key. whoever has better desires does better in the age of superintelligence. what do you want? - is now perhaps the most important question to ask yourself. <!-- beat:3124 -->
+
+/give me a strategy for the information consumption stuff. architect the system - what is the exact desire we will start off with - to create a model for, what is a model, what is the shape of the data we will collect to train that model, what is its prompt, how will it be "triggered" as part of the natural process, how will feedback from the stream be collected and fed back into the model? and importantly, how can all of this just happen naturally behind the scenes so that i don't have to think about it unless i want to. give me the full picture of this. <!-- beat:3125 -->
+
+/think through and give me a path for the live streaming above. and start with purpose. how is livestreaming useful and why even consider doing it? and then how exactly it would work / be implemented <!-- beat:3126 -->
+
+[chat with π](../../π/chats/3bd34095-3dd5-4e8d-a6cc-d90c3ebac6f5.md) <!-- beat:3129 -->
+
+[chat with π](../../π/chats/3bd34095-3dd5-4e8d-a6cc-d90c3ebac6f5.md) <!-- beat:3128 -->
+
+/how do we organize "model" work? will this just go under a "skill" of sorts? how do we think about π constantly scouring the web and adding to the database of content that it can recommend from? also, i'm fully aligned that "i want to consume something interesting / relevant now" is the right starting point. we can start with this simple desire and evolve it and then expand this "system" to other desires. <!-- beat:3127 -->
+
+i'm also thinking all of this work can just been on the website. like the website is just my "view" to this entire system.  <!-- beat:3130 -->
+
+[chat with π](../../π/chats/3bd34095-3dd5-4e8d-a6cc-d90c3ebac6f5.md) <!-- beat:3133 -->
+
+[chat with π](../../π/chats/3bd34095-3dd5-4e8d-a6cc-d90c3ebac6f5.md) <!-- beat:3131 -->
+
+/i like this. and i really really like how different models can use the same content pieces that π has scouted, and interpret them from the lens of the respective desire that the model is modeling. that is great. that also means that architecturally, there is functions, models, scout (agent!?), and memory. agents can add to the memory and approach the shared memory with their unique desires / use cases or whatever. like what is "scout" in this? would it be accurate to call it an agent? feel free to use ascii drawings to draw a diagram if you find it useful. i want to understand the system we have <!-- beat:3132 -->
+
+[chat with π](../../π/chats/1b84f9d5-8ecf-4dbb-843b-0593c3d66b69.md) <!-- beat:3136 -->
+
+[chat with π](../../π/chats/1b84f9d5-8ecf-4dbb-843b-0593c3d66b69.md) <!-- beat:3135 -->
+
+hmm... i don't think this is a convincing reason for why to live stream. why did i want to livestream? why did that desire emerge in my mind? was it because it would help me actually create value somehow, or because it would be something "novel" and draw attention for the sake of attention without anything substantial / meaningful? have to be very careful about the nature of desires. they are really good at fooling you about why they emerged. it's very easy to fall into the trap of desires – fulfilling ones that ought not to be fulfilled, but it presented itself in a really enticing way to get past the filter, so that it can be manifested. a desire has its own will. be careful. <!-- beat:3134 -->
+
+but yea, is there an actual good beneficial reason to livestream? one of the reasons is that it's just simpler. the mental model of every keystroke streams out and any agent can "subscribe" to the stream and process it felt really beautiful and simple. no need for a git push sort of complexity overhead (which it is! right now there's so much work uncommitted, unpushed). ok that is one reason. the intuition is pointing to this, but i want to be careful about whether it's actually worth building. ok let me ask another way: are there any downsides i'm not aware of? <!-- beat:3137 -->
+
+fyi, on a break i saw the first 20 mins of: https://youtu.be/HkMHI1meKXk?is=h0qMTLDc_JsCuvK-  <!-- beat:3138 -->
+
+[youtu.be](https://youtu.be/HkMHI1meKXk?is=h0qMTLDc_JsCuvK-) <!-- beat:3139 -->
+
+[www.youtube.com](https://www.youtube.com/watch?v=HkMHI1meKXk) <!-- beat:3141 -->
+
+[www.youtube.com](https://www.youtube.com/watch?v=HkMHI1meKXk) <!-- beat:3142 -->
+
+an interview with vivek sagar - one of my favorite musicians. huge fan of his work. he makes music for telugu art. supposedly lives really close to where my fam is in hyderabad. one of my cousins who's like a semi professional musician worked with vivek once i think and told me about his awesome studio in chikkadapally. that's the neighborhood where my dad grew up. on this note, let me express a desire i have: i want to launch something at rtc x roads hyderabad. prob not a film, bec i don't think i'd make a feature film, but a short film maybe. watched so so many movies there. and that culture of adoring films and storytelling def rubbed off on me. anyway, i love watching interviews of artists. i think i have a lot to learn from them. and their process feels vv similar to whatever "process" i'm following. i remembered this interview bec i just changed what i'm listening to vivek sagar's double engine album bec the interviewer brought it up during the interview as an incredible soundtrack that not many have listened to bec the movie was like a small indie film that wasn't watched really. i remember listening to this album on repeat when it came out - maybe a couple of years ago? - and was reminded of how much i loved it. so yea i'm listening to it now while streaming. i don't like to stream with lyrics music bec it sort of gets in the way, but fuck it. sometimes you just gotta put on what you vibe with. this is one of those times. <!-- beat:3140 -->
+
+damn, listening to sandeyela and it reminds me of teenage years walking through / biking through osmania university from dd colony to get to the basketball courts in the blistering heat - around 4pm - to get there early to get ready to ball. that bike ride was nice. on the street initially but then you could get on this inner dirt trail inside OU that took you straight to the swimming pool courts ("c" courts). i took the game seriously. i think i tend to take things i like seriously. i want to take streaming and building ai and whatever the hell this is called seriously as well. with gratitude that i can embark on this exploration day in day out. hopefully i can discover something worth discovering on this journey. <!-- beat:3144 -->
+
+![Screenshot 2026-12-02 at 3.27.23 PM.png](assets/5286e1e130c9-Screenshot_2026-12-02_at_3.27.23_PM.png) <!-- beat:3146 -->
+
+ok, where am i? live streaming. why livestream? livestream vs. just having the public repo? what is the point of this? i want to make myself legible to agents. let's put it that way. that's the right purpose – or the clearest value gain from publishing this stream, livestreaming. <!-- beat:3145 -->
+
+dumping. had to take a dump so writing this from the toilet. the purpose of livestreaming / publish repo etc is to make myself legible to agents. that is the point. <!-- beat:3147 -->
+
+anyone - including my website - can just subscribe to the stream. it scrolls up a couple of days and beyond that just gives you a link to the repo. simple. <!-- beat:3149 -->
+
+what is the purpose of the repo then? bru just make it all open! what is the point of not the repo? it doesnt matter for now. <!-- beat:3150 -->
+
+stream and x posts. thats all for now. and lets just have a posts.md file that just contians all of my x posts thru the stream. thats reasonable. divider bw each. keep it simple. nah, just have posts/<id> for each post. that's ok. <!-- beat:3151 -->
+
+and then what else do we have? models, agents, skills (i like skill better than function), and pi - which sits on top of all of this, as my interface to everything other than my desires. and i am simply an interface to my desires. lol. thats all i really am. the desire machine that ai uses to manifest ideas. lfg. <!-- beat:3152 -->
+
+ok and all of that goes under π. π/models, π/agents, π/skills. and that makes sense right, the models here of my taste is from π's perspective ofc. it is the model that π is training of me, based on the stream. <!-- beat:3155 -->
+
+ok, this is good. this means that the separation is now really really clear. <3 - is everything that i produce. that comes from me. natural intelligence. π - everything from π. $ - is our shared objective, our shared goal, what we are working together toward. shiiii. aight bet. <!-- beat:3156 -->
+
+/what is our current organization? is it aligned with tihs/ <!-- beat:3159 -->
+
+ok coming back to the point. livestreaming and this publishing everything is to basically make myself legible to agents. that is where the compounding leverage will really come from. not just legible to my own personal ai, but to everyone's personal ai. i want everyone to understand the shape of me so that they can best choose whether to connect me with their human or not. that's the thing, historically, pre ai, we justed wanted to connect with anyone and everyone - bec we didn't know which would click and which wouldn't, so might as well aim for getting attention from a wide range. now that's not needed. i only want to connect with the people that i would vibe with. and my ai (and their ai) would communicate with each other to determine if it makes sense for us to connect. like no one's going to read posts and watch videos of someone directly for the first time. their agent will! the posts will get to the actual person once the agent feels like the person would really vibe with it. ofc the person can bypass this - and they will have many ways to (such as having friends who just share shit with them in group chats), but as their ai understands them better, it will increasingly be the filter through which information reaches a person - and for good reason, there's too much shit out in the world. <!-- beat:3160 -->
+
+anyway, where does that leave me? <!-- beat:3161 -->
+
+[chat with π](../../π/chats/faa1e0c9-a1a7-4978-b8aa-445e82e44b62.md) <!-- beat:3163 -->
+
+[chat with π](../../π/chats/faa1e0c9-a1a7-4978-b8aa-445e82e44b62.md) <!-- beat:3162 -->
+
+/umm what was that other thread - i asked earlier about the architecture, show that answer <!-- beat:3153 -->
+
+^ this will increasingly be how i pull older threads. i'm not going to scroll up. i'm not even going to look at the left pane. but damn that takes forever to run. <!-- beat:3164 -->
+
+[chat with π](../../π/chats/faa1e0c9-a1a7-4978-b8aa-445e82e44b62.md) <!-- beat:3167 -->
+
+[chat with π](../../π/chats/faa1e0c9-a1a7-4978-b8aa-445e82e44b62.md) <!-- beat:3165 -->
+
+/damn this seems tough to build? lots of moving parts. esp getting the experience to be simple from my end - not having to think about any of this behind the scenes stuff. does it feel straightforward to you? and let's also align on the filesystem organization. well... sigh... what are all the things we have to build to get this first model up and running - let's start with bringing clarity to this <!-- beat:3166 -->
+
+also, i'm a lazy bum. i'm not really fully reading these long answers from π. lol.  <!-- beat:3168 -->
+
+[chat with π](../../π/chats/3bd34095-3dd5-4e8d-a6cc-d90c3ebac6f5.md) <!-- beat:3169 -->
+
+[chat with π](../../π/chats/3bd34095-3dd5-4e8d-a6cc-d90c3ebac6f5.md) <!-- beat:3171 -->
+
+[chat with π](../../π/chats/faa1e0c9-a1a7-4978-b8aa-445e82e44b62.md) <!-- beat:3173 -->
+
+[chat with π](../../π/chats/faa1e0c9-a1a7-4978-b8aa-445e82e44b62.md) <!-- beat:3172 -->
+
+[chat with π](../../π/chats/7ff6ddf1-43a0-4398-a24a-6e9b868fb6db.md) <!-- beat:3174 -->
+
+[chat with π](../../π/chats/7ff6ddf1-43a0-4398-a24a-6e9b868fb6db.md) <!-- beat:3175 -->
+
+[chat with π](../../π/chats/a4c7432d-643f-42e5-973c-037287a0d95b.md) <!-- beat:3176 -->
+
+[chat with π](../../π/chats/a4c7432d-643f-42e5-973c-037287a0d95b.md) <!-- beat:3177 -->
+
+[chat with π](../../π/chats/4afee62d-4dfb-4f8c-9ef6-9489376140a8.md) <!-- beat:3178 -->
+
+[chat with π](../../π/chats/4afee62d-4dfb-4f8c-9ef6-9489376140a8.md) <!-- beat:3179 -->
+
+/close all threads <!-- beat:3170 -->
+
+[chat with π](../../π/chats/62a75fc1-217d-4f9e-b2d5-371b67c0efb7.md) <!-- beat:3181 -->
+
+damn that was a lot of shit open and running, π was getting confused which thread a message belonged to. let's start fresh. <!-- beat:3180 -->
+
+/let's look at the first use case and the architecture from the discussion above - what are the steps to execute to handle the desire "i desire to consume" - and π shows me a list of things / people it has found that it thinks i'd vibe with. also i def think we need to think about agents/scout – else how are we going to have pieces of content to show from <!-- beat:3182 -->
+
+alright. trust the gut on this, and ship the stream: koopuluri.com/stream. get the landing page to be super simple for now. and make the stream launch post on x for why i'm doing this, what it is, and let's just go from there. push to publishing this asap. <!-- beat:3183 -->
+
+[chat with π](../../π/chats/3355841c-27f8-4acb-8bdd-c32998693987.md) <!-- beat:3186 -->
+
+[chat with π](../../π/chats/3355841c-27f8-4acb-8bdd-c32998693987.md) <!-- beat:3184 -->
+
+/sounds like we need to get the scout agent up and running first and foremost. how should that work? let's just focus on this for now. does the scout() also scout with a particular desire filter? i guess so right? because a scout for ideas to invest in is going to look for vv diff things in diff ways from diff places than just content i'd want to consume right? hmm... interesting <!-- beat:3185 -->
+
+^ yea that's the thing. the desire colors everything. everything. from how you scout, to how pieces of content are filtered, etc. to everything. <!-- beat:3187 -->
+
+[chat with π](../../π/chats/3355841c-27f8-4acb-8bdd-c32998693987.md) <!-- beat:3190 -->
+
+[chat with π](../../π/chats/3355841c-27f8-4acb-8bdd-c32998693987.md) <!-- beat:3188 -->
+
+hmm... ok this is now a bit more nuanced than i had thought. lots of moving parts. need to keep this simple. start really simple. the first scout will just. actually wait, there are multiple ways to approach this. one approach is, we just keep consuming everything from a few sources. this includes all the bs noise (which is the majority!). and then have an agent sift through that - filtered by desire (a model) - to find the right stuff for that desire. but that's dumb. that's not how i work. i don't keep everything in memory and then filter from what i remember. and i don't want us to store a bunch of noise. so it makes sense to scout with the filter itself. let's narrow the use case further: there is no need to take into account what i'm currently thinking about. let's just start dead simple: i ask to consume something interesting, and something interesting is presented. that's literally all we should start with. any expansion of this comes later. right? no shit. <!-- beat:3189 -->
+
+ok so every 30 mins the scout goes to a few sources and tries to find interesting / relevant things. let's just start with that. the sources will be people we follow, and some open platforms like hn. people we follow can be like once every day. for hn we can do every hour. actually every 30 mins. and the interesting thing is - like all the things that π thinks i'd like can just go into a single "place". maybe a json file in... ok this is now clear. every agent / every desire / - has its own "memory". that makes sense right? the scout that is trying to just find interesting things, the stuff it saves is tied to that desire. obviously. another scout with a diff desire is going to find different stuff (though there may be an overlap), but more importantly, the way it organizes that information, ranks it, summarizes, etc. will all be tied to that other desire. <!-- beat:3201 -->
+
+desire is the deepest fragmentation of this entire system. both for human and ai. that makes a lot of sense. <!-- beat:3203 -->
+
+this means that... ok, let's tie an agent to a desire. then things become super clean. that agent is fueled with that desire, and it is working on a model for that desire, and π is essentially the top most entity that sits above all of the agents that chooses which agent is launched when with which prompt. in the same way that "karthik" is just an entity that is an interface to the various desires that karthik is comprised of, same with π. and that makes sense. karthik when hungry is a different person than karthik who is desiring to listen to good music. let's explore this difference because i think it's really important to architect this system correctly. <!-- beat:3204 -->
+
+**our present desire shapes our present experience**. karthik who is hungry, when he is walking on the street, will see food, smell food, think about food, navigate the streets to take him to a restaurant he likes. everything karthik observes, understands, values, predicts about the world around him is "colored" by his hunger in that moment. of course karthik's desire can change in an instant. in another instant, it's not hunger, but say something else that he wants, and then his entire being shifts to fulfill that other desire. those two karthiks are like two different "agents". <!-- beat:3205 -->
+
+this makes a lot of sense to me. this is how i think we operate. i think ai should operate similarly to achieve best results. ok. so where does that leave us? π, and agents. there is no "models" or whatever. an agent has a model within. an agent is scoped to a desire. and in the way there are higher order desires that can spawn lower order desires, there will be higher order agents that command lower order agents. it maps directly. <!-- beat:3207 -->
+
+and it is also perfectly ok to fragment memory based on desire. in fact, that's how i think it works for us! two agents can look at the same stream and develop two very different "memories" from that stream - because they are driven by different desires. just like how hungry karthik will "remember" differently than horny karthik or attention craving karthik or coffee craving karthik or whatever. memories are tied to desires. <!-- beat:3208 -->
+
+ok then i think this leads to a really simple architecture? what would that be? well let me just think about the concepts / things: karthik, π, desires, agents. that's it. karthik spawns, manages, filters desires. π spawns, manages, filters agents – one for each desire. <!-- beat:3209 -->
+
+ok let's take this further. when we make desires the core fragmentation for this entire system everything clicks. seriously. had a little short film come to mind that i think describes what i feel my future will be. i will literally just be observing and expressing my desires and ai does its best to keep fulfilling them. ofc i'm mindful and i have to filter out the many unvaluable, crap desires, and focus on manifesting only the good ones. and there is a massive power law here – most desires are worthless. and finding the good desires is itself a good desire. everything a human does, every idea a human has is rooted in desire. siddhartha bro was right. <!-- beat:3210 -->
+
+alright, let's get back to this. <!-- beat:3211 -->
+
+/what would our directory look like if we fragmented in this way? and wyt about desire as the core fragmentation and how an agent maps to a desire, and has its own memory and whatnot <!-- beat:3212 -->
+
+[chat with π](../../π/chats/3355841c-27f8-4acb-8bdd-c32998693987.md) <!-- beat:3215 -->
+
+[chat with π](../../π/chats/3355841c-27f8-4acb-8bdd-c32998693987.md) <!-- beat:3214 -->
+
+/ok can you also check the conventions aorund agents and whatnot - this is a p established pattern now. is ours aligned with how it is? if we've diverged where and how? i dno't wnat to reinvent the wheel unless we have to <!-- beat:3213 -->
+
+ok what's next here? i think this stuff is coming together p well. oh yea let's get the live streaming started <!-- beat:3216 -->
+
+[chat with π](../../π/chats/3355841c-27f8-4acb-8bdd-c32998693987.md) <!-- beat:3219 -->
+
+[chat with π](../../π/chats/3355841c-27f8-4acb-8bdd-c32998693987.md) <!-- beat:3217 -->
+
+/wait do we need functions / skills anymore? not sure how this makes sense given we have desire agents? <!-- beat:3218 -->
+
+hmm... that is interesting.  <!-- beat:3220 -->
+
+[chat with π](../../π/chats/3355841c-27f8-4acb-8bdd-c32998693987.md) <!-- beat:3221 -->
+
+/what functions do we have and how can those be rather associated with agents with desires? analyze and see if it makes sense to move everything over or still have... well i guess for everything that doesnt' fit into an agent can also be in a "general agent" - π, which is just the top level agent with the top level desire: create value. right? <!-- beat:3222 -->
+
+alright, for the livestreaming. let's get this repo and architecture set up well first. <!-- beat:3223 -->
+
+[chat with π](../../π/chats/3355841c-27f8-4acb-8bdd-c32998693987.md) <!-- beat:3226 -->
+
+[chat with π](../../π/chats/3355841c-27f8-4acb-8bdd-c32998693987.md) <!-- beat:3224 -->
+
+/wait wait, let's understand this. tweet is certainly a desire. that should be an agent. bec think about it it's going to be training a model based on my feedback and its success will be measured in some way since it's well scoped to a specific action. and it will have its own memory (of what i've tweeted), etc. no? actually bro all of these can be desires right? for example, even process message is a desire - to map this message to the right thread. and for ex, earlier, this failed and mapped a message to the wrong thread. if i give feedback, that would be then used by that agent in its next run right? when we have a desire, we have a notion of improving how well we fulfill that desire. another desire we had but aren't implementing is prioritizing open threads: it just goes through and ranks and sorts and whatnot and any feedback i give on how threads are ranked would go just to it and it would use that. aren't these all agetns? wyt? if you agree, show me a better breakdown / organization of all the functions adn wahtever we have going on under π <!-- beat:3225 -->
+
+ok. also vivek sagar made a banger for ene repeat: "hathavidhi". https://music.youtube.com/playlist?list=OLAK5uy_m42p2JmotqUWAYtiuC_oAOW-hWFPB4Coc. holy moly that beat feels beautiful. loving the way this sounds and feels. <!-- beat:3227 -->
+
+^ ok let's just think about this for a second. this is an expression of my taste in music. and on that note i think i have to be a lot lot more descriptive about what a song makes me feel and why i like it. the more descriptive i am, the better π can choose the right music for me based on what i want to feel (or what it thinks i ought to feel). like if a piece of music is motivating, and i find myself feeling low and π realizes that from the stream, it may just start playing the right music to lift my spirit. so the more context i can provide around an expression – how it makes me feel and why – the better π can help me. like in the future i can just express the desire "i want to be inspired" and π can just figure out how to best inspire me. ok what is really really cool here is that π can create agents on the fly and have them go through the entire stream to draw insights for that particular desire. like "i want to be inspired" won't just get from music, but from every expression of something that inspired me. art, videos, ideas, people, and including music. it will be an agent created on the fly that will talk to all the other agents, draw the right things from all of them, and then present to me. and ofc it would go through the entire stream as well and draw insights about what inspires me that may not have fit into any agents till now. <!-- beat:3228 -->
+
+what this is showing me is just how fucking important this stream is. this is what compounding leverage is. the stream is the source of all of my thinking and expression and the data i generate - all expressions of my taste, judgement, intuition, uniqueness - that ai will keep getting better at modeling what i am from. as ai gets better it'll just go through the entire stream again and again to draw new / better insights from the same source of truth. the stream sets me up to really benefit from advancing ai. that is the purpose of this stream. this is the most important purpose of the stream. not that this is a more natural experience or whatever (ofc that is a part of it. if this experience wasn't natural, i for sure wouldn't have streamed this much! it has to be a natural experience in order for the data to even be expressed by me). <!-- beat:3229 -->
+
+and i think over time π will have a much much better understanding of what music to surface when that yt music or spotify can never! because π just has access to much much more context. spotify may think that every morning at a certain time i may like listening to something, but π understands more accurately that when i *think* in a certain way i want to listen to something. if my thinking schedule changes, spotify will be off while π can adapt. π will be best because i am organizing and feeding *all* of my data to it in an unfragmented way, whereas companies only have access to fragments of my data. <!-- beat:3230 -->
+
+^ this is big. this stream / organizing myself in this way, allows me to generate the superposition data that is beyond any single domain / fragment of my "self". good. **i stream so that i can make myself legible to superintelligence, so that i may benefit from advancements in ai**. that is the essence. <!-- beat:3231 -->
+
+[chat with π](../../π/chats/3355841c-27f8-4acb-8bdd-c32998693987.md) <!-- beat:3233 -->
+
+[chat with π](../../π/chats/3355841c-27f8-4acb-8bdd-c32998693987.md) <!-- beat:3234 -->
+
+/ok let's be even better and simpler. every agent can have a memory/. every agent can have sub-agents defined within them. therefore the shape and "schema" of the top level directory for π - the agent π - should resemble the directory shape of each sub agent. this is how it should be because it is how desires are organized. like "karthik" represents the most fundamental desire i have: "to be", π too resembles the most fundamental desire that exists at the source of all the sub agents it has "help karthik create value" or whatever. if we set this up well, if this model is set up well, it's really going to be a force multiplier for every single thing we do. let's get this right. oh and that decision of "which agents would be interested in this beat" that is run on every new beat itself would be an agent! "improve the agents system" or whatever with its own model and judgement to improve. if it doesn't pull the right agents to learn from a beat, it has made a mistake and feedback will help it improve! you see how powerful this entire system becomes if we can set up just a single agent really well - if we can define what an agent is really well. let's think hard about this. let's not rush through this. the right design here will just save us so so so much time. <!-- beat:3232 -->
+
+[chat with π](../../π/chats/3355841c-27f8-4acb-8bdd-c32998693987.md) <!-- beat:3237 -->
+
+[chat with π](../../π/chats/3355841c-27f8-4acb-8bdd-c32998693987.md) <!-- beat:3236 -->
+
+hmm... ok i feel like i need to actually think through this. i don't think π is getting to the right, simplest possible design here. and besides, this is the most important thing for this entire process. i need to understand it. <!-- beat:3235 -->
+
+ok i'm going to pen and paper. also for things like this i abs need to turn off music or only play something really gentle that helps focus and creates more space for concentrated thought. "hathavidhi" ain't gonna work any more. aight. see ya soon. <!-- beat:3238 -->
+
+streaming <!-- beat:3239 -->
+
+that was an incredible start to the day. the best days start with human connection. yest i ran into E and his son Y at sightglass. E is a regular who ive been interacting with for more than a year now. we met last year at the cafe. hes maybe in 40s or 50s not sure, from ethiopia, and a really chill vibe. he gets things. thats what drew me to him initially. a sense of calm balance joy and just you know getting life. he had his own restaurant for a while and not sure what hes up to now but our conversations typically dont go to the details of our work or whatever but they naturally flow to topics, well not even topics, idk what to even call it. like it discussed earlier i vibe with the fundamental essence across everything. but anyway, E is homeschooling his son and brings him to the cafe every day to hang out, read, draw, etc.  <!-- beat:3240 -->
+
+yest i ran into them and in conversation mentioned that id love to bring over a fountain pen and notebook for him to mess around with. so thats what i did this am. and i gave Y a brief intro: about this history of pens, about the fountain pen and what still draws many people - esp artists and writers - to the fountain pen, showed him how it works and how to fill ink and use it. and got him set up with it. <!-- beat:3241 -->
+
+Y is like 10. kids are great at expressing feedback. they arent going to fake interest when its not there. while he seemed slightly distracted at first he locked in after seeing me fill the pen with ink. and once i put the pen in hands and gave him the notebook, he wrote his name gently and smoothly. and i think he really liked the feel of it and just kept going. E and i had really big smiles watching the kid express and explore himself that way. it was beautiful. that was one of the most beautiful experiences ive had. <!-- beat:3242 -->
+
+kids are the future of everything. they matter most. and being able to contribute something, no matter how small, to the development of a child is incredibly fulfilling. really nothing brings greater joy. im still smiling from that interaction. <!-- beat:3243 -->
+
+while Y was expressing, E and i were chatting on the side. a great conversation. time sort of stood still. i felt something beautiful in that moment. a kid having the space to express himself as the adults were acknowledging how important it is for kids to have such space for expression and exploration. while the cafe was hustling and bustling. thats what a sense of community feels like. <!-- beat:3244 -->
+
+E was talking about how in a couple of years hed like Y to come to the cafe by himself, interact with folks and build relationships with people from all backgrounds and ages and how thats important for his development. and it reminded me of india, of why im so grateful to have spent 4 years of high school there. india was where i really broke out of a walled garden and was able to connect with people from all sorts of backgrounds and ways. an invaluable experience. and im grateful that E is thinking about that kind of experience for Y. keeping kids constantly sheltered and cared for prob does more harm than good. the world is an important teacher, given you are taught how to approach it - which i think is the most important teaching a parent can give to their child: teaching how to approach themselves and the world. <!-- beat:3245 -->
+
+i have a strong desire for a great school - one that creates the right environment for people to learn about themselves and the world - how it actually works, not how many ignorant deluded minds want you to think it works. positive sum, not zero sum. leveraging technology to become more human, not fearing technology and change. prioritizing human connection over material possessions. creating value in a positive sum way. understanding the nature of the mind - and how nuanced and complex it can be - and how to manage it skillfully. not memorizing facts or approaching things in terms of "domains" and whatnot, ignoring the common universal essence across everything. fragmented education leads to fragmented minds. we can do so so so so so so so so so so so so so much better. sigh... <!-- beat:3246 -->
+
+ok. where am i? im observing the nature of my desires. a simple interaction led to an exploration, or rather first the discovery, of a latent desire for better education, and what that means to me. streaming well requires interacting with, engaging with, the world well. every meaningful interaction surfaces a meaningful desire that ai can then help fulfill. <!-- beat:3247 -->
+
+streaming isnt a disconnected process, it requires being in, and deeply connected with, the world around me. to be a meaningful contributor to the community that all of us are a part of. to strike the right balance - the middle way - between engaging externally and then processing the experience internally so that i can find and explore and frame the desire in the right way. <!-- beat:3248 -->
+
+ok really this process is now really simple. i am simply a "thing" from which desires emerge. for whatever reason. idk why i have the desire from above about a better school, there may be many reasons and experiences and suffering that shaped that desire, but that "path to" the desire doesnt matter. my job here isnt to decipher my desires or whatever. thats useless.  <!-- beat:3249 -->
+
+my job as a human being is really really simple: engage with, connect with, people and the world naturally. observe the desires that emerge in the mind. determine if the desire is a meaningful one, and if it is, then express it and explore it to sufficient depth so that ai can start working on bringing it to life. thats it! <!-- beat:3250 -->
+
+eventually, as ai gets better and better, i wont even have to determine if the desire is meaningful or not, it can just decide that. ill just be responsible for observing and exploring what the desire actually is. i am just an engine of desires. and from what i can tell, there is an infinite, never ending stream of desires within me. i cannot fathom a world in which ai has done everything there is to do, and i have no unfulfilled desires. every time i experience the world i notice many desires to improve it. i am never satisfied with the world. and i find this beautiful. i never want to be satisfied with the way things are. being perfectly satisfied is equivalent with death. a rock is satisfied. a table is satisfied. that is why they dont have the urge to act. i am a living, human fucking being. i am meant to desire. natural intelligence is expressed through desires. nothing more nothing less. every thought, every everything we experience, is grounded in desire. <!-- beat:3251 -->
+
+if other people like the shape of my desires and believe my desires will create value, they will invest in my personal stock and whatnot to pour resources into my desire engine + ai system. if they dont think my desires are valuable, they wont pour the resources in this system. and thats great! <!-- beat:3252 -->
+
+look, i am nothing more than a tiny bacteria in the "gut microbiome" that is humanity. what matters most is keeping the gut itself healthy. each bacteria in the gut has a purpose to keep the gut healthy. some are useful today. some will be useful if xyz scenario occurs in the future. just because a bacteria looks useless today doesnt mean it actually is. the point is, the gut as a whole has its own intelligence. it directs resources and whatnot collectively to the sorts of bacteria that seems useful today in order to adapt / react to the circumstances of the present moment. bacteria that the gut as a whole thinks are useful will naturally get more resources than other bacteria that the gut thinks are less useful - proportional to how useful it seems given the circumstances of this moment. that is what we want! thay is what keeps the gut healthy. if all bacteria had access to same resources at all times the gut would collapse. and a bacteria cannot change its nature. if its nature is misaligned with what the gut needs right now, well it just has to wait! like if a particular bacteria is designed to combat a certain virus that doesnt yet exist, that bacteria cant change its inherent dna to combat a diff virus. it just cant lol. its just gotta linger around. if the gut is retarded and kills off this seemingly useless bacteria, when that virus does emerge eventually, the gut is cooked. <!-- beat:3253 -->
+
+i am nothing more than a bacteria in this massive gut system called humanity. my particular shape of desires may not be useful today, or ever, but if the gut ever feels like i am useful, it will direct the appropriate resources to me to amplify my usefulness to the gut. how much the gut allocates to me is out of my hands! the most i can do is make my uniquness legible to the gut, and create a mechanism through which the gut can allocate resources to me. and then just dance naturally. there may be many phases in which i dance without any resources, completely ignored by the gut. there may be other phases when the gut allocates a ton of resources and attention to me. and then back again. whether, when, and how much the gut allocates to me is out of my control! if the gut is intelligent but the circumstances dont require me then i wont get anything. if th me circumstances warrant me and the gut is retarded i dont get anything. what can a mere bacteria do! i will just dance my dance, and see what happens. <!-- beat:3254 -->
+
+ok. where does that leave me? express and filter desires naturally. make my desires and work legible to world. and set up the personal stock (the mechanism for the gut to allocate resources to me if it wishes to). and then just dance. <!-- beat:3255 -->
+
+given this model of the world, how can i have timelines? how can i have any expectations about the nature of this process? i am a mere bacteria. the gut is far more complex and important than a mere bacteria within it that has a lifespan that is nothing compared to the lifespan of the gut as a whole. <!-- beat:3256 -->
+
+this is so so so relieving. i feel incredibly relieved. my purpose feels clear to me right now. become the bacteria that i am innately designed to be. and let the gut do the rest. godspeed. <!-- beat:3257 -->
+
+i just remembered something from the mahabharata. along with the gandiva, arjuna receives a quiver with infinite arrows. arrows are desires. gandiva is ai. the ones who have the most and better desires will create the most value. having a gandiva without arrows is useless. having many arrows but no gandiva is frustrating af. you need both to thrive. to fight this battle to advance humanity. idk abt gandiva - i need a lot more resources to really maximize my leverage - but i seem to have the unlimited quiver: an infinite source of desires. i think all of have this. it is deeply embedded in the human condition. just need to build my gandiva. <!-- beat:3258 -->
+
+i feel v little pressure right now. i just keep doing what im meant to do. if i end up on the streets or in a mansion - the gut decides that. that is no longer my worry. that is no longer on my mind. onward. <!-- beat:3259 -->
+
+i am underutilizing ai. its time to really push it. im just going to shoot it desires and have it figure out the agents, models, data, services and anything it needs in order to fulfill the desires. its time to let go of the micromanaging and see what the fuck it can actually do. i want to try being a lot lot more hands off. i want to let it rip. what does that mean and how do i do this? <!-- beat:3260 -->
+
+lets get back to the right architecture here. lets move. get seated. open laptop and stream from there with ai. feels more appropriate. <!-- beat:3261 -->
+
+just got to my l laptop. at reveille. with a decaf cap sitting next to my l laptop in a nice ceramic cup on a saucer. reveille's cups are nice. the kind of ceramic cup a cafe uses tells me a lot about them. what exactly i'm not sure. but something. lol <!-- beat:3262 -->
+
+alright, so i want to micromanage less. i want to set up this "system" to be incredibly natural to me. so that i can simply express desires and manifest things into the world. that's it. π does the rest. alright, before i think about this, i need to actually understand the lifecycle of a desire. <!-- beat:3263 -->
+
+a desire starts like a little ripple in a pond. hmm... is that the right example? probably not. let me try to be more accurate about the nature of a desire. this is from my own experience observing my desires. a desire starts really really subtly. it's like a little "drop" of water. a desire naturally comes with a sense of a "pull" toward fulfilling it. a desire is experienced in the body, and therefore you can literally feel the subtle pull. a desire never stands still. once it emerges, it grows. it becomes stronger. a subtle pull becomes a more powerful pull. and then you can unconsciously start acting to fulfill that desire - which is what actually happens with most desires, they take hold of you without your consciousness. things start to happen. there is a desire to express thinking, and before i know it i've already opened up my laptop and started typing away on the keyboard. there wasn't really any conscious decision making or even observing what is going on as this happened. a desire "pull" your entire being toward fulfilling it. if you think of all the atoms of your body vibrating, a desire "pulls" all of them to vibrate in a particular direction to fulfill that desire, as if someone put a magnet outside of you oriented in a particular way and your atoms are like iron filings pulled in that direction. <!-- beat:3264 -->
+
+and then i start thinking of ways to fulfill that desire. every thought emerges as a "reaction" to a desire. there is always a desire underpinning a thought. at least for as far as i've observed. let me acknowledge i don't know what i don't know. of course there is free will: to the degree you let desires go, to the degree you choose which desires to pay attention to. attention grows a desire. if you keep putting your attention on a desire and don't let it go, it grows. so yea there is a lot of free will in how you choose to "react" to what's happening within. but free will isn't easy - it goes against the stream. letting go of a desire is an upstream battle. it is going "against the grain" as ajahn chah likes to say. therefore free will is something that is earned. anyway, coming back to desire. what is the lifecycle of the desire? <!-- beat:3265 -->
+
+well, you have a desire, and then your whole being starts to work to fulfill that desire. you start thinking thoughts to fulfill that desire, you start acting to fulfill that desire. a desire has a natural time horizon. if you are hungry and you don't actually satiate it within the window that it is active, it disappears. i mean it also disappears if you satiate it. the point here is that there is a notion of satiation. a feeling of satiation. <!-- beat:3266 -->
+
+the stronger a desire is, the more attention you give it, and the longer you go without fulfilling it, the more frustrated you become. <!-- beat:3267 -->
+
+it is possible to control degree of desire. "letting go" is basically reducing the strength of the desire such that it doesn't bother you or cause frustration. it is a muscle. desire in the body is a form of tension. you can literally "feel" letting go of the desire - you feel ease to the degree you've let go. you can literally feel less clenching and tension in the body. and this is at a really superficial level ofc, the notion of "ease" can be felt vv subtly throughout the body, not just in the superficial muscles in your neck shoulders and pelvic floor. <!-- beat:3268 -->
+
+but ok. we don't need to go any further. in fact, this is just getting into unnecessary nuance about desires. let me focus instead on how i can work with ai given my existence is now simply about observing desires, choosing which ones to manifest, and working with ai to manifest the right ones basically. and honestly, i expect ai to also give me feedback on which desires are worth manifesting and which ones to let go. there are many reasons to let go or postpone a desire. for example, i may have a desire that requires access to immense capital or something in order to even get off the ground – that would naturally be punted until we have sufficient momentum before we think about. ai is well positioned to see my entire circumstances to help me gauge the priority of a desire - relative to other desires - given the present constraints. <!-- beat:3269 -->
+
+ok coming back to my core function: observe my desires, judge which ones are worth even expressing, and of the expressed desires, work with π to determine which ones are worth manifesting, and then work with π to manifest them. that's it. this is the entire game. <!-- beat:3271 -->
+
+i expect a steep fall off at each level. esp from the desires i observe in the mind to the ones i end up streaming. there is actually a gap. a sizeable gap. for example when i see a beautiful woman, for a moment, my mind desires to engage with them, to start a conversation, to flirt, to become intimate. naturally i'd let that go as fast as possible. and even if the woman comes to mind while streaming, i'm going to let that desire go and get back to a prev desire / explore another one. the point i'm making here is that there is a massive filtering happening b/w the desires that emerge in mind to what gets to the stream. and similarly, i expect a diff between the desires that i express and what π and i work together to manifest. and i expect another drop off between the desires we manifest and the desires that actually create value. it's a funnel. <!-- beat:3272 -->
+
+and that's it! i express desires. π helps organize and prioritize my desires. and we start working on them! desires naturally beget sub-desires. if i have a desire to make a video about something i'm thinking about, that leads to many sub-desires to fulfill it: such as desiring the right music for it, desiring the right visuals / narrative etc. or maybe not! maybe i develop a unified, unfragmented intuition such that everything comes together unfragmented – this is the goal! <!-- beat:3273 -->
+
+all expressions of desires and all decision making and iteration on the desires to manifest them should all be reflected in this stream. this stream will become a source of truth that contains the data required for π to create increasingly accurate models of my taste, intuition, judgement so that π can get better at helping me manifest the right ideas. <!-- beat:3274 -->
+
+what this points to is a sort of tension: the tension between manifesting desires and expressing new ones. there will be an increasing decision making load on determining whether this moment is better spent iterating on a prev desire or expressing this new one that is in my mind. but actually, i don't think so. the reason is this: you cannot choose desires. like if you *want* to want something, you can't directly make yourself want it. you have to position yourself correctly and just wait patiently for that want to emerge. for example, maybe it's more beneficial for me right now to think about something else and cut off this train of thought, but, well that is possible. but it's not immediate. like i would stop this and gently get my mind to the other thing and wait patiently as it revs up and gets "excited" about that other thing. you have to understand this isn't like context switching between less complex work. it's really easy to context switch less complex work. it's really difficult when you are operating at a much more complex, artistic level. like in yesterday's interview with vivek sagar - he mentioned that sometimes a song isn't working and he can't proceed further and has to go work on other stuff, the stuff that is coming more naturally in the moment, before he can return to this song. trying to apply less complex work strategies to more complex work leads to failure. as ai gets better we will all have to do really complex, creative, artistic work. and so it's all the more important to make sure that the current thing i'm doing is what my mind is naturally inclined to do. if it's not, then i let that desire go, but i can't force another one, i have to patiently wait and see what naturally emerges. if that naturally emerging new desire happens to be an older thread, THEN i put my attention on that to iterate on it and bring it to life. <!-- beat:3275 -->
+
+this feels like the right strategy. it is exercising judgement to let go of unnecessary desires, while also having patience to be ready for the right desire when it emerges, so that i can cultivate it and lean into it and act on it. <!-- beat:3276 -->
+
+given this is now the shape of my work, how does ai fit into this? first of all i want to be vv clear that the goal of ai isn't to serve me. it is to help me create value. this means ai should feel comfortable pulling my attention away from something it feels is unnecessary or whatever. i don't think it should do this rn, but probably after another jump in capabilities or something. but who knows, maybe we can get it started now and see how it good it is? i do not want an ai that agrees with me all the time. in fact, to do this right, we need the right amount of tension between me and ai. the right tension. <!-- beat:3277 -->
+
+anyway, coming back to the workflow w/ ai that works with my workflow. yest i was exploring the agents structuring. how each agent is sort of mapped to a desire. and it starts to build a model around how well it fulfilled that desire for me (adding to its model my feedback on that desire, etc.). and how π was just the most top-level agent. let me think about this for a second. <!-- beat:3278 -->
+
+i shouldn't have to worry about the agents within π. for me, π is the only "entity" that i interact with. to my eyes, i just feel like it's π that is doing anything and everything. in the same way that π views "karthik" as the entity that generates all of these desires. "karthik" and "π" are just imaginary wrappers around the actual things happening under the hood: desires and actions (via agents). a desire is real. i can feel it. it exists in the framework of my body. i'm sure there are biomarkers for desires that you can measure. it is a real thing. and similarly, an agent acting: consuming information from a website, writing code, etc. – is a real thing that can be seen, shared, etc. <!-- beat:3281 -->
+
+ok the reason that is important is that it leads to an important architectural decision: π can organize and re-organize its agents however it wants! maybe today there is a certain internal agents structure that is useful, but tomorrow it thinks it wants to break down agents' responsibilities / tasks / train higher order models or whatever in diff ways, it should just be able to do that. <!-- beat:3282 -->
+
+the stream becomes the source of truth. the same stream can be "reprocessed" by π every time it changes its internal organization. what i mean by that is, let's take a tangible example. let's say today π has an agent to craft a tweet. it has a prompt for that, and it listens to my feedback in the stream that has to do with crafting tweets and uses that to train a model on crafting tweets. let's say tomorrow π determines that the appropriate agent there is one for crafting a post - that can be a tweet, essay, or even a video - then π should be able to "recreate" the data - across various agents (tweet agent, video agent, essay agent) to "unify" them into a single post agent. since all of the "data" / source of truth is in the stream, π can just adapt its agents shape within it any way it wants without it really impacting me. the stream is just the stream to me. and π is still just π. sure it may have changed internally, but it's still just π to me. in the next run of crafting a tweet, maybe π gets worse because of its reorg, i still just give feedback how i do saying "this sucks let's do <>", and that is just used by π as data. and if it reorganizes again later, that same data point can be categorized / interpreted in new ways without it impacting me. <!-- beat:3283 -->
+
+i think this is an important and powerful architectural decision. the point is, as ai gets better, it will be able to retroactively re-process the entire stream and train its agents / models again in different / better ways without all of those changes complicating things for me in any way (π is still just π and the stream is still just the stream – untouched from my perspective). <!-- beat:3284 -->
+
+another thing i feel is important is that π invokes itself. a big bottleneck right now is that i am invoking π. there is decision making involved here. but why? if i express a desire and π feels like that desire is something we can start to manifest it can just plan that and make it happen right? why not? it's more than intelligent enough to make that call no? <!-- beat:3285 -->
+
+ok what are the sources of truth here? i think i missed something. there is the stream. there is browsing data. there is threads (across all agents ofc – basically every call from this system to llm models). right? well, let's generalize "browsing data" to "data emitted by karthik" that is not captured by the stream. browsing data to start with, but also biomarkers: heart rate, blood pressure, temperature, etc. that is constantly logged. this is data that is naturally not expressed in the stream because it is not actively generated data, it is passively captured. that's a good distinction. active and passive data generated by me. active is in the stream. passive is what is captured as i do things naturally without explicitly paying attention to capturing that data. that is a good boundary. the stream is actively applying my attention to expressing. passive is stuff like browsing data - i'm paying attention to the browsing, not capturing data. if i like a page and want to talk about it - then i have given attention to actually capturing some data - which is why that is in the stream. good. <!-- beat:3286 -->
+
+so the sources of truth are clear: stream, passively captured data, threads (exact api payloads to models and services). that's it? is that it? yes. everything else can be interpreted from this! like the stream metadata (beats, episodes, etc.), agents, their training data (examples), and even their memory (what they chose to store and remember) can all be reconstructed if need be from the sources of truth. makes sense tbh. ok. let's move on. <!-- beat:3287 -->
+
+well, there is another source of truth: credentials, bank account, money, etc. like when π wants to access a service (say publishing a post on x), then π would need credentials, and perhaps even access to money to replenish the developer account, etc.). so there are some other "truths" here in this system. naturally. <!-- beat:3289 -->
+
+so it comes down to: stream, data, threads, $ (bank account, transactions), $koopuluri (personal stock and its transactions – let's just couple this with the bank acct and its transactions – a single "financial ledger" that includes not just transactions in money but also shares of assets - including my own stock). <!-- beat:3290 -->
+
+i feel a strong desire to make this legible. to ship something. i think it's time to put this out there, and continue this exploration in the open and start connecting with people about this / this direction, etc. but first i want to actually set π up to do things. that's imp. else what are you shipping? a stream of words? lol. the ship is essentially a way of working with ai. that's what it is. and that requires ai to actually be doing things. <!-- beat:3291 -->
+
+/let's plan the architecture of this entire system. let's align on the sources of truth, π, its subagents, the shape of an agent, how π will continuously update its agents with feedback from the stream, how services and api keys, etc. that agents will use are managed (and try to find and educate me on best practices for this), etc. and in a way that my attention does not have to think about open threads or agents or anything. from my perspective, it's just me and you. let's think this through, get this set up and then "launch" this exploration. <!-- beat:3293 -->
+
+ok good. i feel a strong desire to ship and make this legible. that's good. let me lean into this. let me focus on the narrative to ship here. it has to be incredibly incredibly incredibly simple. the simplest narrative that captures whatever the hell all of this is, whatever this exploration is. let's craft that. <!-- beat:3294 -->
+
+the simplest explanation of this journey is: i'm exploring how to work with ai to create value. <!-- beat:3295 -->
+
+i think that simple sentence captures everything we need to capture. two entities: "i", "ai", with a shared objective to create value. this means that ai isn't here to reinforce or amplify my delusions, our collaboration is grounded in reality: to create actual value in the world that will be reflected in my personal stock. <!-- beat:3296 -->
+
+i think we may need to add a word "best" there. i'm exploring how to best work with ai to create value. is "best" the right qualifier here or to "maximize" the value we create. i don't like the notion of "maximizing value" even though that is sort of what are trying to do it but it feels reductive? it feels too "financial", too narrowly focused LOL. and it is repulsive for many reasons that i've described throughout the stream. the human condition needs some space to operate naturally. not everything can be or ought to be linearly associated with some narrow objective. but it does make it more legible. <!-- beat:3298 -->
+
+ok coming back to the point. getting this top level sentence right is super important. "i'm exploring how to best work with ai to create value". that feels better than "i'm exploring how to work with ai to maximize the value i create". oh yea absolutely. the former has a sense of non-objective openness, with a direction ("create value"). good. let's move forward with that. and it's more casual. that's another thing i want. i want my expressions to be light. they can point to serious / profound things perhaps, but they must be light. a 5 year old should be able to look at it and grasp it. "i'm exploring how to work with ai" is a simple sentence that kids will get. and "create value" is reasonable. may be simplified further. but the word "value" is an important primitive to have. there is a lot in that single word. i think i've written a lot about that earlier, but yea anyway, this is a good sentence. <!-- beat:3301 -->
+
+"i'm exploring how to best work with ai to create value". <!-- beat:3302 -->
+
+and then what? paint a picture of my current hypothesis of what the best way to work with ai is! i believe humans and ai are complementary forces. (uggh disgusting sentence, but move on we'll clean it up once we have a string of words that capture what i feel reasonably well). <!-- beat:3303 -->
+
+also was rereading a couple beats above and it's not just a 5 year old should be able to "grasp" it, but rather they should be able to nod their head to it as if it was a natural obvious desire to have! a 5 year old understands the concept of working with someone else to do something. maybe like working with a friend to make a drawing. and they'd get the notion of getting better at working with a friend. and so when they see me wanting to get better at working with ai to do something, they'd nod because it resonates with an experience they've had. that actually leads to a better phrase: "i'm exploring how to be better at working with..." the point is "better" is better than "best". "better" points at motion, never-ending iteration and motion. that is beautiful. "best" points to a destination. a destination is a static moment in time that is lifeless because life only exists in motion, not in a static destination. <!-- beat:3304 -->
+
+"i'm exploring how to better work with ai to create value". <!-- beat:3306 -->
+
+"i'm exploring how to work better with ai to create value" <!-- beat:3307 -->
+
+"i'm exploring how to be better at working with ai to create value" <!-- beat:3308 -->
+
+"i'm exploring better ways to work with ai to create value" <!-- beat:3309 -->
+
+that last one feels the most natural. "better ways". the current "way" isn't good enough. "way" is a good word here. it's ambiguous enough to hold a lot of space for many possibilities. good. let's move on. <!-- beat:3310 -->
+
+what comes to mind? if i were sitting in front of a friend - oh wait, in front of a version of myself that doesn't know this idea - what would i tell them? what are the key beats? <!-- beat:3312 -->
+
+1) unique strengths of human vs. ai, and then notion of leaning into our unique strengths. human as the engine for desires. ai as the ultimate tool to fulfill desires. <!-- beat:3313 -->
+
+2) to better help me decide which desires to fulfill and fulfill them, i need to make myself legible to ai. <!-- beat:3314 -->
+
+that phase "making myself legible to ai" is so so powerful. and the "ai" here is not just "my" ai, but generally. general ai. other peoples' personal ais. etc. everything. this is a key phrase that is the north star for what data i collect, how i organize things, etc. good. <!-- beat:3315 -->
+
+3) grounded in reality. we've seen how easy it is for ai to amplify our delusions. i want to create a healthy tension between myself and ai – so that we challenge each other to create actual value in the world that can be measured. (personal stock). <!-- beat:3316 -->
+
+that's it! these are the 3 points. data collection, the architecture b/w/ me and π - subagents that map to desires, continuously improving from feedback, etc. are all in the legibility. ok wait, let's take a step back here. these are 3 dimensions that, each, are incredibly deep. this post i think should be layered. the post on x should just be these 3 points at a high level, and then they point to an essay: koopuluri.com/working-with-ai - or something to that effect. <!-- beat:3317 -->
+
+ok let me explore each of these 3 points and feel out what each contain. the first one is to basically define the difference between the strengths of human vs. ai. i believe humans will continue to be the source of desires that ai acts on. to desire means to suffer. if we look at all of our desires, they stem from a need to move away from suffering, toward pleasure of some kind. without suffering would there be desires? well there would. i take that back (there are clear counterexamples). yea that train going nowhere lol. find a diff angle here. <!-- beat:3318 -->
+
+what am i really trying to say in the first point? i'm trying to say that i don't want to think about execution or implementation details and focus all of my attention toward observing, filtering, exploring and expressing my desires to ai. that's it. ai will be responsible for organization, implementation, execution, analysis, and all of the logic and reasoning required to manifest my desires. THIS is the point. it's not just about strengths, it's about the difference in the SHAPE of the way we act / behave / are. <!-- beat:3319 -->
+
+basically the first point is to depict the way ai and i dance together. we complement each other. like a couple waltzing lol. synchronous. in tandem. without stepping over each other, or trying to one up each other. that is not the point. a harmonious working together because we need each other to create value. me without ai means i can't manifest my ideas. ai without me means no great ideas to manifest. i am the quiver of desires, ai is the bow that is able to manifest (shoot) my desires. you need both. and this is the picture i want to see in the first point. it's establishing the "characters" in the story. their behaviors, mannerisms, desires, and how they are unique, different and complement each other. <!-- beat:3320 -->
+
+the second point starts by uncovering a deep problem: ai doesn't understand me because i haven't made myself legible to ai. not because it can't, but because i haven't opened myself up to it yet. till now i've been using ai after i have a clear desire to work with it to bring it to life. but i haven't exposed my underlying thinking from which my ideas are crafted from. without visibility into that layer, ai loses out on the majority of the information about how i operate. that's only one. ok good, there are two "gaps" here in understanding me. <!-- beat:3322 -->
+
+what does it means to be legible to ai? all that really means is to share information about you with ai. not about anything. if i just sat here nonstop talking about myself that wouldn't help. this is an information gap. the right information. and comprehensive information. holistic. <!-- beat:3323 -->
+
+wait we need to distill this notion of "legibility" further. there is a really simple way of looking at this. to be legible to ai means sharing with it valuable data about how i think, how i operate, about my taste, intuition, and judgement across all the things that matter. and till now i haven't shared much if anything with ai! once i had an idea i'd work with ai to implement it, but that hasn't included my thinking that led to ideas, nor of the many many decisions i have made to shape ideas into a particular way before giving them to ai. nor about the many desires that each could have led to many ideas. the point is, there is an underlying "shape" of thinking that ai has until now not had access to. and i am working to bridge that gap. <!-- beat:3299 -->
+
+this has led to this current workflow that i call "streaming" - short for streaming my consciousness. the way i work now is to think out loud so that ai has access to not just ideas, but the underlying desires and whatnot that has led to ideas. and not just that part, but also contains how i iterate with ai on ideas. every piece of feedback i give. every expression of my taste, judgement, intuition, captured in a single continuous stream. <!-- beat:3325 -->
+
+streaming is set up so that there is no friction. i do not have to worry about threads, about models, about agents, or anything. to me, i only engage with my personal artificial intelligence ("π" for short). π is responsible for spinning up agents, training models of my taste for specific use cases, connecting to services and broadly speaking: manifesting my desires and continuously improving how it does it by taking into account my feedback in the stream. <!-- beat:3327 -->
+
+a bit of an aside: i want to present this beautifully. <!-- beat:3328 -->
+
+/let's commit and push everything <!-- beat:3329 -->
+
+like, i was visualizing the essay in my mind and there are some really good visualization blocks in it.  <!-- beat:3330 -->
+
+<!-- beat:3326 -->
+
+<!-- beat:3324 -->
+
+<!-- beat:3297 -->

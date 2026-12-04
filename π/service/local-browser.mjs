@@ -85,8 +85,13 @@ export class LocalBrowser {
   async showInChrome(url) {
     await this.prepareProfile();
     const child = spawn(chromeExecutable, ['--user-data-dir=' + this.profile,
+      '--remote-debugging-address=127.0.0.1', '--remote-debugging-port=0',
       '--no-first-run', '--no-default-browser-check', url], {stdio:'ignore', env:browserEnv(), detached:true});
     await once(child, 'spawn');
+    this.launchProcess = child;
+    child.once('exit', () => {
+      if (this.launchProcess === child) this.launchProcess = undefined;
+    });
     child.unref();
   }
   login(site, thread) {
@@ -108,39 +113,52 @@ export class LocalBrowser {
     this.manual = undefined;
     return true;
   }
-  async endpoint() {
+  async endpoint(signal) {
     const file = path.join(this.profile, 'DevToolsActivePort');
     const contents = await fs.readFile(file, 'utf8').catch(error => {
       if (error.code !== 'ENOENT') throw error;
       return '';
     });
-    const [port, socketPath = '/devtools/browser'] = contents.trim().split(/\r?\n/);
-    if (/^\d{1,5}$/.test(port) && Number(port) > 0 && Number(port) <= 65535 &&
-        /^\/devtools\/browser(?:\/[a-zA-Z0-9-]+)?$/.test(socketPath)) return 'ws://127.0.0.1:' + port + socketPath;
+    const [port, socketPath] = contents.trim().split(/\r?\n/);
+    if (!/^\d{1,5}$/.test(port) || Number(port) < 1 || Number(port) > 65535 ||
+        !/^\/devtools\/browser\/[a-zA-Z0-9-]+$/.test(socketPath)) return;
+    const host = '127.0.0.1:' + port;
+    const address = 'ws://' + host + socketPath;
+    // The file can survive a crash. Require the live listener to identify the
+    // same browser before attaching, even if another Chrome has reused its port.
+    const timeout = AbortSignal.timeout(1000);
+    try {
+      const response = await fetch('http://' + host + '/json/version', {
+        redirect:'error', signal:signal ? AbortSignal.any([signal, timeout]) : timeout,
+      });
+      if (response.ok && (await response.json()).webSocketDebuggerUrl === address) return address;
+      await response.body?.cancel();
+    } catch { signal?.throwIfAborted(); }
   }
   async connect(signal) {
     if (this.context) return;
-    // Chrome writes this endpoint inside the profile the writer enabled.
-    let address;
-    if (await this.profileInUse()) address = await this.endpoint();
-    else {
-      await this.showInChrome('about:blank');
-      for (let attempt = 0; attempt < 20; attempt++) {
-        await delay(100, undefined, {signal});
-        if (await this.profileInUse() && (address = await this.endpoint())) break;
-      }
-    }
-    if (!address) {
-      await this.showInChrome('chrome://inspect/#remote-debugging');
-      return 'In π’s Chrome window, enable “Allow remote debugging” on the page I opened. Leave Chrome open and reply done. When Chrome asks to allow the connection, choose Allow.';
-    }
+    const deadline = Date.now() + 20000;
+    let launched = false;
     let browser;
-    try {
-      browser = await chromium.connectOverCDP(address,
-        {noDefaults:true, timeout:30000});
-    } catch {
-      return 'Chrome did not connect. In π’s Chrome window, check chrome://inspect/#remote-debugging, then reply to retry and choose Allow when Chrome asks.';
+    while (Date.now() < deadline) {
+      signal?.throwIfAborted();
+      if (await this.profileInUse()) {
+        const address = await this.endpoint(signal);
+        if (address) {
+          try {
+            browser = await chromium.connectOverCDP(address, {noDefaults:true, timeout:Math.min(5000, Math.max(1, deadline - Date.now()))});
+            break;
+          } catch { signal?.throwIfAborted(); }
+        }
+      } else if (!launched && !this.launchProcess) {
+        await this.showInChrome('about:blank');
+        launched = true;
+      }
+      await delay(250, undefined, {signal});
     }
+    if (!browser) return await this.profileInUse()
+      ? 'π’s Chrome window is open but its local connection is unavailable. Save your work in that window, quit just that Chrome instance, then reply done. π will reopen its profile.'
+      : 'π’s Chrome window did not start. Check that Google Chrome can open on this Mac, then reply done to retry.';
     const [context] = browser.contexts();
     context.setDefaultTimeout(8000);
     context.setDefaultNavigationTimeout(20000);

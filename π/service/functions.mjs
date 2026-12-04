@@ -1,10 +1,10 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { createHash, randomUUID } from 'node:crypto';
+import { randomUUID } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { modelCall } from './model-call.mjs';
-import { actionFor, recentStatuses, selectedThread } from './status.mjs';
-import { atomicWrite, readJSON, stamp } from './io.mjs';
+import { actionFor, selectedThread } from './status.mjs';
+import { stamp } from './io.mjs';
 
 export function sharedWorkspaceRoot() {
   return process.env.PI_WORKSPACE_SOURCE || path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -123,54 +123,11 @@ export async function organizeThreads(agent, job, outcome) {
   await eventLog(agent, { ...link, function: 'update-thread', affectedThreadIds: [thread.id] });
 }
 
-function applyRanking(open, ranking) {
-  const remaining = new Map(open.map(card => [card.id, card]));
-  const cards = [];
-  for (const row of ranking) {
-    const card = remaining.get(row.id);
-    if (!card) continue;
-    // A changed thread keeps its current title, state and next action.
-    const sameCard = row.input === JSON.stringify(card);
-    cards.push(sameCard && row.action ? { ...card, action: row.action } : card);
-    remaining.delete(row.id);
-  }
-  return [...cards, ...remaining.values()];
-}
-
-async function statusCards(agent) {
+export async function composeStatus(agent) {
+  // trackedThreads preserves the last-edited order used by the margin and check-ins.
   const threads = await agent.trackedThreads();
   const open = threads.filter(t => t.lifecycle !== 'archived').map(t => ({ id: t.id, title: t.title,
     chatId: t.chatId, ...(t.iconSrc ? {iconSrc:t.iconSrc} : {}), human_context: t.human_context, humanContextTraceId: t.humanContextTraceId, summary: t.summary || '', state: t.status, progress: t.progress, action: actionFor(t) }));
   const closed = threads.flatMap(t => t.closures ?? []).filter(c => !agent.store.metadata.reportedClosures?.[c.closureId]);
   return { open, closed };
-}
-
-const rankingFile = agent => path.join(agent.store.pi, '.runtime/status-ranking.json');
-
-export async function refreshStatusRanking(agent) {
-  const { open, closed } = await statusCards(agent);
-  if (!open.length) {
-    await fs.rm(rankingFile(agent), { force: true });
-    return;
-  }
-  const config = await agent.status();
-  if (!config.ready) return;
-  const key = createHash('sha256').update(JSON.stringify([...open].sort((a,b) => a.id.localeCompare(b.id)))).digest('hex');
-  const file = rankingFile(agent);
-  if ((await readJSON(file, null))?.key === key) return;
-  const data = { open, closed, previous: recentStatuses(agent.store, 1)[0]?.text };
-  const advice = await judgment(agent, 'compose-status', config, data,
-    '{"open":[{"id":string,"action":string}]}. Return each supplied open ID once in descending priority.', {traceId:randomUUID()}, new AbortController().signal);
-  const cards = new Map(open.map(card => [card.id, card]));
-  const ranking = advice.open.filter(row => cards.has(row.id)).map(row => ({
-    id: row.id, input: JSON.stringify(cards.get(row.id)), action: typeof row.action === 'string' ? row.action.trim() : '',
-  }));
-  await atomicWrite(file, JSON.stringify({key, ranking}));
-}
-
-export async function composeStatus(agent) {
-  const { open, closed } = await statusCards(agent);
-  const cache = await readJSON(rankingFile(agent), null);
-  const ranking = cache?.ranking ?? recentStatuses(agent.store, 1)[0]?.open ?? [];
-  return { open: applyRanking(open, ranking), closed };
 }
