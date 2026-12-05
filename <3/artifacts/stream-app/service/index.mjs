@@ -1,3 +1,4 @@
+import { visitReader } from './browsing-visits.mjs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { previewFile } from './asset-preview.mjs';
@@ -26,7 +27,9 @@ export async function createService(root, send) {
       await store.transact(() => { if (store.metadata.beats[id]?.asset) store.metadata.beats[id].asset.preview = store.relativePath(target); });
     } catch { send({ event: 'notice', message: `Preview unavailable for ${asset.name}; the original file is retained.` }); }
   }
+  const browsingVisits = visitReader(root);
   const handlers = {
+    browsingVisits,
     ...documentActions(store),
     async load() { await client.sync(); await expandHistoricalChats(store); return { snapshot:store.snapshot(), cards: await client.openThreads(),ui:await readJSON(uiFile,{}) }; },
     async snapshot() { return store.snapshot(); },
@@ -46,7 +49,6 @@ export async function createService(root, send) {
     showThread: client.showThread,
     responseStates: client.responseStates,
     showResponse: client.showResponse,
-    recapResponse: client.recapResponse,
     async chat({chatId}) { return client.chat(chatId); },
     async replyState({source}) { return client.state(source); },
     async prompt(args) { return client.prompt(args); },
@@ -57,7 +59,7 @@ export async function createService(root, send) {
     try {
       if (!handlers[method]) throw new Error('Unknown operation');
       const value = await handlers[method](args);
-      send({ requestId, value, snapshot: ['load', 'responseStates', 'snapshot', 'readBlockDocument','saveBlockDocument', 'replyState', 'resolve', 'chat', 'models', 'focus', 'ui', 'threads', 'stop'].includes(method) || (method === 'reveal' && value === null) ? undefined : store.snapshot() });
+      send({ requestId, value, snapshot: ['load', 'browsingVisits', 'responseStates', 'snapshot', 'readBlockDocument','saveBlockDocument', 'replyState', 'resolve', 'chat', 'models', 'focus', 'ui', 'threads', 'stop'].includes(method) || (method === 'reveal' && value === null) ? undefined : store.snapshot() });
     } catch (error) { send({ requestId, error: error.message }); }
   }
   // External editors are supported; malformed/conflicting input is never overwritten.

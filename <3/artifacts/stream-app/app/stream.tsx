@@ -1,41 +1,17 @@
 'use client';
-import { useEffect, useLayoutEffect, useReducer, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { history } from '@codemirror/commands';
 import { EditorView } from '@codemirror/view';
 import { editorHistory, makeEditor, remote, sync, type EditorContext } from '../lib/editor';
 import { streamSelectAll } from '../lib/beat-selection';
-import { closeBlock, openFileOrBrowser } from '../lib/block-viewer';
+import { closeBlock, openDocument } from '../lib/block-viewer';
 import { mergeEmbeds } from '../lib/merge-embeds';
 import { identity, setIdentity } from '../lib/identity';
 import { revealDelta, snapshotEdit } from '../lib/message-scroll';
-import { marginRows } from '../lib/margin-rows';
-import type { Reply, Snapshot, StreamEvent, ThreadCard } from '../lib/types';
+import type { Reply, Snapshot, StreamEvent } from '../lib/types';
 
 type Invitation = { source: number; slot: number; follow: boolean; delivering?: boolean };
 const invitationKey = 'stream.reply-invitation';
-
-function RoutingRow() {
-  return <div className="thread-row" role="status">
-    <div className="thread-title">
-      <MarginLabel title="deciding if new / existing thread..." />
-      <span className="thread-indicator thread-spinner" aria-hidden="true" />
-    </div>
-  </div>;
-}
-
-// Only fade a title when it actually runs out of room, including on hover.
-function MarginLabel({ title }: { title: string }) {
-  const label = useRef<HTMLSpanElement>(null);
-  useLayoutEffect(() => {
-    const clip = label.current!, text = clip.firstElementChild!;
-    const measure = () => clip.toggleAttribute('data-overflow', text.getBoundingClientRect().width > clip.clientWidth);
-    measure();
-    const observer = new ResizeObserver(measure);
-    observer.observe(clip); observer.observe(text);
-    return () => observer.disconnect();
-  }, [title]);
-  return <span className="thread-label" ref={label}><span>{title}</span></span>;
-}
 
 export default function Stream() {
   const host = useRef<HTMLDivElement>(null), view = useRef<EditorView|null>(null), context = useRef<EditorContext|null>(null);
@@ -49,25 +25,6 @@ export default function Stream() {
   const scrollFrame = useRef(0);
   const [ready, setReady] = useState(false), [notice, setNotice] = useState('');
   const [dragging, setDragging] = useState(false);
-  const [rows, dispatchRows] = useReducer(marginRows, []);
-  const [sending, setSending] = useState<Invitation[]>([]);
-  // The local row appears on Enter, before even the document save. The mailbox
-  // takes over once prompt() has published its durable routing row.
-  const localRouting = sending.filter(entry => !rows.some(({ card }) => card.id === `routing-${entry.source}`));
-  const visibleRows = rows.filter(row => row.exit !== 'hidden');
-  const processing = localRouting.length + visibleRows.filter(({ card, removed }) => !removed && ['routing', 'running', 'queued'].includes(card.state)).length;
-  async function archiveThread(card: ThreadCard) {
-    dispatchRows({ type: 'archive', id: card.id });
-    try {
-      const state = view.current?.state;
-      const focusedBeatId = state?.field(identity).ids[state.doc.lineAt(state.selection.main.head).number - 1] ?? null;
-      await call('archiveThread', { threadId: card.id,
-        click: { at: new Date().toISOString(), runStateAtClick: card.state, focusedBeatId } });
-    } catch (e) {
-      dispatchRows({ type: 'restore', id: card.id });
-      error(e);
-    }
-  }
   const threadAction = useRef(false);
   async function revealSelection(target: { threadId: string } | { id: number }) {
     const cm = view.current;
@@ -75,17 +32,17 @@ export default function Stream() {
     threadAction.current = true;
     try {
       const bounds = cm.scrollDOM.getBoundingClientRect();
-      const visible = Array.from(cm.contentDOM.querySelectorAll<HTMLElement>('threadId' in target ? '.bubble-block.user' : '.bubble-block.assistant')).filter(node => {
+      const visible = 'id' in target ? Array.from(cm.contentDOM.querySelectorAll<HTMLElement>('.bubble-block.assistant')).filter(node => {
         const rect = node.querySelector('.message-text')?.getBoundingClientRect();
-        return rect && ('threadId' in target ? rect.top >= bounds.top + 48 && rect.bottom <= bounds.bottom : rect.bottom > bounds.top && rect.top < bounds.bottom);
-      }).map(node => Number(node.dataset.beat));
+        return rect && rect.bottom > bounds.top && rect.top < bounds.bottom;
+      }).map(node => Number(node.dataset.beat)) : [];
       const line = cm.state.doc.lineAt(cm.state.selection.main.head);
       const writingSlot = cm.state.selection.main.empty && !line.length
         ? cm.state.field(identity).ids[line.number - 1] : null;
       await flush();
       const revision = revisions.current.local;
-      const { first, result, slot, existing, notice } = 'threadId' in target
-        ? await call('showThread', { ...target, visible, writingSlot })
+      const { result, slot, existing, notice } = 'threadId' in target
+        ? await call('showThread', { ...target, writingSlot })
         : await call('showResponse', { ...target, visible });
       if (revision !== revisions.current.local) return;
       if (notice) { setNotice(notice); return; }
@@ -104,20 +61,7 @@ export default function Stream() {
         cm.dispatch({ selection: { anchor: cm.state.doc.line(next + 1).to } });
         cm.focus();
       };
-      revealMessage(cm, first, async () => {
-        if ('id' in target && revision === revisions.current.local) {
-          const ask = cm.contentDOM.querySelector(`.bubble-block.user[data-beat="${target.id}"] .message-text`)?.getBoundingClientRect();
-          const screen = cm.scrollDOM.getBoundingClientRect();
-          if (!ask || ask.top < screen.top || ask.bottom > screen.bottom) {
-            try {
-              const recap = await call('recapResponse', { id: target.id, result });
-              if (revision !== revisions.current.local) return;
-              if (recap != null) { revealMessage(cm, recap, focusSlot, true); return; }
-            } catch (e) { error(e); }
-          }
-        }
-        focusSlot();
-      }, first !== result);
+      revealMessage(cm, result, focusSlot);
     } catch (e) { error(e); }
     finally { threadAction.current = false; }
   }
@@ -266,12 +210,10 @@ export default function Stream() {
     const entry: Invitation = { source: id, slot, follow: true };
     setInvitation(entry);
     submitting.current.add(entry);
-    setSending(current => [...current, entry]);
     const text = content.slice(1).replaceAll('\u2028', '\n');
     const submit = submissionQueue.current.then(async () => {
       await flush();
       await call('prompt', { text, bubble: true, sourceBeatId: entry.source, slot: entry.slot, sourceText: content });
-      setSending(current => current.filter(row => row !== entry));
       if (waiting.current === entry) {
         const state = await call('replyState', { source: entry.source });
         if (state) await updateReply(state);
@@ -279,7 +221,6 @@ export default function Stream() {
       }
     });
     submissionQueue.current = submit.catch(e => {
-      setSending(current => current.filter(row => row !== entry));
       if (waiting.current === entry) setInvitation(null);
       error(e);
     });
@@ -303,20 +244,13 @@ export default function Stream() {
       if (waiting.current === entry) setInvitation(null);
     }
   }
-  async function recordVisit(url: string): Promise<number> {
-    return receive(await window.streamAPI!.openBrowser(url));
-  }
-  async function openBlock(id: number, fromStream = false) {
+  async function openBlock(id: number) {
     await flush();
     let beat = context.current?.byId.get(id);
     if (!beat) { apply(await call('snapshot')); beat = context.current?.byId.get(id); }
     if (!beat || !['document','browser'].includes(beat.kind)) return;
-    let latest = fromStream && beat.kind === 'browser' && beat.url ? await recordVisit(beat.url) : id;
-    focus(latest);
-    await openFileOrBrowser(beat, () => { leave(latest); }, async url => {
-      latest = await recordVisit(url);
-      focus(latest);
-    });
+    if (beat.kind === 'browser' && beat.url) { await window.streamAPI!.openBrowser(beat.url); return; }
+    focus(id); await openDocument(beat, () => leave(id));
   }
   async function link(href: string) {
     try {
@@ -329,8 +263,7 @@ export default function Stream() {
         if (found.status === 'live') goTo(found.beat.id);
         else setNotice(found.status === 'deleted' ? 'That beat was deleted.' : 'Unknown beat.');
       } else {
-        const id = await recordVisit(url.href);
-        await openBlock(id);
+        await window.streamAPI!.openBrowser(url.href);
       }
     } catch (e) { error(e); }
   }
@@ -360,7 +293,7 @@ export default function Stream() {
     cancelAnimationFrame(returnFrame.current);
     returnFrame.current = 0;
   }
-  function revealMessage(cm: EditorView, id: number, finish = () => {}, startAtRecap = false) {
+  function revealMessage(cm: EditorView, id: number, finish = () => {}) {
     cancelReturn();
     returnFrame.current = requestAnimationFrame(() => {
       returnFrame.current = 0;
@@ -380,7 +313,6 @@ export default function Stream() {
           const block = cm.lineBlockAt(cm.state.doc.line(index + 1).from);
           top = cm.documentTop + block.top; bottom = cm.documentTop + block.bottom;
         }
-        if (startAtRecap) return scroller.scrollTop + top - bounds.top - 48;
         const next = index + 2 <= cm.state.doc.lines ? cm.state.doc.line(index + 2) : null;
         const room = next && !next.length
           ? Math.max(writingRoom, cm.documentTop + cm.lineBlockAt(next.from).top + cm.defaultLineHeight - bottom)
@@ -445,6 +377,7 @@ export default function Stream() {
   useEffect(() => {
     if (initialized.current) return; initialized.current = true;
     let responseTimer: ReturnType<typeof setInterval> | undefined;
+    let visitsTimer:ReturnType<typeof setInterval>|undefined;
     let disposed = false, unsubscribe: (() => void)|undefined;
     if (!window.streamAPI) { setNotice('Open stream in the desktop app to use your local files.'); return; }
     void (async () => {
@@ -452,16 +385,27 @@ export default function Stream() {
         const { value } = await window.streamAPI!.call('load'); if (disposed) return;
         const snapshot: Snapshot = value.snapshot;
         base.current = snapshot;
-        dispatchRows({ type: 'sync', cards: value.cards ?? [] });
         const ctx: EditorContext = {
           beats: snapshot.beats, byId: new Map(snapshot.beats.map(b => [b.id, b])), initial: { ids: snapshot.beats.map(b => b.id), nextId: snapshot.nextId, retired: snapshot.retired },
+          visits: [], openSafari: url=>{ void window.streamAPI!.openBrowser(url).catch(error); },
           responseStates: {}, showResponse: id => { void revealSelection({ id }); },
           onChange: changed, onSelection: focus, onScroll, entered, leave, link,
-          openBlock: id => { void openBlock(id, true).catch(error); },
+          openBlock: id => { void openBlock(id).catch(error); },
           open: id => { void window.streamAPI!.openAsset(id).then(message => { if (message) setNotice(message); }); },
 
         };
         context.current = ctx; view.current = makeEditor(host.current!, ctx); setReady(true);
+        let loadingVisits=false;
+        const refreshVisits=async()=>{
+          if (disposed || loadingVisits || document.hidden) return;
+          loadingVisits=true;
+          try { const rows=await call('browsingVisits');
+            if (!disposed && JSON.stringify(rows)!==JSON.stringify(ctx.visits)) {
+              ctx.visits=rows; view.current?.dispatch({effects:sync.of(),annotations:remote});
+            }
+          } catch(e) { if(!disposed) error(e); } finally { loadingVisits=false; }
+        };
+        visitsTimer=setInterval(refreshVisits,2500); void refreshVisits();
         let refreshing = false;
         const refreshButtons = async () => {
           const cm = view.current;
@@ -483,10 +427,10 @@ export default function Stream() {
         unsubscribe = window.streamAPI!.onEvent(event => {
           if (event.snapshot) apply(event.snapshot);
           if (event.event === 'select-all' && !streamSelectAll(view.current)) document.execCommand('selectAll');
-          if (event.event === 'open-threads') dispatchRows({ type: 'sync', cards: event.cards ?? [] });
           if (event.event === 'notice') setNotice(event.message || '');
           if (event.event === 'reply-state') void updateReply(event).catch(error);
           if (event.event === 'open-beat' && event.id !== undefined) { goTo(event.id); }
+          if (event.event === 'open-safari' && event.url && waiting.current?.source === event.source && waiting.current?.follow) ctx.openSafari(event.url);
           if (event.event === 'open-block' && event.id !== undefined && waiting.current?.source === event.source && waiting.current?.follow) void openBlock(event.id).catch(error);
           if (event.event === 'return-to-stream') void closeBlock().catch(error);
           if (event.event === 'before-close') void closeBlock().then(flush).then(() => call('focus', { id: null })).then(() => window.streamAPI!.closeReady()).catch(error);
@@ -526,7 +470,7 @@ export default function Stream() {
       cancelReturn();
       for (const type of interrupts) window.removeEventListener(type, interrupt, true);
       window.removeEventListener('keydown', onSelectAll, true);
-      clearInterval(responseTimer); disposed = true; cancelAnimationFrame(scrollFrame.current); scrollFrame.current = 0; unsubscribe?.(); view.current?.destroy(); window.removeEventListener('beforeunload', beforeUnload); window.removeEventListener('resize', onScroll); initialized.current = false; };
+      clearInterval(visitsTimer); clearInterval(responseTimer); disposed = true; cancelAnimationFrame(scrollFrame.current); scrollFrame.current = 0; unsubscribe?.(); view.current?.destroy(); window.removeEventListener('beforeunload', beforeUnload); window.removeEventListener('resize', onScroll); initialized.current = false; };
   }, []);
 
   useEffect(() => {
@@ -558,39 +502,6 @@ export default function Stream() {
       void attach([...event.dataTransfer.files]);
     }}>
     <div className="window-drag" aria-hidden="true" />
-    {(visibleRows.length > 0 || localRouting.length > 0) && <nav className="thread-margin" aria-label="Open threads">
-      {processing > 0 && <div className="thread-summary" role="status" aria-label={`${processing} processing`}>
-        {processing}<span className="thread-spinner" aria-hidden="true" />
-      </div>}
-      <div className="thread-list">
-        {localRouting.map(entry => <RoutingRow key={`routing-${entry.source}`} />)}
-        {visibleRows.map(({ card, exit }) => {
-          if (card.state === 'routing') return <RoutingRow key={card.id} />;
-          const paused = card.state === 'paused';
-          const active = paused || ['running', 'queued'].includes(card.state);
-          const state = paused ? 'paused' : active ? 'working' : card.unread ? 'unread' : card.state;
-          const action = active ? 'stop' : 'archive';
-          return <div className="thread-row" key={card.id} data-state={state} data-exit={exit} inert={!!exit}
-            onAnimationEnd={event => {
-              if (event.target === event.currentTarget && event.animationName === 'thread-exit') dispatchRows({ type: 'finish', id: card.id });
-            }}>
-            <button className="thread-title" title={card.title + ' · ' + card.action}
-              aria-label={card.title + ', ' + (paused ? 'paused, waiting to retry automatically' : card.unread ? 'unread result' : card.state.replaceAll('_', ' '))} onClick={() => void revealSelection({ threadId: card.id })}>
-              {card.iconSrc?.startsWith("https://pbs.twimg.com/profile_images/") && <img className="thread-icon" src={card.iconSrc} alt="" referrerPolicy="no-referrer" onError={e=>{e.currentTarget.hidden=true;}} />}
-              <MarginLabel title={card.title} />
-              {(active || card.unread) && <span className={paused ? "thread-indicator thread-pause" : active ? "thread-indicator thread-spinner" : "thread-indicator"} aria-hidden="true" />}
-            </button>
-            <button className="archive-thread" title={action} aria-label={action + ' ' + card.title}
-              onClick={() => active ? void call('stop', { chatId: card.chatId }).catch(error) : void archiveThread(card)}>
-              <span>{action}</span>
-              <svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round">
-                {active ? <rect x="4" y="4" width="8" height="8" rx="1" /> : <path d="M2 3h12v3H2z M3.5 6v7h9V6 M6.5 8.5h3" />}
-              </svg>
-            </button>
-          </div>;
-        })}
-      </div>
-    </nav>}
     <div ref={host} className="editor-host" onClick={event => { const element = (event.target as HTMLElement).closest<HTMLElement>('[data-beat]'); if (element?.dataset.beat) focus(Number(element.dataset.beat)); }} />
     {!ready && <div className="opening">{notice || 'opening your stream…'}</div>}
     {away && <button type="button" className="return-to-latest" aria-label="Return to latest beat" title="Return to latest beat" onClick={returnToLatest}>↓</button>}

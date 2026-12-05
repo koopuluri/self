@@ -31,6 +31,14 @@ test('runtime state, dependencies, symlinks and traversal cannot expose files', 
   assert(![...files.keys()].some(name => /secret|\.env|node_modules|leak|\.ghost/.test(name)));
   assert.equal(readDocument('../outside.md', root), null);
 });
+test('passive browsing is not a public document, media source or directory listing', t => {
+  const { root, write } = fixture(t);
+  write('<3/data/browsing/2026-12/visits.json', '{}');
+  write('<3/data/browsing/page.png', 'image');
+  const { files, directories } = inventory(root);
+  assert.equal([...files.keys(), ...directories].some(name => name.startsWith('<3/data/browsing')), false);
+  assert.equal([...pageEntries(root).keys()].some(route => route.startsWith('/%3C3/data/browsing')), false);
+});
 test('relative links, README links and symbol/space paths resolve', t => {
   const { root } = fixture(t);
   assert.equal(resolveLink('<3/README.md', 'stream/notes/', root), '/%3C3/stream/notes');

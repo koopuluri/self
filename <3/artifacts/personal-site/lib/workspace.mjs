@@ -29,6 +29,8 @@ export function inventory(root = workspaceRoot) {
       if (excluded.has(name) || (name.startsWith('.') && !(relative === '' && name === '.agents'))) continue;
       if (/\.(?:pem|key|p12|pfx|tsbuildinfo)$/.test(name) || /^(?:credentials|secrets)(?:\.|$)/i.test(name)) continue;
       const source = relative ? `${relative}/${name}` : name;
+      // A passive browsing capture is not a reviewed workspace document. Skip the whole subtree.
+      if (source === '<3/data/browsing') continue;
       if (/^π\/(?:threads|logs)\/(?!README\.md$)|^π\/chats\/[^/]+\.json$/.test(source)) continue;
       if (entry.isSymbolicLink()) {
         // While the pinned writer is running, the new index follows its saves.

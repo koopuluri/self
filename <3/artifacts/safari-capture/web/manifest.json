@@ -1,0 +1,10 @@
+{
+  "manifest_version": 2,
+  "name": "Stream Browsing",
+  "description": "A local record of foreground Safari visits for Stream.",
+  "version": "1.0.0",
+  "permissions": ["nativeMessaging"],
+  "incognito": "not_allowed",
+  "background": {"scripts": ["background.js"], "persistent": false},
+  "content_scripts": [{"matches": ["http://*/*", "https://*/*"], "js": ["extract.js", "capture.js"], "all_frames": false, "run_at": "document_idle"}]
+}

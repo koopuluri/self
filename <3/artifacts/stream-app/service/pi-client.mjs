@@ -126,7 +126,6 @@ export async function piClient(store, send) {
     const candidate = store.beat(writingSlot) ?? store.beats.at(-1);
     const slot = candidate?.text === '' && store.metadata.beats[candidate.id].kind === 'text' ? candidate : null;
     return {
-      previous: slot ? store.beats[store.beats.indexOf(slot) - 1] : store.beats.at(-1),
       slot: () => slot?.id ?? store.beats.at(-1).id,
       insert(reference, details) {
         if (!slot) return store.insertBlock(reference, 'bubble', details);
@@ -214,35 +213,6 @@ export async function piClient(store, send) {
     for (const id of responseCache.keys()) if (!keep.has(id)) responseCache.delete(id);
     return states;
   }
-  function recapText(card, ask) {
-    const title = card?.title?.trim().toLowerCase() || 'thread';
-    const redacted = store.metadata.beats[ask?.sourceBeatId]?.redacted;
-    const reminder = !redacted && ((ask?.traceId && ask.traceId === card?.humanContextTraceId && card.human_context) || (ask?.text && `you wrote: “${ask.text}”`));
-    return `${title} recapped: ${reminder || (redacted ? 'saved request' : card?.summary || 'latest thread activity')}`;
-  }
-  function placeSelection(c, card, askIndex, replyIndex, writingSlot, visible, reuse) {
-    const placement = threadPlacement(writingSlot);
-    const previous = placement.previous;
-    const adjacent = store.metadata.beats[previous?.id];
-    const reference = '[chat with π](../../π/chats/' + c.id + '.md)';
-    const bubble = (text, source) => placement.insert(reference, { chatId: c.id, author: 'π', bubble: { role: 'assistant', source, text } });
-    if (reuse && adjacent?.chatId === c.id && adjacent.messageIndex === replyIndex && adjacent.bubble?.role === 'assistant' && !adjacent.redacted && previous.id !== placement.slot()) {
-      adjacent.replyChatId = c.id;
-      const recap = store.beats[store.beats.indexOf(previous) - 1];
-      const prior = store.metadata.beats[recap?.id];
-      const first = prior?.chatId === c.id && prior.bubble?.source === 'thread-recap' ? recap.id : previous.id;
-      return { first, result: previous.id, slot: placement.slot() };
-    }
-    const ask = c.messages[askIndex];
-    let first;
-    if (!(adjacent?.chatId === c.id && adjacent.bubble?.role === 'user' && adjacent.messageIndex === askIndex && !adjacent.redacted && visible.includes(previous.id))) {
-      first = bubble(recapText(card, ask), 'thread-recap');
-    }
-    const result = replyIndex >= 0 ? displayMessage(c, replyIndex, fields => placement.insert(reference, fields))
-      : bubble([card.state.replaceAll('_', ' '), card.action].filter(Boolean).join(' · '), 'system-status');
-    store.metadata.beats[result].replyChatId = c.id;
-    return { first: first ?? result, result, slot: placement.slot() };
-  }
   async function showResponse({ id, visible = [] }) {
     const hit = await responseFor(id, await rawCards(), new Set());
     if (hit?.notice) return { notice: hit.notice };
@@ -261,27 +231,7 @@ export async function piClient(store, send) {
       return { first: result, result, slot: placement.slot() };
     });
   }
-  // Only the renderer knows whether the original ask still fits after the scroll.
-  async function recapResponse({ id, result }) {
-    const cards = await rawCards();
-    const hit = await responseFor(id, cards, new Set());
-    if (!hit?.c) return null;
-    const { c, index } = hit;
-    return store.transact(() => {
-      const source = store.resolve(id).beat, reply = store.resolve(result).beat;
-      if (source?.id !== id || source.redacted || source.chatId !== c.id || reply?.id !== result ||
-          reply.redacted || reply.chatId !== c.id || reply.messageIndex !== index) return null;
-      const pos = store.beats.findIndex(b => b.id === result), previous = store.beats[pos - 1];
-      if (!previous) return null;
-      const prior = store.metadata.beats[previous.id];
-      if (prior.chatId === c.id && prior.bubble?.source === 'thread-recap' && !prior.redacted) return previous.id;
-      const text = recapText(cards.find(t => t.chatId === c.id), c.messages[source.messageIndex]);
-      return store.insertBlockAfter(previous.id, store.beat(result).text, 'bubble', {
-        chatId: c.id, author: 'π', bubble: { role: 'assistant', source: 'thread-recap', text },
-      });
-    });
-  }
-  async function showThread({ threadId, visible, writingSlot }) {
+  async function showThread({ threadId, writingSlot }) {
     const card = (await rawCards()).find(t => t.id === threadId);
     if (!card) throw new Error('This thread is no longer open.');
     if (card.source !== undefined) {
@@ -306,7 +256,16 @@ export async function piClient(store, send) {
     const latest = lastResponse(c);
     const active = ['running', 'queued', 'paused'].includes(card.state);
     const index = !active && latest.ask === lastUser ? latest.index : -1;
-    return store.transact(() => placeSelection(c, card, lastUser, index, writingSlot, visible ?? [], false));
+    return store.transact(() => {
+      const placement = threadPlacement(writingSlot);
+      const reference = `[chat with π](../../π/chats/${c.id}.md)`;
+      const result = index >= 0 ? displayMessage(c, index, fields => placement.insert(reference, fields))
+        : placement.insert(reference, { chatId: c.id, author: 'π', bubble: {
+          role: 'assistant', source: 'system-status', text: [card.state.replaceAll('_', ' '), card.action].filter(Boolean).join(' · '),
+        } });
+      store.metadata.beats[result].replyChatId = c.id;
+      return { first: result, result, slot: placement.slot() };
+    });
   }
   async function prompt(args) {
     const { sourceBeatId:source, sourceText, text } = args;
@@ -334,13 +293,13 @@ export async function piClient(store, send) {
         }
         Object.assign(store.metadata.beats[source],{kind:'bubble',author:'user',bubble:{role:'user',text}});
         if (filepath) opened = store.insertBlockAfter(source, '[' + filepath + '](../../' + encodeURI(filepath).replaceAll(')', '%29') + ')', 'document', { filepath });
-        if (url && !link) opened = store.insertBlockAfter(source,'['+url+']('+url+')','browser',{url});
         if (edited) {
           if (operation === 'clear') store.deleteBeat(edited.id);
           else Object.assign(store.metadata.beats[edited.id],{redacted:operation === 'redact',redactedAt:operation === 'redact' ? stamp() : null});
         }
       });
       if (opened != null) send({event:'open-block',id:opened,source});
+      if (url && !link) send({event:'open-safari',url,source});
       if (link) send({event:'open-beat',id:Number(link[1])});
       return null;
     }
@@ -388,7 +347,7 @@ export async function piClient(store, send) {
           await fs.rename(path.join(box,'out',file),path.join(box,'applied',file));
           continue;
         }
-        let opened;
+        let safariURL;
         await store.transact(() => {
           if (source == null) {
             for (const effect of result.effects ?? []) {
@@ -415,7 +374,7 @@ export async function piClient(store, send) {
             }
             for (const effect of result.effects ?? []) {
               if (effect.kind==='chat') store.insertBlockAfter(source,'[chat with π](../../π/chats/'+effect.chatId+'.md)','chat',{chatId:effect.chatId});
-              if (effect.kind==='browser') opened = store.insertBlockAfter(source,'['+effect.url+']('+effect.url+')','browser',{url:effect.url});
+              if (effect.kind==='browser') safariURL=effect.url;
               if (effect.kind==='redact' && store.beat(effect.id)) Object.assign(store.metadata.beats[effect.id],{redacted:effect.value,redactedAt:effect.value?stamp():null});
               if (effect.kind==='open-beat') send({event:'open-beat',id:effect.id});
               if (effect.kind==='remove' && store.beat(effect.id)) store.deleteBeat(effect.id);
@@ -424,7 +383,7 @@ export async function piClient(store, send) {
           m.appliedRequest = id;
         });
         if (source != null && c && ['queued', 'running', 'paused'].includes(c.status) && c.displaySourceId !== source) handoffs.set(c.id, source);
-        if (opened != null) send({event:'open-block',id:opened,source});
+        if (safariURL) send({event:'open-safari',url:safariURL,source});
         if (source == null || result.effects?.some(e=>e.kind==='chat')) await expandHistoricalChats(store);
         await fs.rename(path.join(box,'out',file),path.join(box,'applied',file));
         if (source != null) waiting.add(source);
@@ -474,5 +433,5 @@ export async function piClient(store, send) {
     }
     throw new Error('π has not answered yet. The request is saved.');
   }
-  return { openThreads, archiveThread, showThread, responseStates, showResponse, recapResponse, syncMargin, prompt, state, sync, deliver, chat, control };
+  return { openThreads, archiveThread, showThread, responseStates, showResponse, syncMargin, prompt, state, sync, deliver, chat, control };
 }

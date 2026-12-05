@@ -3,13 +3,15 @@
 self is the personal stack: personhood (`<3/`), personal artificial intelligence (`π/`), and personal stock (`$/`). Keep its record useful for π now and later, and documentation concise.
 
 - `<3/stream/`: the live stream in `index.md`, beat metadata, shared media, and historical source records.
+- `<3/data/`: source observations of Karthik’s activity outside the stream. `<3/data/browsing/` is reserved for local browsing records; no capture or publication is implied.
 - `<3/artifacts/`: each work intended to ship sits directly here. Keep a multi-file work in its own directory.
-- `π/`: the entire personal AI system: memory, ongoing threads, new stream-app chats, models, training, evaluation, and serving. Existing source records keep their homes. Local execution logs, credentials, caches, and session state stay excluded from publication.
+- `π/agents/`: each agent owns its derived information and API; `organize-information/index/` owns the rebuildable stream index, not the stream itself. Agent briefs and callable operations live together under `π/agents/<name>/`. π itself owns shared operations. `π/host/` is private implementation for one process.
+- `π/`: the personal AI system: memory, ongoing threads, new stream-app chats, models, training, evaluation, and serving. Existing source records keep their homes. Local execution logs, credentials, caches, and session state stay excluded from publication.
 - `$/`: financial records and personal stock.
 - `tools/`: supporting helpers shared across the stack.
 - `.agents/skills/`: reusable workflows.
 
-`inbox/` is the data powering the inbox app; `communication/` holds correspondence. Inbox items can reference records elsewhere. `browsing/` records activity; `taste/` holds deliberate collections and annotations. Products live in `<3/artifacts/`; shared media in `<3/stream/assets/`.
+`inbox/` is the data powering the inbox app; `communication/` holds correspondence. Inbox items can reference records elsewhere. A browse is an observation, a deliberate annotation is expression, and an inferred taste is π’s interpretation. Preserve historical records at their existing paths. Products live in `<3/artifacts/`; shared media in `<3/stream/assets/`.
 
 Preserve source wording, authorship, annotations, and meaningful versions. Historical chats and immutable video recipes/engines are source records, never mass-rewritten to update names or paths. Use relocation support for frozen artifacts. Organization and recording do not publish anything.
 
@@ -27,7 +29,7 @@ Karthik owns the outcome; π owns the functions, skills, and prompts that delive
 
 Keep editorial comments, suggestions and alternatives in chat, never in documents or artifacts. Preserve historical transcripts and quotations.
 
-For tweets, including “craft post” and post discovery, follow `π/functions/tweet/SKILL.md`. Preview in chat; publish only after approval. Never create tweet artifacts.
+For tweets, including “craft post” and post discovery, follow `π/agents/tweet/README.md`. Preview in chat; publish only after approval. Never create tweet artifacts.
 
 ## Notebook processing
 

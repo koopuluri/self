@@ -1,7 +1,6 @@
 import { EditorState } from '@codemirror/state';
 import { EditorView, keymap } from '@codemirror/view';
 import { defaultKeymap, history, historyKeymap } from '@codemirror/commands';
-import { browserTrail } from './browser-trail';
 import type { Beat } from './types';
 
 function button(label: string, text: string, action: () => void) {
@@ -45,35 +44,9 @@ export function blockViewer(label: string, restore: () => void) {
   return viewer;
 }
 
-type Guest = HTMLElement & {
-  canGoBack(): boolean; canGoForward(): boolean; goBack(): void; goForward(): void;
-};
-
-export async function openFileOrBrowser(beat: Beat, restore: () => void,
-  navigate: (url: string) => Promise<void>) {
+export async function openDocument(beat: Beat, restore: () => void) {
   await closeBlock();
-  const viewer = blockViewer(beat.filepath || beat.url || '', restore);
-  if (beat.kind === 'browser' && beat.url) {
-    const guest = document.createElement('webview') as Guest;
-    guest.setAttribute('partition', 'persist:stream-browser'); guest.setAttribute('allowpopups', '');
-    const back = button('Back', '‹', () => guest.goBack());
-    const forward = button('Forward', '›', () => guest.goForward());
-    back.disabled = forward.disabled = true;
-    viewer.bar.insertBefore(back, viewer.title); viewer.bar.insertBefore(forward, viewer.title);
-    const changedPage = browserTrail();
-    let trail = Promise.resolve();
-    function navigated(event: Event) {
-      const { url, isMainFrame } = event as Event & { url: string; isMainFrame?: boolean };
-      if (isMainFrame === false || !/^https?:\/\//i.test(url)) return;
-      viewer.title.textContent = url;
-      back.disabled = !guest.canGoBack(); forward.disabled = !guest.canGoForward();
-      if (changedPage(url, isMainFrame)) trail = trail.then(() => navigate(url)).catch(viewer.error);
-    }
-    for (const type of ['did-navigate','did-navigate-in-page']) guest.addEventListener(type, navigated);
-    viewer.flush = () => trail;
-    guest.className = 'browser-surface'; guest.setAttribute('src', beat.url); viewer.body.append(guest);
-    return;
-  }
+  const viewer = blockViewer(beat.filepath || '', restore);
   try {
     const api = window.streamAPI!;
     const { value: record } = await api.call('readBlockDocument', { id: beat.id });

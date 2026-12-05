@@ -3,7 +3,7 @@ export type Snapshot = { beats: Beat[]; nextId: number; hash: string; retired: R
 export type Chat = { id: string; threadId: string; messages: { role: string; text: string; at: string; source?: string }[]; status: string; liveText?: string; activity?: string; canStop?: boolean };
 export type Reply = { value: any; snapshot?: Snapshot };
 export type ThreadCard = { iconSrc?: string; chatId?: string; unread: boolean; id: string; title: string; summary: string; human_context?: string; humanContextTraceId?: string; state: string; action: string };
-export type StreamEvent = { cards?: ThreadCard[]; event: string; source?: number; phase?: 'working' | 'ready' | 'done'; chatId?: string; messageIndex?: number; snapshot?: Snapshot; message?: string; id?: number; chat?: Chat };
+export type StreamEvent = { url?:string; cards?: ThreadCard[]; event: string; source?: number; phase?: 'working' | 'ready' | 'done'; chatId?: string; messageIndex?: number; snapshot?: Snapshot; message?: string; id?: number; chat?: Chat };
 declare global {
   interface Window { streamAPI?: {
     call(method: string, args?: any): Promise<Reply>;

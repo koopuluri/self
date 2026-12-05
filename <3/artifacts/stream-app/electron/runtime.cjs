@@ -30,42 +30,6 @@ function startChatGPTSignIn() {
 }
 function trusted(event) { if (event.sender !== window?.webContents || event.senderFrame !== window.webContents.mainFrame) throw new Error('Untrusted sender'); }
 function validURL(value) { const url = new URL(value); if (!['http:', 'https:'].includes(url.protocol)) throw new Error('Use an http or https URL'); return url.href; }
-const browserPartition = 'persist:stream-browser';
-function configureBrowserSession() {
-  const browsing = session.fromPartition(browserPartition);
-  browsing.webRequest.onBeforeRequest({
-    urls: ['https://koopuluri.com/stream/*', 'https://www.koopuluri.com/stream/*'],
-  }, (details, callback) => {
-    const match = /^\/stream\/(\d+)\/?$/.exec(new URL(details.url).pathname);
-    if (details.resourceType !== 'mainFrame' || !match) return callback({});
-    callback({ cancel: true });
-    void call('resolve', { id: Number(match[1]) }).then(({ value }) => {
-      if (value.status === 'live') notify({ event: 'open-beat', id: value.beat.id });
-      else notify({ event: 'notice', message: value.status === 'deleted' ? 'That beat was deleted.' : 'Unknown beat.' });
-    }).catch(e => notify({ event: 'notice', message: e.message }));
-  });
-  browsing.setPermissionRequestHandler((_webContents, _permission, callback) => callback(false));
-  browsing.setPermissionCheckHandler(() => false);
-}
-function configureGuest(guest) {
-  guest.on('will-navigate', (event, url) => { try { validURL(url); } catch { event.preventDefault(); } });
-  guest.on('will-redirect', (event, url) => { try { validURL(url); } catch { event.preventDefault(); } });
-  guest.setWindowOpenHandler(({ url }) => {
-    try {
-      void guest.loadURL(validURL(url)).catch(error => {
-        // A newer navigation or a closed viewer can cancel this load.
-        if (error.errno !== -3 && error.code !== 'ERR_ABORTED') notify({ event: 'notice', message: error.message });
-      });
-    } catch {}
-    return { action: 'deny' };
-  });
-  guest.on('did-fail-load', (_, code, message) => { if (code !== -3) window.webContents.send('stream:event', { event: 'notice', message: `Page couldn’t load: ${message}` }); });
-  guest.on('before-input-event', (event, input) => {
-    if (input.type === 'keyDown' && (input.key === 'Escape' || (input.meta || input.control) && input.key === 'Enter')) {
-      event.preventDefault(); window.webContents.focus(); window.webContents.send('stream:event', { event: 'return-to-stream' });
-    }
-  });
-}
 app.whenReady().then(async () => {
   app.setAccessibilitySupportEnabled(true);
   const canonicalRoot = await fs.realpath(root);
@@ -116,31 +80,20 @@ app.whenReady().then(async () => {
     } else notify(message);
   }).then(local => { service = local; });
   await ready;
-  window = new BrowserWindow({ width: 1100, height: 850, minWidth: 650, minHeight: 480, title: appName, backgroundColor: '#fdfdfc', titleBarStyle: 'hiddenInset', trafficLightPosition: { x: 18, y: 19 }, webPreferences: { preload: path.join(__dirname, 'preload.cjs'), webviewTag: true, nodeIntegration: false, contextIsolation: true, sandbox: true } });
+  window = new BrowserWindow({ width: 1100, height: 850, minWidth: 650, minHeight: 480, title: appName, backgroundColor: '#fdfdfc', titleBarStyle: 'hiddenInset', trafficLightPosition: { x: 18, y: 19 }, webPreferences: { preload: path.join(__dirname, 'preload.cjs'), webviewTag: false, nodeIntegration: false, contextIsolation: true, sandbox: true } });
   window.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
   window.webContents.on('will-navigate', event => event.preventDefault());
   window.webContents.on('render-process-gone', () => { rendererReady = false; });
   window.webContents.session.setPermissionRequestHandler((contents, permission, cb) => cb(contents === window.webContents && permission === 'fullscreen'));
-  configureBrowserSession();
-  window.webContents.on('will-attach-webview', (event, prefs, params) => {
-    if (params.partition !== browserPartition || params.preload || params.webpreferences ||
-        !snapshot?.beats.some(beat => beat.kind === 'browser' && beat.url === params.src) || !/^https?:\/\//i.test(params.src)) {
-      event.preventDefault(); return;
-    }
-    delete prefs.preload;
-    Object.assign(prefs, { nodeIntegration: false, nodeIntegrationInSubFrames: false, nodeIntegrationInWorker: false,
-      contextIsolation: true, sandbox: true, webviewTag: false, webSecurity: true, allowRunningInsecureContent: false });
-  });
-  window.webContents.on('did-attach-webview', (_event, guest) => configureGuest(guest));
   window.on('close', event => {
     if (rendererReady && !closingConfirmed) { event.preventDefault(); notify({ event: 'before-close' }); }
   });
   window.on('blur', () => void call('focus', { id: null }).catch(() => {}));
-  ipcMain.handle('stream:call', (event, method, args) => { trusted(event); const allowed = ['load','snapshot','readBlockDocument','saveBlockDocument','document','resolve','edit','append','complete','remove','focus','preview','ui','chat','prompt','replyState','deliver','models','configure','threads','stop', 'reveal','continueThread','archiveThread','showThread','responseStates','showResponse','recapResponse']; if (!allowed.includes(method)) throw new Error('Unknown operation'); if (method === 'load') rendererReady = true; return call(method, args); });
+  ipcMain.handle('stream:call', (event, method, args) => { trusted(event); const allowed = ['load','browsingVisits','snapshot','readBlockDocument','saveBlockDocument','document','resolve','edit','append','complete','remove','focus','preview','ui','chat','prompt','replyState','deliver','models','configure','threads','stop', 'reveal','continueThread','archiveThread','showThread','responseStates','showResponse']; if (!allowed.includes(method)) throw new Error('Unknown operation'); if (method === 'load') rendererReady = true; return call(method, args); });
   ipcMain.on('stream:close-ready', event => { trusted(event); closingConfirmed = true; window.close(); });
   ipcMain.handle('stream:assets', (event, paths) => { trusted(event); return call('assets', { paths }); });
   ipcMain.handle('stream:pick', async event => { trusted(event); const result = await dialog.showOpenDialog(window, { properties: ['openFile', 'multiSelections'] }); return result.canceled ? null : call('assets', { paths: result.filePaths }); });
-  ipcMain.handle('stream:browser', (event, url) => { trusted(event); return call('browser', { url: validURL(url) }); });
+  ipcMain.handle('stream:browser', (event, url) => { trusted(event); const href = validURL(url); return new Promise((resolve,reject) => require('node:child_process').execFile('/usr/bin/open',['-b','com.apple.Safari',href],error => error ? reject(error) : resolve({value:null})));  });
   ipcMain.handle('stream:copy-beat-link', (event, id) => {
     trusted(event);
     if (Number.isSafeInteger(id) && id >= 0) clipboard.writeText(`https://koopuluri.com/stream/${id}`);

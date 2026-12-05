@@ -1,0 +1,5 @@
+# manage-threads
+
+Deterministic interface for `process-message`, implemented in [its API](api.mjs). Intake supplies the open list. Read for recent conversation; create an idle effort; amend at the next model boundary; launch with a scoped instruction; pause by requesting a stop; merge into another effort with a linked handoff; archive inactive work. An optional wake condition on launch returns the worker’s terminal evidence to `process-message`. Unknown outcomes are not authorization to repeat actions. Source conversations stay intact.
+
+`read` also takes a read-only execution snapshot for that thread. `current` names a call the owning worker is awaiting at `asOf`; it is not a heartbeat from inside the call. `lastObserved` and `lastToolResult` date the latest available evidence (marked stale after two minutes), which can outlive the run. `wait` needs queue membership, a retry schedule or an explicit input/configuration state. Null means unconfirmed. No command text, output, model tokens or raw logs are projected by this snapshot; the conversation remains separately readable.

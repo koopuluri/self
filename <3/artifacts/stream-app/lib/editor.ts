@@ -1,3 +1,4 @@
+import { visitAnchors, type VisitRow } from './visit-rows';
 import { Compartment, EditorState, StateEffect, StateField, Transaction } from '@codemirror/state';
 import { Decoration, DecorationSet, EditorView, WidgetType, ViewPlugin, keymap } from '@codemirror/view';
 import { defaultKeymap, history, historyKeymap } from '@codemirror/commands';
@@ -13,6 +14,7 @@ export const editorHistory = new Compartment();
 export const sync = StateEffect.define<void>();
 export const remote = [Transaction.userEvent.of('stream.remote'), Transaction.addToHistory.of(false)];
 export type EditorContext = {
+  visits: VisitRow[]; openSafari(url:string):void;
   beats: Beat[]; byId: Map<number, Beat>; initial: Identity;
   responseStates: Record<number, string>; showResponse(id: number): void;
   onChange(view: EditorView): void; onSelection(id: number): void; onScroll(): void;
@@ -27,6 +29,19 @@ class DayBreak extends WidgetType {
   eq(other: DayBreak) { return this.day === other.day; }
   get estimatedHeight() { return 32 + 12 * 16; } // Divider height plus 6rem on each side.
   toDOM() { return el('div', 'stream-day', this.day); }
+}
+class VisitWidget extends WidgetType {
+  constructor(readonly visit: VisitRow, readonly ctx:EditorContext) { super(); }
+  eq(other:VisitWidget) { return other.visit.id===this.visit.id; }
+  get estimatedHeight() { return 48; }
+  toDOM() {
+    const box=el('section','beat-block browser-block'), frame=el('div','block-frame');
+    box.dataset.startTime = new Date(this.visit.start).toLocaleTimeString();
+    const b=el('button','block-preview'); b.type='button'; b.title='Open in Safari';
+    b.append(el('span','block-icon','🌐︎'),el('span','block-path',this.visit.url));
+    b.onclick=()=>this.ctx.openSafari(this.visit.url); frame.append(b); box.append(frame); return box;
+  }
+  ignoreEvent() { return true; }
 }
 class Block extends WidgetType {
   constructor(readonly beat: Beat, readonly version: string, readonly ctx: EditorContext) { super(); }
@@ -133,9 +148,11 @@ export function makeEditor(parent: HTMLElement, ctx: EditorContext) {
   function blocks(state: EditorState): DecorationSet {
     const ranges = [];
     const ids = state.field(identity).ids;
+    const anchors=visitAnchors(ctx.visits,ids.map(id=>ctx.byId.get(id) ?? {id,createdAt:null,text:''}));
     let previousDay = '';
     for (let i = 0; i < ids.length; i++) {
       const beat = ctx.byId.get(ids[i]);
+      for (const visit of anchors.get(i) ?? []) ranges.push(Decoration.widget({widget:new VisitWidget(visit,ctx),block:true,side:-1}).range(state.doc.line(i+1).from));
       if (!beat) continue;
       const { day } = beatClock(beat);
       if (day && day !== previousDay) {
